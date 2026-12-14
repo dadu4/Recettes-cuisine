@@ -1493,5 +1493,42 @@
   "maj": 1797252023976,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "quiche-saumon-poireaux",
+  "titre": "Quiche saumon poireaux",
+  "portions": "1 quiche (moule de 25 cm)",
+  "prep": "20 min",
+  "cuisson": "45 min",
+  "categories": [
+   "Plats"
+  ],
+  "ingredients": [
+   "1 pâte feuilletée",
+   "2 poireaux",
+   "2 pavés de saumon frais",
+   "3 œufs",
+   "100 ml de lait",
+   "100 g de crème fraîche",
+   "3 c. à café de moutarde à l'ancienne",
+   "Beurre ou huile d'olive",
+   "Sel, poivre"
+  ],
+  "etapes": [
+   "Décongeler le saumon si besoin. Préchauffer le four à 180 °C.",
+   "Mettre la pâte dans le moule, la piquer à la fourchette et la précuire 5 min.",
+   "Retirer le vert des poireaux, les laver, les couper en deux dans la longueur puis en fines lamelles.",
+   "Faire revenir les poireaux 2 min dans une poêle chaude avec une noisette de beurre, ajouter un filet d'eau, couvrir et cuire encore 6 min. Réserver.",
+   "Dans un saladier, fouetter les œufs, le lait et la crème, saler et poivrer.",
+   "Retirer la peau du saumon si besoin et le couper en cubes.",
+   "Étaler la moutarde sur le fond de pâte, puis ajouter les poireaux et le saumon.",
+   "Verser le mélange aux œufs, saler, poivrer et enfourner 45 min à 180 °C."
+  ],
+  "source": "Captures d'écran",
+  "notes": "",
+  "cree": 1797252121940,
+  "maj": 1797252121940,
+  "photo": "",
+  "galerie": []
  }
 ]
