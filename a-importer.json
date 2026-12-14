@@ -1340,5 +1340,35 @@
   "maj": 1797251791419,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "patates-douces-four",
+  "titre": "Patates douces au four",
+  "portions": "",
+  "prep": "10 min",
+  "cuisson": "30-35 min",
+  "categories": [
+   "Végétarien",
+   "Rapide"
+  ],
+  "ingredients": [
+   "Patates douces",
+   "Huile d'olive",
+   "Paprika",
+   "Sel",
+   "Bouts de lard (facultatif)"
+  ],
+  "etapes": [
+   "Couper les patates douces en dés.",
+   "Assaisonner avec l'huile d'olive, le paprika et le sel.",
+   "Cuire 30 à 35 min au four à 200 °C.",
+   "Facultatif : ajouter des bouts de lard quand il reste 5 à 10 min de cuisson."
+  ],
+  "source": "Note (capture d'écran)",
+  "notes": "",
+  "cree": 1797251914125,
+  "maj": 1797251914125,
+  "photo": "",
+  "galerie": []
  }
 ]
