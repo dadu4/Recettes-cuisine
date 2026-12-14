@@ -1140,5 +1140,42 @@
   "maj": 1797251632546,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "brownie-brocolis",
+  "titre": "« Brownie » salé au brocoli",
+  "portions": "",
+  "prep": "15 min",
+  "cuisson": "30 min",
+  "categories": [
+   "Plats",
+   "Apéro"
+  ],
+  "ingredients": [
+   "1 brocoli (frais ou surgelé)",
+   "2 œufs",
+   "160 g de farine",
+   "½ feta",
+   "Lardons ou allumettes de jambon",
+   "250 ml de lait",
+   "Sel, poivre, ail en poudre",
+   "Huile d'olive",
+   "Comté râpé",
+   "1 sachet de levure chimique"
+  ],
+  "etapes": [
+   "Préchauffer le four à 180 °C.",
+   "Cuire le brocoli (eau bouillante ou vapeur), l'égoutter et le hacher grossièrement.",
+   "Mélanger les œufs, le lait, la farine, la levure, un filet d'huile d'olive, le sel, le poivre et l'ail en poudre.",
+   "Ajouter le brocoli, la feta émiettée et les lardons ou le jambon.",
+   "Verser dans un moule huilé, parsemer de comté râpé.",
+   "Cuire 30 min à 180 °C."
+  ],
+  "source": "https://www.instagram.com/reel/DQMj7DFiK0O/",
+  "notes": "La vidéo ne donne que les ingrédients et la cuisson (30 min à 180 °C) : les étapes sont la façon habituelle de faire, à ajuster.",
+  "cree": 1797251646918,
+  "maj": 1797251646918,
+  "photo": "",
+  "galerie": []
  }
 ]
