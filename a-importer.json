@@ -1798,5 +1798,39 @@
   "maj": 1797252640374,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "soupe-courge-mc",
+  "titre": "Soupe à la courge (Monsieur Cuisine)",
+  "portions": "",
+  "prep": "15 min",
+  "cuisson": "30 min",
+  "categories": [
+   "Entrées",
+   "Végétarien"
+  ],
+  "ingredients": [
+   "1 courge butternut",
+   "1 courge potimarron",
+   "1 litre d'eau",
+   "Un peu de bouillon",
+   "Poivre",
+   "Un peu de crème",
+   "Persil"
+  ],
+  "etapes": [
+   "Couper la butternut et le potimarron en dés.",
+   "Les mettre dans le Monsieur Cuisine. Ajouter 1 litre d'eau (le niveau juste en dessous des courges) et un peu de bouillon.",
+   "Cuisson personnalisée : 110 °C, 30 min, vitesse 1, rotation à gauche.",
+   "Mixer 1 min 30, rotation à droite.",
+   "Poivrer.",
+   "Servir avec un peu de crème sur le dessus et du persil."
+  ],
+  "source": "Note (capture d'écran)",
+  "notes": "",
+  "cree": 1797252680901,
+  "maj": 1797252680901,
+  "photo": "",
+  "galerie": []
  }
 ]
