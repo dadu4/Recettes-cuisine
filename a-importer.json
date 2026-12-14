@@ -1832,5 +1832,33 @@
   "maj": 1797252680901,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "gateau-courge",
+  "titre": "Gâteau à la courge",
+  "portions": "",
+  "prep": "",
+  "cuisson": "",
+  "categories": [
+   "Desserts",
+   "Gâteaux"
+  ],
+  "ingredients": [
+   "La « farce neutre » de courge",
+   "2 œufs",
+   "Un peu de crème",
+   "Un peu de cannelle",
+   "6 c. à soupe de sucre",
+   "Un peu de poudre d'amandes"
+  ],
+  "etapes": [
+   "À partir de la farce neutre, ajouter les œufs, la crème, la cannelle, le sucre et la poudre d'amandes, puis bien mélanger."
+  ],
+  "source": "Note (capture d'écran)",
+  "notes": "À compléter : ce qu'est la « farce neutre » (quantité de courge, préparation), et la cuisson (moule, température, durée).",
+  "cree": 1797252696939,
+  "maj": 1797252696939,
+  "photo": "",
+  "galerie": []
  }
 ]
