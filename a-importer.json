@@ -1838,7 +1838,7 @@
   "titre": "Gâteau à la courge",
   "portions": "",
   "prep": "",
-  "cuisson": "",
+  "cuisson": "env. 20 min",
   "categories": [
    "Desserts",
    "Gâteaux"
@@ -1853,12 +1853,14 @@
   ],
   "etapes": [
    "Cuire des morceaux de courge, puis les mixer sans rien ajouter.",
-   "Ajouter les œufs, la crème, la cannelle, le sucre et la poudre d'amandes, puis bien mélanger."
+   "Ajouter les œufs, la crème, la cannelle, le sucre et la poudre d'amandes, puis bien mélanger.",
+   "Verser dans un moule beurré et cuire environ 20 min au four, th. 6-7 (env. 200 °C), comme pour la tarte à la citrouille.",
+   "Le gâteau est prêt quand il est ferme. S'il est encore liquide au centre, prolonger la cuisson."
   ],
   "source": "Note (capture d'écran)",
-  "notes": "La quantité de courge n'a pas d'importance. À compléter : la cuisson (moule, température, durée).",
+  "notes": "La quantité de courge n'a pas d'importance. Cuisson reprise de la tarte à la citrouille.",
   "cree": 1797252696939,
-  "maj": 1797252770876,
+  "maj": 1797252897985,
   "photo": "",
   "galerie": []
  }
