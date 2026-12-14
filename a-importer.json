@@ -43,33 +43,8 @@
   {
     "id": "guacamole-pois-chiches",
     "titre": "Guacamole aux pois chiches",
-    "portions": "",
-    "prep": "5 min",
-    "cuisson": "",
-    "categories": [
-      "Apéro",
-      "Végétarien",
-      "Rapide"
-    ],
-    "ingredients": [
-      "1 avocat bien mûr",
-      "1 boîte de pois chiches égouttés",
-      "Le jus d'1 citron",
-      "1 c. à soupe de graines de sésame",
-      "Sel, poivre, épices au choix"
-    ],
-    "etapes": [
-      "Mixer l'avocat avec les pois chiches.",
-      "Ajouter le jus de citron et les graines de sésame, puis assaisonner à son goût.",
-      "Servir à l'apéro avec des crackers aux graines."
-    ],
-    "source": "https://www.confidentielles.com/listes-a-la-prevert/5cacd6bed86a0120f8585c23-comment-transformer-des-pois-chiches-pas-glamour-en-pois-chiches-ole-ole.html",
-    "notes": "",
-    "cree": 1797249912878,
-    "maj": 1797249912878,
-    "photo": "",
-    "galerie": [],
-    "image": "https://images2.confidentielles.fr/dl/base_photos/7/8/3/6/25/257836.jpg"
+    "supprime": true,
+    "maj": 1797253601020
   },
   {
     "id": "puree-carottes-patates-douces-pois-chiches",
@@ -2124,7 +2099,7 @@
     "notes": "Donne une base fine et croustillante pour la tarte flambée.",
     "photo": "",
     "galerie": [],
-    "cree": "2026-12-14T13:02:21.282001+00:00",
-    "maj": "2026-12-14T13:02:21.282001+00:00"
+    "cree": 1797253341282,
+    "maj": 1797253341282
   }
 ]

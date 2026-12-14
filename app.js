@@ -6,7 +6,7 @@ const app=$('#app');
 const PRESETS=['Entrées','Plats','Desserts','Gâteaux','Apéro','Noël','Végétarien','Pâtes','Rapide'];
 const configured=!!C.supabaseUrl&&!/^A_/.test(C.supabaseUrl);
 const sb=configured?supabase.createClient(C.supabaseUrl,C.supabaseKey):null;
-let recipes=[],loaded=false,started=false,filter='',cat='',editing=null,cookIdx=0,wake=null,errMsg='',refPhoto=null,installEvt=null;
+let gone=new Set(),recipes=[],loaded=false,started=false,filter='',cat='',editing=null,cookIdx=0,wake=null,errMsg='',refPhoto=null,installEvt=null;
 
 /* ---------- petites aides ---------- */
 const byId=id=>recipes.find(r=>r.id===id);
@@ -26,7 +26,9 @@ function keepCopy(){try{localStorage.setItem(CACHE,JSON.stringify(recipes))}catc
 async function loadAll(){
   const {data,error}=await sb.from('recettes').select('id,data');
   if(error)throw error;
-  recipes=data.map(x=>({...x.data,id:x.id}));
+  // Une recette supprimée garde une petite trace, pour ne pas revenir avec « Recevoir les nouvelles recettes ».
+  gone=new Set(data.filter(x=>x.data&&x.data.supprime).map(x=>x.id));
+  recipes=data.filter(x=>!gone.has(x.id)).map(x=>({...x.data,id:x.id}));
   keepCopy();
 }
 async function putDoc(id,doc){
@@ -43,9 +45,9 @@ async function patch(id,fn){
   return putDoc(id,{...data.data,...fn(data.data),maj:Date.now()});
 }
 async function delDoc(id){
-  const {error}=await sb.from('recettes').delete().eq('id',id);
+  const {error}=await sb.from('recettes').upsert({id,data:{supprime:true},maj:new Date().toISOString()});
   if(error)throw error;
-  recipes=recipes.filter(r=>r.id!==id);keepCopy();
+  gone.add(id);recipes=recipes.filter(r=>r.id!==id);keepCopy();
 }
 async function upload(blob){
   const path=(crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+Math.random().toString(36).slice(2))+'.jpg';
@@ -110,11 +112,12 @@ function renderList(){
     .sort((a,b)=>String(a.titre).localeCompare(String(b.titre),'fr'));
   const cats=allCats();
   app.innerHTML=`<section class="hero"><div class="wrap"><p>${recipes.length} recette${recipes.length>1?'s':''} de la famille</p>
-  <input class="search" id="q" type="search" placeholder="Chercher une recette ou un ingrédient…" value="${esc(filter)}" aria-label="Chercher"></div></section>
+  <div class="sbox"><input class="search" id="q" type="search" placeholder="Chercher une recette ou un ingrédient…" value="${esc(filter)}" aria-label="Chercher"><button type="button" id="qx" class="qx" aria-label="Effacer la recherche" ${filter?'':'hidden'}>×</button></div></div></section>
   <div class="wrap"><div class="chips">${['',...cats].map(c=>`<button type="button" class="chip" data-c="${esc(c)}" aria-pressed="${c===cat}">${c?esc(c):'Toutes'}</button>`).join('')}</div>
   ${errMsg?`<div class="msg">${esc(errMsg)}</div>`:''}
   ${!loaded?'<p class="empty">Chargement des recettes…</p>':list.length?`<div class="grid">${list.map(card).join('')}</div>`:`<p class="empty">${recipes.length?'Aucune recette ne correspond.':'Aucune recette pour l’instant. Touchez « Ajouter une recette » pour commencer, ou allez dans « Réglages » pour reprendre les recettes de l’ancienne version.'}</p>`}</div>`;
   const qi=$('#q');qi.oninput=()=>{filter=qi.value;const p=qi.selectionStart;renderList();showPhotos();const n=$('#q');n.focus();n.setSelectionRange(p,p)};
+  $('#qx').onclick=()=>{filter='';renderList();showPhotos()};
   app.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{cat=b.dataset.c;renderList();showPhotos()});
   app.querySelectorAll('.rc').forEach(b=>b.onclick=()=>location.hash='r-'+b.dataset.id);
 }
@@ -197,10 +200,14 @@ function renderCook(r){
   const st=r.etapes||[];cookIdx=Math.max(0,Math.min(cookIdx,st.length-1));
   app.innerHTML=`<div class="cook"><div class="top"><h2>${esc(r.titre)}</h2><button type="button" id="close">Fermer</button></div>
   <div class="body"><div class="side"><h3>Ingrédients</h3><ul class="ing">${ingList(r,'c')}</ul></div>
-  <div class="main"><div class="num">Étape ${cookIdx+1} sur ${st.length}</div><p class="big">${esc(st[cookIdx]||'Aucune étape.')}</p>
+  <div class="main"><div class="num">Étape ${cookIdx+1} sur ${st.length}</div>${cookIdx>0?`<button type="button" class="ghost" id="gp"><b>Étape ${cookIdx}</b> ${esc(st[cookIdx-1])}</button>`:''}
+  <p class="big">${esc(st[cookIdx]||'Aucune étape.')}</p>
+  ${cookIdx<st.length-1?`<button type="button" class="ghost" id="gn"><b>Étape ${cookIdx+2}</b> ${esc(st[cookIdx+1])}</button>`:''}
   <div class="nav"><button type="button" id="prev" ${cookIdx?'':'disabled'}>← Précédente</button><button type="button" class="pri" id="next">${cookIdx<st.length-1?'Suivante →':'Terminé'}</button></div></div></div></div>`;
   $('#close').onclick=()=>location.hash='r-'+r.id;
   $('#prev').onclick=()=>{cookIdx--;renderCook(r)};
+  if($('#gp'))$('#gp').onclick=()=>$('#prev').click();
+  if($('#gn'))$('#gn').onclick=()=>$('#next').click();
   $('#next').onclick=()=>{if(cookIdx<st.length-1){cookIdx++;renderCook(r)}else location.hash='r-'+r.id};
   keepAwake();
 }
@@ -331,10 +338,12 @@ function renderSettings(){
 }
 async function importList(list){
   if(!Array.isArray(list))throw new Error('fichier inattendu');
-  let n=0,u=0;
+  let n=0,u=0,x=0;
   for(const r of list){
     if(!r||!r.titre)continue;
+    if(r.id&&gone.has(r.id))continue;
     const cur=r.id&&byId(r.id);
+    if(r.supprime){if(cur){say(`Suppression de « ${r.titre} »…`);await delDoc(r.id);x++}else if(r.id){await delDoc(r.id)}continue}
     if(cur){
       // Recette corrigée par Claude après coup : on la met à jour, sauf si la famille l’a modifiée depuis.
       if((r.maj||0)>(cur.maj||0)){say(`Mise à jour de « ${r.titre} »…`);await patch(r.id,d=>({...r,photo:d.photo||'',galerie:d.galerie||[],id:undefined}));u++}
@@ -345,7 +354,7 @@ async function importList(list){
     const d={...r,photo:/\.jpg$/.test(r.photo||'')?r.photo:'',galerie:(r.galerie||[]).filter(p=>/\.jpg$/.test(p.id||''))};
     say(`Ajout de « ${r.titre} »…`);await putDoc(id,d);n++;
   }
-  const t=[n&&`${n} recette${n>1?'s':''} ajoutée${n>1?'s':''}`,u&&`${u} mise${u>1?'s':''} à jour`].filter(Boolean).join(', ');
+  const t=[n&&`${n} recette${n>1?'s':''} ajoutée${n>1?'s':''}`,u&&`${u} mise${u>1?'s':''} à jour`,x&&`${x} supprimée${x>1?'s':''}`].filter(Boolean).join(', ');
   say(t?t+'.':'Rien à ajouter : ces recettes sont déjà là.');
 }
 
@@ -360,7 +369,8 @@ async function start(){
   loaded=true;refresh();
   sb.channel('recettes').on('postgres_changes',{event:'*',schema:'public',table:'recettes'},p=>{
     if(p.eventType==='DELETE')recipes=recipes.filter(r=>r.id!==p.old.id);
-    else{const rec={...p.new.data,id:p.new.id};const i=recipes.findIndex(x=>x.id===rec.id);if(i<0)recipes.push(rec);else recipes[i]=rec}
+    else if(p.new.data&&p.new.data.supprime){gone.add(p.new.id);recipes=recipes.filter(r=>r.id!==p.new.id)}
+    else{const rec={...p.new.data,id:p.new.id};gone.delete(rec.id);const i=recipes.findIndex(x=>x.id===rec.id);if(i<0)recipes.push(rec);else recipes[i]=rec}
     keepCopy();refresh();
   }).subscribe();
 }
