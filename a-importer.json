@@ -1259,5 +1259,34 @@
   "maj": 1797251745342,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "puree-patates-douces",
+  "titre": "Purée de patates douces",
+  "portions": "",
+  "prep": "10 min",
+  "cuisson": "20 min",
+  "categories": [
+   "Végétarien",
+   "Rapide"
+  ],
+  "ingredients": [
+   "Patates douces",
+   "Sel, poivre",
+   "Un peu de lait",
+   "Un filet d'huile d'olive (facultatif)"
+  ],
+  "etapes": [
+   "Éplucher et couper les patates douces en dés.",
+   "Les cuire dans l'eau.",
+   "Vider l'eau en laissant un petit fond, puis mixer.",
+   "Assaisonner : sel, poivre, un peu de lait et éventuellement un filet d'huile d'olive."
+  ],
+  "source": "Note (capture d'écran)",
+  "notes": "",
+  "cree": 1797251753953,
+  "maj": 1797251753953,
+  "photo": "",
+  "galerie": []
  }
 ]
