@@ -2013,7 +2013,7 @@
   "titre": "Gâteau crumble pomme-cannelle",
   "portions": "",
   "prep": "",
-  "cuisson": "",
+  "cuisson": "45-50 min",
   "categories": [
    "Desserts",
    "Gâteaux"
@@ -2039,11 +2039,18 @@
    "60 g de sucre",
    "2 c. à café de cannelle"
   ],
-  "etapes": [],
+  "etapes": [
+   "Préchauffer le four à 180 °C.",
+   "Fouetter les œufs avec le sucre. Ajouter le yaourt, le beurre fondu et la vanille, puis la farine et la levure.",
+   "Incorporer les pommes coupées en dés et verser la pâte dans un moule.",
+   "Marbrage : mélanger le beurre fondu, le sucre roux et la cannelle. Verser sur la pâte et faire quelques tourbillons.",
+   "Crumble : mélanger tous les ingrédients du bout des doigts et répartir sur le dessus.",
+   "Cuire 45 à 50 min à 180 °C. Laisser tiédir un peu avant de découper."
+  ],
   "source": "Capture d'écran",
-  "notes": "Un gâteau aux pommes ultra moelleux, marbré à la cannelle, avec un crumble. Étapes à compléter.",
+  "notes": "Un gâteau aux pommes ultra moelleux, marbré à la cannelle, avec un crumble.",
   "cree": 1797253180745,
-  "maj": 1797253180745,
+  "maj": 1797253190749,
   "photo": "",
   "galerie": []
  }
