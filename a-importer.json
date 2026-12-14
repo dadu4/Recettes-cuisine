@@ -945,5 +945,36 @@
   "maj": 1797251520678,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "sauce-tenders",
+  "titre": "Sauce pour tenders",
+  "portions": "",
+  "prep": "5 min",
+  "cuisson": "",
+  "categories": [
+   "Sauces",
+   "Rapide"
+  ],
+  "ingredients": [
+   "2 c. à soupe de mayonnaise",
+   "1 c. à soupe de moutarde",
+   "1 c. à café de sauce Worcestershire",
+   "1 c. à café de vinaigre",
+   "Ail en poudre",
+   "Paprika",
+   "Sel, poivre",
+   "Sucre",
+   "Quelques gouttes de sauce piment"
+  ],
+  "etapes": [
+   "Mélanger tous les ingrédients et ajuster les épices à votre goût."
+  ],
+  "source": "Note (capture d'écran)",
+  "notes": "",
+  "cree": 1797251550318,
+  "maj": 1797251550318,
+  "photo": "",
+  "galerie": []
  }
 ]
