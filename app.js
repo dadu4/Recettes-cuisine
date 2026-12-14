@@ -1,0 +1,367 @@
+{
+const C=window.RECETTES_CONFIG||{};
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const app=$('#app');
+const PRESETS=['Entrées','Plats','Desserts','Gâteaux','Apéro','Noël','Végétarien','Pâtes','Rapide'];
+const configured=!!C.supabaseUrl&&!/^A_/.test(C.supabaseUrl);
+const sb=configured?supabase.createClient(C.supabaseUrl,C.supabaseKey):null;
+let recipes=[],loaded=false,started=false,filter='',cat='',editing=null,cookIdx=0,wake=null,errMsg='',refPhoto=null,installEvt=null;
+
+/* ---------- petites aides ---------- */
+const byId=id=>recipes.find(r=>r.id===id);
+const allCats=()=>{const s=new Set();recipes.forEach(r=>(r.categories||[]).forEach(c=>s.add(c)));return [...s].sort((a,b)=>a.localeCompare(b,'fr'))};
+const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const timeTxt=r=>[r.prep&&('Prépa '+r.prep),r.cuisson&&('Cuisson '+r.cuisson),r.portions&&(r.portions+' pers.')].filter(Boolean).join(' · ');
+const errTxt=e=>!navigator.onLine?'pas de connexion internet':(e&&e.message)||'erreur';
+const newId=t=>(norm(t).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)||'recette')+'-'+Date.now().toString(36);
+const img=(path,cls,extra='')=>`<img class="${cls}" alt="" ${extra} data-ph="${esc(path)}">`;
+
+/* ---------- données partagées (Supabase) ---------- */
+const CACHE='recettes-cache';
+function keepCopy(){try{localStorage.setItem(CACHE,JSON.stringify(recipes))}catch(e){}}
+async function loadAll(){
+  const {data,error}=await sb.from('recettes').select('id,data');
+  if(error)throw error;
+  recipes=data.map(x=>({...x.data,id:x.id}));
+  keepCopy();
+}
+async function putDoc(id,doc){
+  const d={...doc};delete d.id;
+  const {error}=await sb.from('recettes').upsert({id,data:d,maj:new Date().toISOString()});
+  if(error)throw error;
+  const rec={...d,id};const i=recipes.findIndex(x=>x.id===id);if(i<0)recipes.push(rec);else recipes[i]=rec;keepCopy();
+  return rec;
+}
+// Change seulement quelques champs, en repartant de la dernière version enregistrée par la famille.
+async function patch(id,fn){
+  const {data,error}=await sb.from('recettes').select('data').eq('id',id).single();
+  if(error)throw error;
+  return putDoc(id,{...data.data,...fn(data.data),maj:Date.now()});
+}
+async function delDoc(id){
+  const {error}=await sb.from('recettes').delete().eq('id',id);
+  if(error)throw error;
+  recipes=recipes.filter(r=>r.id!==id);keepCopy();
+}
+async function upload(blob){
+  const path=(crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+Math.random().toString(36).slice(2))+'.jpg';
+  const {error}=await sb.storage.from('photos').upload(path,blob,{contentType:'image/jpeg'});
+  if(error)throw error;
+  return path;
+}
+// Adresses des photos (valables 7 jours, gardées sur l'appareil).
+const URLS='recettes-photos';
+let urls={};try{urls=JSON.parse(localStorage.getItem(URLS)||'{}')}catch(e){}
+async function showPhotos(){
+  const els=[...document.querySelectorAll('img[data-ph]')].filter(e=>e.dataset.ph);
+  const now=Date.now(),miss=[...new Set(els.map(e=>e.dataset.ph).filter(p=>!urls[p]||urls[p].exp<now))];
+  if(miss.length&&navigator.onLine){
+    const {data}=await sb.storage.from('photos').createSignedUrls(miss,7*86400).catch(()=>({}));
+    (data||[]).forEach(x=>{if(x.signedUrl)urls[x.path]={u:x.signedUrl,exp:now+6*86400e3}});
+    try{localStorage.setItem(URLS,JSON.stringify(urls))}catch(e){}
+  }
+  els.forEach(e=>{const u=urls[e.dataset.ph];if(u&&e.src!==u.u)e.src=u.u});
+}
+
+/* ---------- navigation ---------- */
+function route(){
+  if(!started)return;
+  const h=location.hash.slice(1);
+  stopWake();
+  if(h==='ajouter')renderForm(null);
+  else if(h==='reglages')renderSettings();
+  else if(h.startsWith('modifier-')){const r=byId(h.slice(9));r?renderForm(r):renderList()}
+  else if(h.startsWith('cuisine-')){const r=byId(h.slice(8));r?renderCook(r):renderList()}
+  else if(h.startsWith('r-')){const r=byId(h.slice(2));r?renderDetail(r):renderList()}
+  else renderList();
+  showPhotos();
+}
+
+/* ---------- connexion ---------- */
+function renderNotReady(){
+  app.innerHTML=`<div class="login"><h2>Presque prêt</h2><p>L’application n’est pas encore reliée au carnet de recettes en ligne. Claude s’en occupe.</p></div>`;
+}
+function renderLogin(msg){
+  started=false;
+  $('#addBtn').hidden=$('#setBtn').hidden=true;
+  app.innerHTML=`<form class="login" id="lf"><h2>Bienvenue</h2><p>Entrez l’adresse e-mail et le mot de passe de la famille. Vous ne les taperez qu’une fois sur cet appareil.</p>
+  <label for="em" style="text-align:start">Adresse e-mail de la famille</label><input id="em" type="email" autocomplete="username" required value="${esc(localStorage.getItem('recettes-email')||C.familyEmail||'')}">
+  <label for="pw" style="text-align:start">Mot de passe familial</label><input id="pw" type="password" autocomplete="current-password" required>
+  <div id="msg">${msg?`<div class="msg">${esc(msg)}</div>`:''}</div>
+  <div class="bar"><button class="pri" type="submit" id="go">Entrer</button></div></form>`;
+  ($('#em').value?$('#pw'):$('#em')).focus();
+  $('#lf').onsubmit=async e=>{
+    e.preventDefault();const b=$('#go');b.disabled=true;
+    const {error}=await sb.auth.signInWithPassword({email:$('#em').value.trim(),password:$('#pw').value});
+    if(error){b.disabled=false;say(navigator.onLine?'L’adresse ou le mot de passe ne correspond pas.':'Pas de connexion internet.');return}
+    localStorage.setItem('recettes-email',$('#em').value.trim());
+    start();
+  };
+}
+
+/* ---------- liste ---------- */
+function renderList(){
+  const q=norm(filter);
+  const list=recipes.filter(r=>(!cat||(r.categories||[]).includes(cat))&&(!q||norm([r.titre,(r.categories||[]).join(' '),(r.ingredients||[]).join(' ')].join(' ')).includes(q)))
+    .sort((a,b)=>String(a.titre).localeCompare(String(b.titre),'fr'));
+  const cats=allCats();
+  app.innerHTML=`<section class="hero"><div class="wrap"><p>${recipes.length} recette${recipes.length>1?'s':''} de la famille</p>
+  <input class="search" id="q" type="search" placeholder="Chercher une recette ou un ingrédient…" value="${esc(filter)}" aria-label="Chercher"></div></section>
+  <div class="wrap"><div class="chips">${['',...cats].map(c=>`<button type="button" class="chip" data-c="${esc(c)}" aria-pressed="${c===cat}">${c?esc(c):'Toutes'}</button>`).join('')}</div>
+  ${errMsg?`<div class="msg">${esc(errMsg)}</div>`:''}
+  ${!loaded?'<p class="empty">Chargement des recettes…</p>':list.length?`<div class="grid">${list.map(card).join('')}</div>`:`<p class="empty">${recipes.length?'Aucune recette ne correspond.':'Aucune recette pour l’instant. Touchez « Ajouter une recette » pour commencer, ou allez dans « Réglages » pour reprendre les recettes de l’ancienne version.'}</p>`}</div>`;
+  const qi=$('#q');qi.oninput=()=>{filter=qi.value;const p=qi.selectionStart;renderList();showPhotos();const n=$('#q');n.focus();n.setSelectionRange(p,p)};
+  app.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{cat=b.dataset.c;renderList();showPhotos()});
+  app.querySelectorAll('.rc').forEach(b=>b.onclick=()=>location.hash='r-'+b.dataset.id);
+}
+function card(r){
+  return `<button type="button" class="rc" data-id="${esc(r.id)}">${r.photo?img(r.photo,'ph'):`<div class="noph">${esc(String(r.titre||'?').charAt(0).toUpperCase())}</div>`}
+  <div class="tx"><h3>${esc(r.titre)}</h3><div class="meta">${esc(timeTxt(r))}</div>
+  <div class="tags">${(r.categories||[]).map(c=>`<span class="tag">${esc(c)}</span>`).join('')}</div></div></button>`;
+}
+function ingList(r,prefix){
+  return (r.ingredients||[]).map((t,i)=>/:\s*$/.test(t)?`<li class="grp">${esc(t.replace(/:\s*$/,''))}</li>`:`<li><label><input type="checkbox" id="${prefix}${i}"><span>${esc(t)}</span></label></li>`).join('');
+}
+
+/* ---------- fiche recette ---------- */
+function renderDetail(r){
+  app.innerHTML=`<div class="wrap det">
+  <div class="bar"><button type="button" class="ghost" id="back">← Toutes les recettes</button><span class="sp"></span>
+  <button type="button" id="edit">Modifier</button><button type="button" class="pri" id="cook">Mode cuisine</button></div>
+  ${r.photo?img(r.photo,'cover'):''}
+  <h2>${esc(r.titre)}</h2><div class="meta">${esc(timeTxt(r))}</div>
+  <div class="tags">${(r.categories||[]).map(c=>`<span class="tag">${esc(c)}</span>`).join('')}</div>
+  ${/^https:\/\//.test(r.source||'')?`<p class="small">Source : <a href="${esc(r.source)}" target="_blank" rel="noopener">${esc(new URL(r.source).hostname.replace(/^www\./,''))}</a></p>`:r.source?`<p class="small">Source : ${esc(r.source)}</p>`:''}
+  <div class="cols"><div><h3>Ingrédients</h3><ul class="ing">${ingList(r,'i')}</ul></div>
+  <div><h3>Préparation</h3><ol class="steps">${(r.etapes||[]).map(s=>`<li><span>${esc(s)}</span></li>`).join('')}</ol></div></div>
+  <section class="notes"><h3>Nos notes</h3><p class="hint">Vos changements, astuces et remarques sur cette recette. Enregistré automatiquement pour toute la famille.</p>
+  <textarea id="notes" placeholder="Ex. : 75 g de sucre suffisent, cuisson 20 min dans notre four.">${esc(r.notes||'')}</textarea><span class="saved" id="saved"></span></section>
+  <section class="notes"><h3>Nos photos</h3><p class="hint">Les photos des étapes et du résultat, pour se souvenir comment c’était. Touchez une photo pour l’agrandir.</p>
+  <div class="gal" id="gal"></div><input type="file" id="galFile" accept="image/*" multiple hidden><span class="saved" id="galMsg"></span></section></div>`;
+  renderGal(r);
+  $('#back').onclick=()=>location.hash='accueil';
+  $('#edit').onclick=()=>location.hash='modifier-'+r.id;
+  $('#cook').onclick=()=>{cookIdx=0;location.hash='cuisine-'+r.id};
+  const ta=$('#notes');let t=null;
+  ta.oninput=()=>{$('#saved').textContent='…';clearTimeout(t);t=setTimeout(()=>saveNotes(r.id,ta.value),800)};
+  ta.onblur=()=>{clearTimeout(t);if(ta.value!==(byId(r.id)?.notes||''))saveNotes(r.id,ta.value)};
+}
+function renderGal(r){
+  const g=$('#gal');if(!g)return;
+  const list=r.galerie||[];
+  g.innerHTML=list.map((p,i)=>`<figure><button type="button" data-i="${i}" aria-label="Agrandir la photo ${i+1}">${img(p.id,'','loading="lazy"')}</button>${p.legende?`<figcaption>${esc(p.legende)}</figcaption>`:''}</figure>`).join('')+`<button type="button" class="addph" id="galAdd">+ Ajouter des photos</button>`;
+  g.querySelectorAll('figure button').forEach(b=>b.onclick=()=>lightbox(r.id,+b.dataset.i));
+  $('#galAdd').onclick=()=>$('#galFile').click();
+  $('#galFile').onchange=async ev=>{
+    const files=[...ev.target.files];ev.target.value='';if(!files.length)return;
+    const m=$('#galMsg'),added=[];
+    for(let k=0;k<files.length;k++){m.textContent=`Envoi de la photo ${k+1} sur ${files.length}…`;
+      try{added.push({id:await upload(await shrink(files[k],1600)),legende:'',date:Date.now()})}catch(e){m.textContent='Une photo n’a pas pu être envoyée : '+errTxt(e)}}
+    if(added.length)await saveGal(r.id,cur=>cur.concat(added),m);
+  };
+  showPhotos();
+}
+async function saveGal(id,fn,m){
+  try{const r=await patch(id,d=>({galerie:fn([...(d.galerie||[])])}));if(m)m.textContent='Enregistré';if(location.hash==='#r-'+id)renderGal(r)}
+  catch(e){if(m)m.textContent='Pas enregistré : '+errTxt(e)}
+}
+function lightbox(id,i){
+  document.querySelector('.lb')?.remove();
+  const r=byId(id),list=r?.galerie||[];if(!list[i])return;const p=list[i];
+  const d=document.createElement('div');d.className='lb';d.setAttribute('role','dialog');
+  d.innerHTML=`<div class="lbt"><span>Photo ${i+1} sur ${list.length}</span><button type="button" data-a="prev" ${i?'':'disabled'}>←</button><button type="button" data-a="next" ${i<list.length-1?'':'disabled'}>→</button><button type="button" data-a="del">Supprimer</button><button type="button" data-a="close">Fermer</button></div>
+  <div class="lbt"><input id="lbLeg" placeholder="Légende (ex. : la pâte après repos)" value="${esc(p.legende||'')}"></div>
+  <div class="lbi">${img(p.id,'')}</div>`;
+  document.body.appendChild(d);showPhotos();
+  const close=()=>{const v=$('#lbLeg').value.trim();d.remove();document.removeEventListener('keydown',key);if(v!==(p.legende||''))saveGal(id,g=>g.map(x=>x.id===p.id?{...x,legende:v}:x),$('#galMsg'))};
+  const go=j=>{close();lightbox(id,j)};
+  const key=e=>{if(e.target.id==='lbLeg'&&e.key!=='Escape')return;if(e.key==='Escape')close();if(e.key==='ArrowLeft'&&i>0)go(i-1);if(e.key==='ArrowRight'&&i<list.length-1)go(i+1)};
+  document.addEventListener('keydown',key);
+  let armed=false;
+  d.onclick=e=>{const a=e.target.closest('button')?.dataset.a;if(!a)return;
+    if(a==='close')close();if(a==='prev')go(i-1);if(a==='next')go(i+1);
+    if(a==='del'){if(!armed){armed=true;e.target.textContent='Confirmer la suppression';return}d.remove();document.removeEventListener('keydown',key);saveGal(id,g=>g.filter(x=>x.id!==p.id),$('#galMsg'))}};
+}
+async function saveNotes(id,v){
+  const s=$('#saved');
+  try{await patch(id,()=>({notes:v}));if(s)s.textContent='Enregistré'}
+  catch(e){if(s)s.textContent='Pas enregistré : '+errTxt(e)}
+}
+
+/* ---------- mode cuisine ---------- */
+function renderCook(r){
+  const st=r.etapes||[];cookIdx=Math.max(0,Math.min(cookIdx,st.length-1));
+  app.innerHTML=`<div class="cook"><div class="top"><h2>${esc(r.titre)}</h2><button type="button" id="close">Fermer</button></div>
+  <div class="body"><div class="side"><h3>Ingrédients</h3><ul class="ing">${ingList(r,'c')}</ul></div>
+  <div class="main"><div class="num">Étape ${cookIdx+1} sur ${st.length}</div><p class="big">${esc(st[cookIdx]||'Aucune étape.')}</p>
+  <div class="nav"><button type="button" id="prev" ${cookIdx?'':'disabled'}>← Précédente</button><button type="button" class="pri" id="next">${cookIdx<st.length-1?'Suivante →':'Terminé'}</button></div></div></div></div>`;
+  $('#close').onclick=()=>location.hash='r-'+r.id;
+  $('#prev').onclick=()=>{cookIdx--;renderCook(r)};
+  $('#next').onclick=()=>{if(cookIdx<st.length-1){cookIdx++;renderCook(r)}else location.hash='r-'+r.id};
+  keepAwake();
+}
+async function keepAwake(){try{if(!wake&&navigator.wakeLock)wake=await navigator.wakeLock.request('screen')}catch(e){}}
+function stopWake(){try{wake&&wake.release()}catch(e){}wake=null}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&location.hash.startsWith('#cuisine-')){wake=null;keepAwake()}});
+document.addEventListener('keydown',e=>{if(!location.hash.startsWith('#cuisine-'))return;if(e.key==='ArrowRight')$('#next')?.click();if(e.key==='ArrowLeft')$('#prev')?.click()});
+
+/* ---------- ajouter / modifier ---------- */
+function renderForm(r){
+  editing=r?{...r}:{titre:'',categories:[],ingredients:[],etapes:[],notes:'',source:''};
+  refPhoto=null;
+  const e=editing;
+  app.innerHTML=`<div class="wrap form">
+  <div class="bar"><button type="button" class="ghost" id="cancel">← Annuler</button></div>
+  <h2>${r?'Modifier la recette':'Nouvelle recette'}</h2>
+  ${r?'':`<div class="imp"><button type="button" id="impPhoto">Depuis une photo<small>Livre, fiche, note manuscrite</small></button>
+  <button type="button" id="impText">Depuis un texte<small>Copié d’un site ou de vos notes</small></button>
+  <button type="button" id="impHand">À la main<small>Remplir les champs</small></button></div>
+  <input type="file" id="photoFile" accept="image/*" hidden>
+  <div id="impPanel"></div>`}
+  <div id="msg"></div>
+  <label for="f_titre">Titre</label><input id="f_titre" value="${esc(e.titre)}">
+  <div class="row"><div><label for="f_portions">Personnes</label><input id="f_portions" value="${esc(e.portions||'')}"></div>
+  <div><label for="f_prep">Préparation</label><input id="f_prep" value="${esc(e.prep||'')}" placeholder="15 min"></div>
+  <div><label for="f_cuisson">Cuisson</label><input id="f_cuisson" value="${esc(e.cuisson||'')}" placeholder="30 min"></div></div>
+  <label for="f_cats">Catégories <span class="small">(séparées par des virgules)</span></label><input id="f_cats" value="${esc((e.categories||[]).join(', '))}">
+  <div class="chips" id="presets">${[...new Set([...PRESETS,...allCats()])].map(c=>`<button type="button" class="chip" data-c="${esc(c)}">${esc(c)}</button>`).join('')}</div>
+  <label for="f_ing">Ingrédients <span class="small">(un par ligne ; une ligne finissant par « : » fait un sous-titre)</span></label><textarea id="f_ing" rows="8">${esc((e.ingredients||[]).join('\n'))}</textarea>
+  <label for="f_et">Étapes <span class="small">(une par ligne)</span></label><textarea id="f_et" rows="10">${esc((e.etapes||[]).join('\n'))}</textarea>
+  <label for="f_src">Source <span class="small">(lien du site, livre, « Mamie »…)</span></label><input id="f_src" value="${esc(e.source||'')}">
+  <label for="f_photo">Photo du plat</label>${e.photo?img(e.photo,'cover','style="max-height:200px;margin-bottom:8px"'):''}<input type="file" id="f_photo" accept="image/*">
+  <label for="f_notes">Nos notes</label><textarea id="f_notes">${esc(e.notes||'')}</textarea>
+  <div class="bar"><button type="button" class="pri" id="save">Enregistrer</button><span class="sp"></span>${r?'<button type="button" id="del" class="danger">Supprimer la recette</button>':''}</div></div>`;
+  $('#cancel').onclick=()=>history.back();
+  const cats=$('#f_cats');
+  $('#presets').onclick=ev=>{const c=ev.target.closest('.chip')?.dataset.c;if(!c)return;const l=cats.value.split(',').map(s=>s.trim()).filter(Boolean);if(!l.includes(c))l.push(c);cats.value=l.join(', ')};
+  $('#save').onclick=save;
+  if(r){const d=$('#del');let armed=false;d.onclick=async()=>{if(!armed){armed=true;d.textContent='Confirmer la suppression';return}d.disabled=true;try{await delDoc(r.id);location.hash='accueil'}catch(err){d.disabled=false;say('Suppression impossible : '+errTxt(err))}}}
+  else{
+    $('#impHand').onclick=()=>$('#f_titre').focus();
+    $('#impText').onclick=()=>{$('#impPanel').innerHTML=`<div class="panel"><label for="rawText" style="margin-top:0">Collez le texte de la recette</label><textarea id="rawText" rows="8" placeholder="Copiez la recette depuis le site ou vos notes, et collez-la ici."></textarea><div class="bar"><button type="button" class="pri" id="goText">Ranger dans les cases</button></div></div>`;$('#rawText').focus();$('#goText').onclick=()=>{const t=$('#rawText').value.trim();if(t)fillFromText(t)}};
+    $('#impPhoto').onclick=()=>$('#photoFile').click();
+    $('#photoFile').onchange=async ev=>{
+      const f=ev.target.files[0];if(!f)return;
+      refPhoto=await shrink(f,1800);
+      $('#impPanel').innerHTML=`<div class="panel"><p style="margin-top:0"><b>Recopiez la recette dans les cases en regardant la photo.</b> La photo sera gardée dans « Nos photos » de la recette, sous le nom « Recette d’origine ».</p><img class="ref" alt="Photo de la recette" src="${URL.createObjectURL(refPhoto)}"></div>`;
+      $('#f_titre').focus();
+    };
+  }
+}
+// Range un texte collé dans les bonnes cases (titre, ingrédients, étapes).
+function fillFromText(t){
+  const clean=s=>s.replace(/^\s*(?:[-•*·▪●–]|\d+\s*[.)/-]|étape\s*\d+\s*[:.-]?)\s*/i,'').trim();
+  const lines=t.split(/\r?\n/).map(s=>s.trim()).filter(Boolean);
+  let mode='head',head=[],ing=[],st=[];
+  for(const l of lines){
+    const n=norm(l).replace(/[:\s]+$/,'');
+    if(/^ingredients?\b/.test(n)&&n.length<40){mode='ing';continue}
+    if(/^(preparation|etapes?|instructions?|deroulement|realisation|recette)\b/.test(n)&&n.length<40){mode='st';continue}
+    if(mode==='head')head.push(l);else if(mode==='ing')ing.push(/:\s*$/.test(l)?l:clean(l));else st.push(clean(l));
+  }
+  if(!ing.length&&!st.length){say('Je n’ai pas trouvé les mots « Ingrédients » et « Préparation » dans le texte. Le texte a été mis dans les étapes : déplacez les lignes si besoin.');$('#f_et').value=lines.join('\n');return}
+  const set=(id,v)=>{if(v&&!$(id).value)$(id).value=v};
+  set('#f_titre',head[0]);
+  const all=lines.join(' ');
+  const pick=re=>(all.match(re)||[])[1];
+  set('#f_portions',pick(/(?:pour|personnes?\s*:?)\s*(\d+)\s*(?:pers|personnes?|parts?)?/i));
+  set('#f_prep',pick(/pr[ée]paration\s*:?\s*(\d+\s*(?:min|h)[^\s,]*)/i));
+  set('#f_cuisson',pick(/cuisson\s*:?\s*(\d+\s*(?:min|h)[^\s,]*)/i));
+  if(ing.length)$('#f_ing').value=ing.filter(Boolean).join('\n');
+  if(st.length)$('#f_et').value=st.filter(Boolean).join('\n');
+  say('C’est rangé. Relisez, corrigez si besoin, puis touchez « Enregistrer ».');
+}
+function say(t){const m=$('#msg');if(m)m.innerHTML=t?`<div class="msg">${esc(t)}</div>`:''}
+function shrink(file,max){return new Promise((res,rej)=>{const im=new Image();im.onload=()=>{const k=Math.min(1,max/Math.max(im.width,im.height));const c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(im.src);c.toBlob(b=>b?res(b):rej(new Error('image')),'image/jpeg',.82)};im.onerror=()=>rej(new Error('Image illisible'));im.src=URL.createObjectURL(file)})}
+
+async function save(){
+  const lines=v=>v.split('\n').map(s=>s.trim()).filter(Boolean);
+  const e=editing,b=$('#save');
+  const d={titre:$('#f_titre').value.trim(),portions:$('#f_portions').value.trim(),prep:$('#f_prep').value.trim(),cuisson:$('#f_cuisson').value.trim(),
+    categories:[...new Set($('#f_cats').value.split(',').map(s=>s.trim()).filter(Boolean))],ingredients:lines($('#f_ing').value),etapes:lines($('#f_et').value),
+    source:$('#f_src').value.trim(),notes:$('#f_notes').value,photo:e.photo||'',maj:Date.now()};
+  if(!d.titre){say('Donnez un titre à la recette.');return}
+  b.disabled=true;
+  try{
+    const f=$('#f_photo').files[0];
+    if(f){say('Envoi de la photo…');d.photo=await upload(await shrink(f,1400))}
+    const extra=[];
+    if(refPhoto){say('Envoi de la photo de la recette…');extra.push({id:await upload(refPhoto),legende:'Recette d’origine',date:Date.now()})}
+    if(e.id){await patch(e.id,cur=>({...d,galerie:(cur.galerie||[]).concat(extra)}));location.hash='r-'+e.id}
+    else{const id=newId(d.titre);d.cree=Date.now();d.galerie=extra;await putDoc(id,d);location.hash='r-'+id}
+  }catch(err){b.disabled=false;say('Pas enregistré : '+errTxt(err))}
+}
+
+/* ---------- réglages ---------- */
+function renderSettings(){
+  const ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  const installed=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+  app.innerHTML=`<div class="wrap form set">
+  <div class="bar"><button type="button" class="ghost" id="back">← Toutes les recettes</button></div>
+  <h2>Réglages</h2><div id="msg"></div>
+  <section><h3>Installer sur cet appareil</h3>
+  ${installed?'<p>L’application est déjà installée ici.</p>':installEvt?'<p>Ajoute l’icône « Recettes » sur cet appareil.</p><div class="bar"><button type="button" class="pri" id="inst">Installer l’application</button></div>':ios?'<p>Sur iPad ou iPhone, dans Safari : touchez le bouton <b>Partager</b> (le carré avec une flèche), puis <b>Sur l’écran d’accueil</b>.</p>':'<p>Sur Android, dans Chrome : menu <b>⋮</b>, puis <b>Installer l’application</b> ou <b>Ajouter à l’écran d’accueil</b>.<br>Sur ordinateur, dans Chrome ou Edge : l’icône d’installation à droite de la barre d’adresse.</p>'}</section>
+  <section><h3>Recettes de l’ancienne version</h3><p>Ajoute les 5 recettes créées dans la première version. Celles déjà présentes ne sont pas dupliquées.</p>
+  <div class="bar"><button type="button" id="old">Reprendre les anciennes recettes</button></div></section>
+  <section><h3>Copie de sécurité</h3><p>Télécharge toutes les recettes et les notes dans un fichier à garder (les photos restent en ligne). Le même bouton « Importer » permet de les remettre.</p>
+  <div class="bar"><button type="button" id="exp">Télécharger une copie</button><button type="button" id="imp">Importer un fichier</button><input type="file" id="impFile" accept=".json,application/json" hidden></div></section>
+  <section><h3>Cet appareil</h3><p>Pour retirer l’accès à cet appareil (par exemple un appareil prêté).</p>
+  <div class="bar"><button type="button" class="danger" id="out">Se déconnecter</button></div></section></div>`;
+  $('#back').onclick=()=>location.hash='accueil';
+  if($('#inst'))$('#inst').onclick=async()=>{installEvt.prompt();await installEvt.userChoice;installEvt=null;renderSettings()};
+  $('#old').onclick=async()=>{try{const list=await (await fetch('recettes-existantes.json')).json();await importList(list)}catch(e){say('Impossible : '+errTxt(e))}};
+  $('#exp').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(recipes,null,1)],{type:'application/json'}));a.download='recettes-'+new Date().toISOString().slice(0,10)+'.json';a.click()};
+  $('#imp').onclick=()=>$('#impFile').click();
+  $('#impFile').onchange=async ev=>{const f=ev.target.files[0];ev.target.value='';if(!f)return;try{await importList(JSON.parse(await f.text()))}catch(e){say('Ce fichier n’a pas pu être lu : '+errTxt(e))}};
+  $('#out').onclick=async()=>{await sb.auth.signOut().catch(()=>{});localStorage.removeItem(CACHE);location.hash='';location.reload()};
+}
+async function importList(list){
+  if(!Array.isArray(list))throw new Error('fichier inattendu');
+  let n=0;
+  for(const r of list){
+    if(!r||!r.titre||(r.id&&byId(r.id)))continue;
+    const id=r.id||newId(r.titre);
+    // Les photos de la première version ne sont pas reprises (il n’y en avait pas).
+    const d={...r,photo:/\.jpg$/.test(r.photo||'')?r.photo:'',galerie:(r.galerie||[]).filter(p=>/\.jpg$/.test(p.id||''))};
+    say(`Ajout de « ${r.titre} »…`);await putDoc(id,d);n++;
+  }
+  say(n?`${n} recette${n>1?'s':''} ajoutée${n>1?'s':''}.`:'Rien à ajouter : ces recettes sont déjà là.');
+}
+
+/* ---------- démarrage ---------- */
+async function start(){
+  started=true;
+  $('#addBtn').hidden=$('#setBtn').hidden=false;
+  try{recipes=JSON.parse(localStorage.getItem(CACHE)||'[]')}catch(e){recipes=[]}
+  loaded=recipes.length>0;route();
+  try{await loadAll();errMsg='';$('#offline').hidden=true}
+  catch(e){$('#offline').hidden=false;if(!recipes.length)errMsg='Impossible de charger les recettes : '+errTxt(e)}
+  loaded=true;refresh();
+  sb.channel('recettes').on('postgres_changes',{event:'*',schema:'public',table:'recettes'},p=>{
+    if(p.eventType==='DELETE')recipes=recipes.filter(r=>r.id!==p.old.id);
+    else{const rec={...p.new.data,id:p.new.id};const i=recipes.findIndex(x=>x.id===rec.id);if(i<0)recipes.push(rec);else recipes[i]=rec}
+    keepCopy();refresh();
+  }).subscribe();
+}
+// Met l'écran à jour quand la famille change quelque chose, sans déranger ce qu'on est en train de taper.
+function refresh(){
+  const h=location.hash;
+  if(h===''||h==='#accueil'){if(document.activeElement?.id!=='q'){renderList();showPhotos()}}
+  else if(h.startsWith('#r-')){const r=byId(h.slice(3));if(!r)return route();const ta=$('#notes');if(ta&&document.activeElement!==ta&&ta.value!==(r.notes||''))ta.value=r.notes||'';if(!document.querySelector('.lb'))renderGal(r)}
+}
+window.addEventListener('online',async()=>{if(started){try{await loadAll();$('#offline').hidden=true;refresh()}catch(e){}}});
+window.addEventListener('offline',()=>{if(started)$('#offline').hidden=false});
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=e;if(location.hash==='#reglages')renderSettings()});
+$('#addBtn').onclick=()=>location.hash='ajouter';
+$('#setBtn').onclick=()=>location.hash='reglages';
+window.addEventListener('hashchange',route);
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+
+(async()=>{
+  if(!sb)return renderNotReady();
+  const {data:{session}}=await sb.auth.getSession();
+  sb.auth.onAuthStateChange(ev=>{if(ev==='SIGNED_OUT'&&started)renderLogin('Reconnectez-vous avec le mot de passe familial.')});
+  session?start():renderLogin();
+})();
+}
