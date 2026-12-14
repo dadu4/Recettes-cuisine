@@ -170,7 +170,8 @@ header button{background:var(--sun);color:#1f1a16;border-color:var(--sun)}
 .chk[hidden]{display:none}
 .qs{position:absolute;right:14px;top:50%;transform:translateY(-50%);width:22px;height:22px;color:#8f877f;pointer-events:none}
 .qs[hidden]{display:none}
-.chips.filt{justify-content:center}
+.chips.filt{justify-content:center;margin-top:26px}
+.chip.all[aria-pressed=false]{background:var(--sun);border-color:var(--sun);color:#1f1a16}
 .chip.all{font-weight:700;padding:0 18px;font-size:1.05em}
 .acts{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
 @media(max-width:600px){.acts{width:100%;flex-wrap:nowrap}.acts button{flex:1}}
@@ -223,7 +224,7 @@ header .wrap{padding-top:calc(env(safe-area-inset-top) + 14px)}
  header .ico,header #addBtn .ico{display:block;margin:0;width:24px;height:24px}
  .hero{padding:0 0 14px}.hero p{margin-bottom:8px;font-size:14px}
  .chips{margin:10px 0;gap:6px}
- .hero+.wrap>.chips{gap:5px}
+ .hero+.wrap>.chips{gap:5px;margin-top:14px}
  .search{font-size:15px;padding:9px 12px}
  .hero+.wrap>.chips .chip{min-height:26px;height:26px;padding:0 9px;font-size:12px}
  .hero+.wrap>.chips .chip.all{font-size:13.5px;padding:0 13px;height:28px}
