@@ -1941,5 +1941,29 @@
   "maj": 1797252998260,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "pate-pizza-maison",
+  "titre": "Pâte à pizza maison",
+  "portions": "2 grandes pizzas",
+  "prep": "",
+  "cuisson": "",
+  "categories": [
+   "Plats"
+  ],
+  "ingredients": [
+   "500 g de farine (type 00 ou farine blanche)",
+   "300 ml d'eau tiède",
+   "7 g de levure boulangère sèche (ou 20 g de levure fraîche)",
+   "2 c. à soupe d'huile d'olive",
+   "1 c. à café de sel"
+  ],
+  "etapes": [],
+  "source": "Capture d'écran",
+  "notes": "Étapes à compléter.",
+  "cree": 1797253013601,
+  "maj": 1797253013601,
+  "photo": "",
+  "galerie": []
  }
 ]
