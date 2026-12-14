@@ -244,7 +244,7 @@ function renderForm(r){
     $('#photoFile').onchange=async ev=>{
       const f=ev.target.files[0];if(!f)return;
       refPhoto=await shrink(f,1800);
-      $('#impPanel').innerHTML=`<div class="panel"><p style="margin-top:0"><b>Recopiez la recette dans les cases en regardant la photo.</b> La photo sera gardée dans « Nos photos » de la recette, sous le nom « Recette d’origine ».</p><img class="ref" alt="Photo de la recette" src="${URL.createObjectURL(refPhoto)}"></div>`;
+      $('#impPanel').innerHTML=`<div class="panel"><p style="margin-top:0"><b>Recopiez la recette dans les cases en regardant la photo.</b> La photo sera gardée dans « Nos photos » de la recette, sous le nom « Recette d’origine ». <br><span class="small">Astuce : vous pouvez aussi envoyer la photo à Claude dans le projet ; il vous renvoie un fichier à ouvrir avec Réglages › Importer un fichier.</span></p><img class="ref" alt="Photo de la recette" src="${URL.createObjectURL(refPhoto)}"></div>`;
       $('#f_titre').focus();
     };
   }
