@@ -127,6 +127,43 @@ header button{background:var(--sun);color:#1f1a16;border-color:var(--sun)}
 #timer button{min-height:44px;background:var(--bg);color:var(--ink)}
 #timer.ring{background:var(--red);animation:pulse 1s infinite}
 @keyframes pulse{50%{opacity:.75}}
+.cook{padding-top:env(safe-area-inset-top)}
+.back{display:inline-flex;align-items:center;gap:4px;padding-left:4px}
+.back svg{width:28px;height:28px;flex:none}
+.colset{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.colset .chips{margin:6px 0;display:flex;flex-wrap:nowrap;gap:6px}
+.colset .chip{flex:1;width:auto;min-width:0;padding:0;min-height:40px}
+.rc{position:relative}
+.ck{position:absolute;top:8px;right:8px;z-index:1;width:26px;height:26px;border-radius:99px;background:rgba(255,255,255,.92);color:#9a948e;display:grid;place-items:center;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.ck.on{background:#2e7d32;color:#fff}
+.ck svg{width:16px;height:16px}.chk svg{width:24px;height:24px}.chk.inl svg{width:20px;height:20px}
+.himg{position:relative}
+.himg .cover{cursor:pointer}
+.himg .broken{display:none}
+.himg .chk{position:absolute;top:12px;right:12px;margin:0}
+.chk{width:44px;height:44px;min-height:0;padding:0;border-radius:99px;display:inline-grid;place-items:center;background:rgba(255,255,255,.95);color:#9a948e;border:1px solid var(--line);box-shadow:0 1px 5px rgba(0,0,0,.2)}
+.chk.on{background:#2e7d32;border-color:#2e7d32;color:#fff}
+.chk[hidden]{display:none}
+.chk.inl{width:34px;height:34px;margin-left:12px;vertical-align:middle}
+.thumbs{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px}
+.thumbs button{flex:none;width:72px;height:72px;padding:0;min-height:0;border-radius:10px;overflow:hidden;border:2px solid transparent;opacity:.75}
+.thumbs button[aria-pressed=true]{border-color:var(--red);opacity:1}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.steps li{grid-template-columns:40px minmax(0,1fr) auto}
+.steps .snote{margin:6px 0 0;color:var(--mute);font-size:.92em;font-style:italic}
+.steps .sed textarea{margin-top:8px;min-height:60px}
+.steps .sed .bar{margin:8px 0 0}
+.steps .sn{width:36px;height:36px;min-height:0;padding:0;background:none;border:0;color:#b8b0a8;display:grid;place-items:center}
+.steps .sn.has{color:var(--red)}
+.steps .sn svg{width:20px;height:20px}
+.cook .cnote{color:var(--mute);font-style:italic;font-size:clamp(17px,2vw,21px);margin:0 0 12px;display:flex;gap:8px;align-items:flex-start}
+.cook .cnote svg{width:20px;height:20px;flex:none;margin-top:4px}
+.nrow{display:flex;gap:8px;align-items:flex-start;margin-bottom:8px}
+.nrow textarea{flex:1;min-height:44px;resize:none;overflow:hidden}
+.nrow button{width:44px;height:44px;min-height:0;padding:0;flex:none}
+.esteps .sc{flex:1;display:flex;flex-direction:column;gap:6px}
+.esteps .sc textarea{flex:none}
+.esteps .snx{min-height:38px;font-size:15px;color:var(--mute);background:transparent}
 .chk{min-height:32px;padding:0 12px;border-radius:99px;font-size:14px;font-weight:500;background:var(--card);color:var(--muted,#777);margin:8px 0 4px}
 .chk[aria-pressed=true]{background:#2e7d32;border-color:#2e7d32;color:#fff}
 .esteps{list-style:none;padding:0;margin:0 0 10px;display:flex;flex-direction:column;gap:10px}
@@ -135,7 +172,7 @@ header button{background:var(--sun);color:#1f1a16;border-color:var(--sun)}
 .esteps textarea{flex:1;min-height:48px;resize:vertical;overflow:hidden}
 .esteps .sb{display:flex;gap:4px;flex:none}
 .esteps .sb button{min-height:44px;width:44px;padding:0;font-size:18px}
-@media(max-width:600px){.esteps li{flex-wrap:wrap}.esteps textarea{flex-basis:calc(100% - 44px)}.esteps .sb{margin-left:44px}}
+@media(max-width:600px){.esteps li{flex-wrap:wrap}.esteps .sc{flex-basis:calc(100% - 44px)}.esteps .sb{margin-left:44px}}
 @media(prefers-reduced-motion:no-preference){.rc{transition:transform .15s}.rc:hover{transform:translateY(-2px)}}
 
 .login{max-width:420px;margin:60px auto;padding:0 20px;text-align:center}
@@ -147,14 +184,15 @@ header button{background:var(--sun);color:#1f1a16;border-color:var(--sun)}
 .set p{margin:6px 0}
 .off{background:var(--ink);color:var(--bg);text-align:center;font-size:14px;padding:4px}
 header .gear{background:transparent;color:inherit;border-color:rgba(255,255,255,.5)}
-header .gear .ico{display:none}
+header .ico{display:none;width:24px;height:24px}
+header #addBtn .ico{display:inline-block;width:16px;height:16px;margin-right:6px;vertical-align:-2px}
+header .wrap{padding-top:calc(env(safe-area-inset-top) + 14px)}
 @media(max-width:700px),(max-height:500px){
- header .wrap{padding-block:8px;flex-wrap:nowrap;gap:8px}
+ header .wrap{padding-bottom:6px;padding-top:calc(env(safe-area-inset-top) + 14px);flex-wrap:nowrap;gap:10px}
  header h1{font-size:21px}
  header .lbl{display:none}
  header button{width:44px;height:44px;min-height:44px;padding:0;border-radius:99px;display:grid;place-items:center}
- header .big{font-size:28px;line-height:1;font-weight:500}
- header .gear .ico{display:block;font-size:24px;line-height:1}
+ header .ico,header #addBtn .ico{display:block;margin:0;width:24px;height:24px}
  .hero{padding:2px 0 14px}.hero p{margin-bottom:8px;font-size:14px}
  .chips{margin:10px 0;gap:6px}
  .hero+.wrap>.chips{gap:5px}
@@ -171,7 +209,7 @@ header .gear .ico{display:none}
 </head>
 <body>
 <div id="offline" class="off" hidden>Hors connexion : vous voyez les recettes enregistrées sur cet appareil.</div>
-<header><div class="wrap"><h1><a href="#accueil">Nos recettes</a></h1><button id="addBtn" type="button" aria-label="Ajouter une recette"><span class="big">+</span><span class="lbl"> Ajouter une recette</span></button><button id="setBtn" type="button" class="gear" aria-label="Réglages"><span class="ico">⚙</span><span class="lbl">Réglages</span></button></div></header>
+<header><div class="wrap"><h1><a href="#accueil">Nos recettes</a></h1><button id="addBtn" type="button" aria-label="Ajouter une recette"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg><span class="lbl">Ajouter une recette</span></button><button id="setBtn" type="button" class="gear" aria-label="Réglages"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.3" fill="none" stroke="currentColor" stroke-width="3.6" stroke-dasharray="3.26 3.26"/><circle cx="12" cy="12" r="6.3" fill="none" stroke="currentColor" stroke-width="2.6"/></svg><span class="lbl">Réglages</span></button></div></header>
 <main id="app"><div class="wrap empty">Chargement des recettes…</div></main>
 <script src="config.js"></script>
 <script src="supabase.js"></script>
