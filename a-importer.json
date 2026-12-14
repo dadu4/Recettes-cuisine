@@ -2053,5 +2053,40 @@
   "maj": 1797253190749,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "frites-butternut",
+  "titre": "Frites de courge butternut",
+  "portions": "",
+  "prep": "",
+  "cuisson": "",
+  "categories": [
+   "Végétarien",
+   "Apéro"
+  ],
+  "ingredients": [
+   "1 grosse courge butternut",
+   "4 c. à soupe d'huile d'olive",
+   "2 pincées de sel",
+   "1 c. à soupe de paprika fumé",
+   "1 c. à soupe d'origan",
+   "1 c. à soupe de poudre d'oignon",
+   "Parmesan râpé",
+   "Sauce :",
+   "4 c. à soupe de yaourt grec épais (ou crème épaisse)",
+   "2 c. à soupe de mayonnaise",
+   "1 c. à café de paprika fumé",
+   "1 c. à café de poudre d'oignon",
+   "Sel, poivre",
+   "Le jus d'un demi citron vert",
+   "Ciboulette fraîche"
+  ],
+  "etapes": [],
+  "source": "Capture d'écran",
+  "notes": "Étapes à compléter.",
+  "cree": 1797253229052,
+  "maj": 1797253229052,
+  "photo": "",
+  "galerie": []
  }
 ]
