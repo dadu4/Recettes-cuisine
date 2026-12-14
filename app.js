@@ -9,8 +9,11 @@ const sb=configured?supabase.createClient(C.supabaseUrl,C.supabaseKey):null;
 let gone=new Set(),recipes=[],loaded=false,started=false,filter='',cat='',editing=null,cookIdx=0,wake=null,errMsg='',refPhoto=null,installEvt=null;
 
 /* ---------- petites aides ---------- */
-// Tuiles par ligne : choix de cet appareil, sinon 1 sur téléphone, 3 sur tablette, 4 sur grand écran.
-const nCols=()=>Math.min(4,+localStorage.getItem('recettes-colonnes')||0)||(innerWidth<600?1:innerWidth<1100?3:4);
+// Tuiles par ligne : choix de cet appareil (un pour la verticale, un pour l'horizontale).
+// Sans choix : téléphone 1 en vertical / 3 en horizontal ; tablette 3 / 4.
+const isLand=()=>innerWidth>innerHeight;
+const nCols=o=>{const land=o?o==='h':isLand();const v=Math.min(4,+localStorage.getItem(land?'recettes-colonnes-h':'recettes-colonnes')||0);
+  if(v)return v;const phone=Math.min(innerWidth,innerHeight)<600;return land?(phone?3:4):(phone?1:(innerWidth<1100?3:4))};
 const byId=id=>recipes.find(r=>r.id===id);
 const allCats=()=>{const s=new Set();recipes.forEach(r=>(r.categories||[]).forEach(c=>s.add(c)));return [...s].sort((a,b)=>a.localeCompare(b,'fr'))};
 const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
@@ -116,7 +119,7 @@ function renderList(){
   const cats=q?allCats().filter(c=>c===cat||recipes.some(r=>(r.categories||[]).includes(c)&&norm([r.titre,(r.categories||[]).join(' '),(r.ingredients||[]).join(' ')].join(' ')).includes(q))):allCats();
   const cols=nCols();
   app.innerHTML=`<section class="hero"><div class="wrap"><p>${recipes.length} recette${recipes.length>1?'s':''} de la famille</p>
-  <div class="sbox"><input class="search" id="q" type="search" placeholder="Chercher une recette ou un ingrédient…" value="${esc(filter)}" aria-label="Chercher"><button type="button" id="qx" class="qx" aria-label="Effacer la recherche" ${filter?'':'hidden'}>×</button></div></div></section>
+  <div class="sbox"><input class="search" id="q" type="search" placeholder="Recette ou ingrédient…" value="${esc(filter)}" aria-label="Chercher"><button type="button" id="qx" class="qx" aria-label="Effacer la recherche" ${filter?'':'hidden'}>×</button></div></div></section>
   <div class="wrap"><div class="chips">${['',...cats].map(c=>`<button type="button" class="chip" data-c="${esc(c)}" aria-pressed="${c===cat}">${c?esc(c):'Toutes'}</button>`).join('')}</div>
   ${errMsg?`<div class="msg">${esc(errMsg)}</div>`:''}
   ${!loaded?'<p class="empty">Chargement des recettes…</p>':list.length?`<div class="grid cols" style="--cols:${cols}">${list.map(card).join('')}</div>`:`<p class="empty">${recipes.length?'Aucune recette ne correspond.':'Aucune recette pour l’instant. Touchez « Ajouter une recette » pour commencer, ou allez dans « Réglages » pour reprendre les recettes de l’ancienne version.'}</p>`}</div>`;
@@ -363,7 +366,7 @@ function renderSettings(){
   <div class="bar"><button type="button" class="ghost" id="back">← Toutes les recettes</button></div>
   <h2>Réglages</h2><div id="msg"></div>
   <section><h3>Tuiles par ligne sur cet appareil</h3><p>Choisissez combien de recettes s’affichent côte à côte. Chaque appareil garde son propre choix.</p>
-  <div class="chips" id="cols">${[1,2,3,4].map(n=>`<button type="button" class="chip" data-n="${n}" aria-pressed="${n===nCols()}">${n}</button>`).join('')}</div></section>
+  ${[['v','Appareil à la verticale'],['h','Appareil à l’horizontale']].map(([o,t])=>`<p class="small"><b>${t}</b></p><div class="chips cols" data-o="${o}">${[1,2,3,4].map(n=>`<button type="button" class="chip" data-n="${n}" aria-pressed="${n===nCols(o)}">${n}</button>`).join('')}</div>`).join('')}</section>
   <section><h3>Installer sur cet appareil</h3>
   ${installed?'<p>L’application est déjà installée ici.</p>':installEvt?'<p>Ajoute l’icône « Recettes » sur cet appareil.</p><div class="bar"><button type="button" class="pri" id="inst">Installer l’application</button></div>':ios?'<p>Sur iPad ou iPhone, dans Safari : touchez le bouton <b>Partager</b> (le carré avec une flèche), puis <b>Sur l’écran d’accueil</b>.</p>':'<p>Sur Android, dans Chrome : menu <b>⋮</b>, puis <b>Installer l’application</b> ou <b>Ajouter à l’écran d’accueil</b>.<br>Sur ordinateur, dans Chrome ou Edge : l’icône d’installation à droite de la barre d’adresse.</p>'}</section>
   <section><h3>Recettes préparées par Claude</h3><p>Ajoute les recettes que vous avez envoyées à Claude (photos, liens). Celles déjà présentes ne sont pas dupliquées.</p>
@@ -373,7 +376,7 @@ function renderSettings(){
   ${C.motDePasse===false?'':`<section><h3>Cet appareil</h3><p>Pour retirer l’accès à cet appareil (par exemple un appareil prêté).</p>
   <div class="bar"><button type="button" class="danger" id="out">Se déconnecter</button></div></section>`}</div>`;
   $('#back').onclick=()=>location.hash='accueil';
-  app.querySelectorAll('#cols .chip').forEach(b=>b.onclick=()=>{localStorage.setItem('recettes-colonnes',b.dataset.n);app.querySelectorAll('#cols .chip').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+  app.querySelectorAll('.cols .chip').forEach(b=>b.onclick=()=>{const g=b.parentNode;localStorage.setItem(g.dataset.o==='h'?'recettes-colonnes-h':'recettes-colonnes',b.dataset.n);g.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b))});
   if($('#inst'))$('#inst').onclick=async()=>{installEvt.prompt();await installEvt.userChoice;installEvt=null;renderSettings()};
   $('#claude').onclick=async()=>{try{
     const get=f=>fetch(f+'?'+Date.now(),{cache:'no-store'}).then(r=>r.json());
@@ -438,6 +441,8 @@ window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=
 $('#addBtn').onclick=()=>location.hash='ajouter';
 $('#setBtn').onclick=()=>location.hash='reglages';
 window.addEventListener('hashchange',route);
+// Quand on tourne l'appareil, la liste se refait avec le bon nombre de tuiles.
+let lastLand=isLand();window.addEventListener('resize',()=>{if(isLand()!==lastLand){lastLand=isLand();const g=document.querySelector('.grid.cols');if(g)g.style.setProperty('--cols',nCols())}});
 // Nouvelle version de l'application : elle s'installe toute seule, puis la page se recharge (sauf pendant une saisie).
 if('serviceWorker' in navigator){
   const busy=()=>/^#(ajouter|modifier|cuisine)/.test(location.hash)||tEnd>0||/^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName||'');
