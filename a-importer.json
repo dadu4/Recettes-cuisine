@@ -1417,5 +1417,48 @@
   "maj": 1797251949619,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "gyozas",
+  "titre": "Gyozas au poulet",
+  "portions": "25 gyozas",
+  "prep": "",
+  "cuisson": "10 min",
+  "categories": [
+   "Apéro",
+   "Entrées",
+   "Plats"
+  ],
+  "ingredients": [
+   "Pâte :",
+   "Farine",
+   "Sel",
+   "Eau chaude",
+   "Farce :",
+   "Poulet",
+   "Oignons",
+   "Ail",
+   "Gingembre",
+   "Pâte de piment",
+   "Sauce soja",
+   "Fécule de maïs",
+   "Cuisson :",
+   "Huile de sésame",
+   "Un peu d'eau"
+  ],
+  "etapes": [
+   "Pâte : mélanger la farine, le sel et l'eau chaude à la fourchette. Former une boule et la pétrir 5 min.",
+   "Étaler la pâte très finement et découper des cercles à l'emporte-pièce.",
+   "Farce : mixer le poulet avec les oignons, l'ail, le gingembre, la pâte de piment, la sauce soja et la fécule de maïs.",
+   "Garnir les cercles de farce, humidifier les bords et replier la pâte pour former les gyozas.",
+   "Dans une poêle avec un peu d'huile de sésame, faire griller les gyozas 3 à 4 min.",
+   "Quand ils sont colorés, ajouter un petit fond d'eau, couvrir et cuire environ 5 min."
+  ],
+  "source": "Note (capture d'écran)",
+  "notes": "La recette ne donne pas les quantités : à compléter avec « Modifier » après un premier essai.",
+  "cree": 1797251975644,
+  "maj": 1797251975644,
+  "photo": "",
+  "galerie": []
  }
 ]
