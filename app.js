@@ -157,8 +157,7 @@ function ingList(r,prefix,hot){
 /* ---------- fiche recette ---------- */
 function renderDetail(r){
   app.innerHTML=`<div class="wrap det">
-  <div class="bar">${backBtn('back','Toutes les recettes')}<span class="sp"></span>
-  <button type="button" id="edit">Modifier</button><button type="button" class="pri" id="cook">Mode cuisine</button></div>
+  <div class="bar">${backBtn('back','Toutes les recettes')}<span class="acts"><button type="button" id="edit">Modifier</button><button type="button" class="pri" id="cook">Mode cuisine</button></span></div>
   <div id="heroBox"></div>
   <h2>${esc(r.titre)}<button type="button" class="chk inl" id="chk2" hidden></button></h2><div class="meta">${esc(timeTxt(r))}</div>
   <div class="tags">${(r.categories||[]).map(c=>`<span class="tag">${esc(c)}</span>`).join('')}</div>
