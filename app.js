@@ -303,7 +303,7 @@ function renderCook(r){
   <div class="body"><div class="side"><h3>Ingrédients</h3><ul class="ing">${ingList(r,'c',hot)}</ul></div>
   <div class="main"><div class="flow" id="flow">${N?flow:'<p class="big">Aucune étape.</p>'}</div>
   <div class="foot"><div class="prog" role="progressbar" aria-valuemin="1" aria-valuemax="${N}" aria-valuenow="${cookIdx+1}">${st.map((_,i)=>`<button type="button" data-i="${i}" class="${i<cookIdx?'done':i===cookIdx?'now':''}" aria-label="Aller à l’étape ${i+1}"></button>`).join('')}</div>
-  <div class="nav"><button type="button" id="prev" ${cookIdx?'':'disabled'}>← Précédente</button><button type="button" class="pri" id="next">${cookIdx<N-1?'Suivante →':'Terminé'}</button></div></div></div></div></div>`;
+  <div class="nav"><button type="button" id="prev" ${cookIdx?'':'disabled'}>${ICON.back}<span>Précédente</span></button><button type="button" class="pri" id="next">${cookIdx<N-1?`<span>Suivante</span>${ICON.back.replace('<svg ','<svg class="fw" ')}`:'Terminé'}</button></div></div></div></div></div>`;
   const go=i=>{cookIdx=i;renderCook(r)};
   $('#close').onclick=()=>location.hash='r-'+r.id;
   $('#prev').onclick=()=>go(cookIdx-1);
@@ -521,6 +521,9 @@ window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=
 $('#addBtn').onclick=()=>location.hash='ajouter';
 $('#setBtn').onclick=()=>location.hash='reglages';
 window.addEventListener('hashchange',route);
+// Le bandeau rouge se cache quand on descend et revient dès qu'on remonte un peu.
+let lastY=scrollY;window.addEventListener('scroll',()=>{const y=scrollY,h=document.querySelector('header');if(!h)return;
+  if(y<80||y<lastY-4)h.classList.remove('hid');else if(y>lastY+4)h.classList.add('hid');if(Math.abs(y-lastY)>4)lastY=y},{passive:true});
 // Quand on tourne l'appareil, la liste se refait avec le bon nombre de tuiles.
 let lastLand=isLand();window.addEventListener('resize',()=>{if(isLand()!==lastLand){lastLand=isLand();const g=document.querySelector('.grid.cols');if(g)g.style.setProperty('--cols',nCols())}});
 // Nouvelle version de l'application : elle s'installe toute seule, puis la page se recharge (sauf pendant une saisie).
