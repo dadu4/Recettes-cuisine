@@ -1907,5 +1907,39 @@
   "maj": 1797252967857,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "baked-potatoes-saumon",
+  "titre": "Baked potatoes au saumon",
+  "portions": "",
+  "prep": "15 min",
+  "cuisson": "1 h",
+  "categories": [
+   "Plats"
+  ],
+  "ingredients": [
+   "Pommes de terre (1 par personne)",
+   "Papier d'aluminium",
+   "Huile de tournesol",
+   "Sel",
+   "Pavés de saumon",
+   "Farce :",
+   "Fromage frais aux herbes",
+   "Crème fraîche",
+   "Un peu de lait"
+  ],
+  "etapes": [
+   "Pour chaque pomme de terre, étaler un peu d'huile de tournesol et de sel sur une feuille d'aluminium. Poser la pomme de terre, remettre un peu d'huile et de sel, puis fermer le papier.",
+   "Cuire les pommes de terre 1 h au four à 200 °C.",
+   "Cuire les pavés de saumon 15 min au four.",
+   "Préparer la farce : mélanger le fromage frais, la crème fraîche et un peu de lait.",
+   "Dressage : entailler les pommes de terre sur le dessus, les ouvrir un peu, puis garnir de saumon et de farce."
+  ],
+  "source": "Note (capture d'écran)",
+  "notes": "",
+  "cree": 1797252998260,
+  "maj": 1797252998260,
+  "photo": "",
+  "galerie": []
  }
 ]
