@@ -866,9 +866,9 @@
  },
  {
   "id": "boeuf-sauce-poivre-noir",
-  "titre": "Bœuf sauté, sauce au poivre noir",
-  "portions": "",
-  "prep": "30 min + marinade",
+  "titre": "Bœuf au poivre (sauce au poivre noir maison)",
+  "portions": "4",
+  "prep": "15 min + 30 min de marinade",
   "cuisson": "15 min",
   "categories": [
    "Plats"
@@ -891,9 +891,18 @@
    "500 g de bœuf (bavette, filet, faux-filet, haut de surlonge)",
    "1 c. à soupe de sauce soja claire",
    "1 c. à soupe de vin de cuisson Shaoxing",
-   "Pour la cuisson :",
-   "Huile",
-   "Légumes au choix (liste non visible sur la capture)",
+   "2 c. à café de fécule de maïs",
+   "2 c. à café d'huile de canola",
+   "1 c. à café et demie de sucre",
+   "1 c. à café de bicarbonate de soude (facultatif)",
+   "Légumes :",
+   "3 gousses d'ail en tranches fines",
+   "75 g d'oignon jaune en morceaux de 2-3 cm",
+   "100 g de poivron rouge en morceaux de 2-3 cm",
+   "100 g de poivron vert en morceaux de 2-3 cm",
+   "Pour servir :",
+   "190 à 250 ml de sauce au poivre maison",
+   "Huile pour le wok",
    "Riz jasmin"
   ],
   "etapes": [
@@ -905,12 +914,13 @@
    "Remettre un peu d'huile et faire revenir les légumes environ 3 min.",
    "Ajouter la sauce au poivre et cuire 1 min 30 (commencer avec environ 190 ml si vous ne servez pas de riz). Ajouter le bœuf et mélanger 30 s. Goûter, rajouter de la sauce si besoin, puis servir avec du riz jasmin."
   ],
-  "source": "Captures d'écran",
-  "notes": "La liste des légumes n'apparaissait pas sur les captures : à compléter avec « Modifier ».",
+  "source": "https://christinapotvin.com/boeuf-au-poivre/",
+  "notes": "",
   "cree": 1797251508357,
-  "maj": 1797251508357,
+  "maj": 1797251591345,
   "photo": "",
-  "galerie": []
+  "galerie": [],
+  "image": "https://i0.wp.com/christinapotvin.com/wp-content/uploads/2023/08/Boeuf-au-poivre.jpg"
  },
  {
   "id": "gaufres-liegeoises",
@@ -974,6 +984,82 @@
   "notes": "",
   "cree": 1797251550318,
   "maj": 1797251550318,
+  "photo": "",
+  "galerie": []
+ },
+ {
+  "id": "teriyaki-boeuf",
+  "titre": "Teriyaki de bœuf",
+  "portions": "4",
+  "prep": "20 min + 30 min de marinade",
+  "cuisson": "15 min",
+  "categories": [
+   "Plats"
+  ],
+  "ingredients": [
+   "500 g de steaks de bœuf",
+   "2 gousses d'ail",
+   "1 c. à café de gingembre râpé",
+   "6 c. à soupe de sauce soja",
+   "3 c. à soupe de vinaigre de riz",
+   "40 g de sucre de canne roux ou cassonade",
+   "3 c. à soupe d'huile de sésame",
+   "20 g de graines de sésame",
+   "1 botte de ciboulette",
+   "2 carottes",
+   "240 g de riz basmati"
+  ],
+  "etapes": [
+   "Couper les steaks en lanières, hacher l'ail, éplucher les carottes et les couper en bâtonnets.",
+   "Dans un grand bol, mélanger le gingembre, la sauce soja, le vinaigre de riz, l'ail et la cassonade. Ajouter le bœuf, mélanger et laisser mariner 30 min au frais.",
+   "Cuire le riz selon le paquet.",
+   "Au wok, faire sauter les carottes 5 min avec 1 c. à soupe d'huile de sésame, puis les réserver.",
+   "Verser le reste de l'huile, saisir rapidement le bœuf pour bien le colorer, puis ajouter la marinade et cuire encore 30 s.",
+   "Servir le riz et les carottes en assiette creuse, ajouter le bœuf, puis parsemer de graines de sésame et de ciboulette ciselée."
+  ],
+  "source": "https://www.750g.com/teriyaki-de-boeuf-r205801.htm",
+  "image": "https://static.750g.com/images/1200-630/4ce031f95bf97eb33a54e19869b5bcb1/teriyaki-de-boeuf.jpg",
+  "notes": "",
+  "cree": 1797251591345,
+  "maj": 1797251591345,
+  "photo": "",
+  "galerie": []
+ },
+ {
+  "id": "mini-quiches-jambon",
+  "titre": "Mini-quiches sans pâte au jambon",
+  "portions": "15 mini-quiches",
+  "prep": "10 min",
+  "cuisson": "20-30 min",
+  "categories": [
+   "Apéro",
+   "Entrées",
+   "Rapide"
+  ],
+  "ingredients": [
+   "3 œufs",
+   "150 g d'allumettes de jambon",
+   "60 g de gruyère râpé",
+   "15 g de parmesan râpé",
+   "20 cl de lait demi-écrémé",
+   "1 c. à soupe de farine",
+   "Noix de muscade",
+   "Sel, poivre",
+   "Huile pour le moule"
+  ],
+  "etapes": [
+   "Préchauffer le four à 180 °C.",
+   "Mélanger le jambon, le gruyère et le parmesan dans un bol.",
+   "Dans un saladier, battre les œufs avec le lait, la farine, une pincée de muscade, du sel et du poivre.",
+   "Huiler un moule à muffins et répartir le mélange jambon-fromages au fond de chaque empreinte.",
+   "Verser l'appareil aux œufs par-dessus.",
+   "Cuire 20 à 30 min, jusqu'à ce que les quiches soient bien dorées, puis les laisser reposer quelques minutes sur une grille."
+  ],
+  "source": "https://www.750g.com/mini-quiches-sans-pate-au-jambon-la-recette-ultra-pratique-a-faire-simplement-dans-un-moule-a-muffins-a40032.htm",
+  "image": "https://static.750g.com/images/1200-675/42e42fe5413f35020fc6c4d734eaa3db/quiche-sans-pate-580771534.jpeg",
+  "notes": "Se gardent 2 jours au frigo et se réchauffent quelques minutes au four. Variantes : cantal, cheddar, raclette… ou curry, paprika fumé à la place de la muscade.",
+  "cree": 1797251591345,
+  "maj": 1797251591345,
   "photo": "",
   "galerie": []
  }
