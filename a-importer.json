@@ -838,5 +838,112 @@
   "maj": 1797250747068,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "sauce-bolognese-24",
+  "titre": "Sauce bolognèse (grande quantité)",
+  "portions": "24",
+  "prep": "",
+  "cuisson": "",
+  "categories": [
+   "Plats",
+   "Sauces",
+   "Pâtes"
+  ],
+  "ingredients": [
+   "1800 g de viande hachée",
+   "2 à 3 gros oignons",
+   "5 carottes",
+   "3 à 4 grands bocaux de sauce tomate"
+  ],
+  "etapes": [],
+  "source": "Note (capture d'écran)",
+  "notes": "Recette faite pour 24 personnes. La note ne donne pas les étapes : à compléter avec « Modifier ».\n\nPour des lasagnes : trop de viande hachée et pas assez de pâtes, du coup tout était mou et ça ne se tenait pas. Mettre au moins 4 couches de pâtes.",
+  "cree": 1797251391483,
+  "maj": 1797251391483,
+  "photo": "",
+  "galerie": []
+ },
+ {
+  "id": "boeuf-sauce-poivre-noir",
+  "titre": "Bœuf sauté, sauce au poivre noir",
+  "portions": "",
+  "prep": "30 min + marinade",
+  "cuisson": "15 min",
+  "categories": [
+   "Plats"
+  ],
+  "ingredients": [
+   "Sauce au poivre noir (env. 500 ml) :",
+   "13 g de poivre noir en grains",
+   "375 ml de bouillon de bœuf",
+   "3 c. à soupe de sauce d'huîtres",
+   "2 c. à soupe de ketchup",
+   "2 c. à soupe de cassonade",
+   "1 c. à soupe de sauce soja claire",
+   "2 c. à café de sauce soja foncée",
+   "1 c. à café de vinaigre de riz",
+   "1 c. à café d'ail en poudre",
+   "1 c. à café de sel",
+   "5 c. à café de fécule de maïs",
+   "5 c. à café d'eau",
+   "Marinade du bœuf :",
+   "500 g de bœuf (bavette, filet, faux-filet, haut de surlonge)",
+   "1 c. à soupe de sauce soja claire",
+   "1 c. à soupe de vin de cuisson Shaoxing",
+   "Pour la cuisson :",
+   "Huile",
+   "Légumes au choix (liste non visible sur la capture)",
+   "Riz jasmin"
+  ],
+  "etapes": [
+   "Couper le bœuf perpendiculairement aux fibres, en petites tranches d'une bouchée et de 2 à 3 mm d'épaisseur. Mélanger avec la marinade et laisser mariner au moins 30 min.",
+   "Torréfier les grains de poivre quelques minutes à sec dans une poêle à feu moyen. Quand ils commencent à sauter, retirer du feu, laisser refroidir puis moudre au moulin à épices.",
+   "Dans une petite casserole, mettre le poivre moulu et tous les ingrédients de la sauce sauf la fécule et l'eau. Porter à ébullition à feu moyen et laisser bouillir 5 min à découvert en remuant de temps en temps.",
+   "Mélanger la fécule et l'eau dans un bol, verser dans la sauce en remuant et reporter à ébullition. Quand la sauce a épaissi, retirer du feu, couvrir et réserver.",
+   "Dans un wok bien chaud avec un peu d'huile, saisir la moitié de la viande 1 min sans remuer, puis remuer et cuire encore 1 à 2 min. Réserver sur une assiette et faire de même avec le reste.",
+   "Remettre un peu d'huile et faire revenir les légumes environ 3 min.",
+   "Ajouter la sauce au poivre et cuire 1 min 30 (commencer avec environ 190 ml si vous ne servez pas de riz). Ajouter le bœuf et mélanger 30 s. Goûter, rajouter de la sauce si besoin, puis servir avec du riz jasmin."
+  ],
+  "source": "Captures d'écran",
+  "notes": "La liste des légumes n'apparaissait pas sur les captures : à compléter avec « Modifier ».",
+  "cree": 1797251508357,
+  "maj": 1797251508357,
+  "photo": "",
+  "galerie": []
+ },
+ {
+  "id": "gaufres-liegeoises",
+  "titre": "Gaufres liégeoises",
+  "portions": "6",
+  "prep": "20 min + 1 h de repos",
+  "cuisson": "20 min",
+  "categories": [
+   "Desserts"
+  ],
+  "ingredients": [
+   "375 g de farine",
+   "22 cl de lait tiède",
+   "1 sachet de levure de boulanger (type briochin)",
+   "2 œufs",
+   "1 sachet de sucre vanillé",
+   "150 g de beurre fondu",
+   "100 g de sucre perlé",
+   "1 pincée de sel"
+  ],
+  "etapes": [
+   "Mélanger la farine, le sucre vanillé et le sel. Faire un puits et y casser les œufs.",
+   "Délayer la levure dans le lait tiède, puis l'ajouter au mélange.",
+   "Bien mélanger à la cuillère ou à la spatule : la pâte doit être assez compacte. Laisser reposer 30 min à température ambiante, à l'abri des courants d'air.",
+   "Ajouter le beurre fondu et le sucre perlé, et bien mélanger. La pâte se détend un peu. Laisser reposer encore au moins 20 à 30 min.",
+   "Déposer une bonne cuillère à soupe de pâte au centre du gaufrier bien chaud. Surveiller : la cuisson est rapide, les gaufres sont prêtes dès qu'elles sont bien dorées."
+  ],
+  "source": "https://cuisine.journaldesfemmes.fr/recette/326281-gaufres-liegeoises",
+  "image": "https://img-3.journaldesfemmes.fr/4B5P5qszOMD1WYI59ttHl1s2MdI=/800x600/08e5ca84b9d74ae7a4df9ead24123f6e/ccmcms-jdf/39917892.jpg",
+  "notes": "Nos ajustements : 2 œufs, 80 g de sucre au lieu de 100 g, 100 g de beurre au lieu de 150 g.",
+  "cree": 1797251520678,
+  "maj": 1797251520678,
+  "photo": "",
+  "galerie": []
  }
 ]
