@@ -1062,5 +1062,45 @@
   "maj": 1797251591345,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "lentilles-corail-curry",
+  "titre": "Lentilles corail au curry",
+  "portions": "4",
+  "prep": "10 min",
+  "cuisson": "15 min",
+  "categories": [
+   "Plats",
+   "Végétarien",
+   "Rapide"
+  ],
+  "ingredients": [
+   "200 g de lentilles corail",
+   "Tomates (1 dans la recette, nous en mettons plus)",
+   "Poivrons",
+   "Noix de cajou",
+   "1 oignon",
+   "2 gousses d'ail",
+   "Huile",
+   "1 piment oiseau",
+   "Curry (environ 1 c. à café)",
+   "Sel, poivre",
+   "Coriandre fraîche (facultatif)",
+   "Riz ou céréales au choix"
+  ],
+  "etapes": [
+   "Faire revenir l'oignon et l'ail émincés dans l'huile.",
+   "Ajouter les poivrons en dés, les tomates épépinées en petits cubes, le piment émincé, les lentilles rincées, le curry, du sel et du poivre.",
+   "Couvrir d'eau pour dépasser les lentilles de 1 à 2 cm. Porter à ébullition, couvrir et cuire environ 15 min en surveillant : elles cuisent vite et tournent en purée si on les oublie.",
+   "Ajouter les noix de cajou à la fin.",
+   "Servir avec du riz, parsemé de coriandre."
+  ],
+  "source": "https://www.marmiton.org/recettes/recette_lentilles-corail-au-curry_40286.aspx",
+  "image": "https://assets.afcdn.com/recipe/20220916/135157_w1024cx671cy1055cxt0cyt0cxb1414cyb2121.webp",
+  "notes": "Notre version : on rajoute tomates, poivrons et noix de cajou.",
+  "cree": 1797251612248,
+  "maj": 1797251612248,
+  "photo": "",
+  "galerie": []
  }
 ]
