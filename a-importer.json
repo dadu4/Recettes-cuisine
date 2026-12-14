@@ -1947,7 +1947,7 @@
   "titre": "Pâte à pizza maison",
   "portions": "2 grandes pizzas",
   "prep": "20 min + 1 h 45 à 2 h 15 de repos",
-  "cuisson": "",
+  "cuisson": "8-12 min",
   "categories": [
    "Plats"
   ],
@@ -1964,12 +1964,15 @@
    "Ajouter l'eau avec la levure et l'huile d'olive.",
    "Pétrir 8 à 10 min, jusqu'à obtenir une pâte souple et élastique.",
    "Couvrir d'un linge propre et laisser lever 1 h 30 à 2 h dans un endroit tiède : la pâte doit doubler de volume.",
-   "Diviser en deux boules et laisser reposer encore 15 min avant de les étaler."
+   "Diviser en deux boules et laisser reposer encore 15 min avant de les étaler.",
+   "Préchauffer le four au maximum (250 °C si possible).",
+   "Étaler les pâtes et les garnir.",
+   "Enfourner 8 à 12 min, selon le four."
   ],
   "source": "Capture d'écran",
-  "notes": "",
+  "notes": "Conseil : pour une pâte moelleuse avec des bords un peu croustillants, ne pas trop l'aplatir au rouleau, mais plutôt l'étirer avec les mains.",
   "cree": 1797253013601,
-  "maj": 1797253023746,
+  "maj": 1797253033104,
   "photo": "",
   "galerie": []
  }
