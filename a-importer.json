@@ -558,5 +558,44 @@
   "maj": 1797250567392,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "pains-au-lait-pepites",
+  "titre": "Pains au lait maison aux pépites de chocolat",
+  "portions": "",
+  "prep": "20 min",
+  "cuisson": "15-20 min",
+  "categories": [
+   "Desserts",
+   "Gâteaux"
+  ],
+  "ingredients": [
+   "500 g de farine",
+   "250 g de lait entier tiède",
+   "60 g de sucre",
+   "1 blanc d'œuf",
+   "Vanille en poudre ou arôme",
+   "70 g d'huile neutre",
+   "20 g de levure fraîche",
+   "4 g de sel",
+   "100 g de pépites de chocolat",
+   "Pour la dorure :",
+   "1 jaune d'œuf + un peu de lait"
+  ],
+  "etapes": [
+   "Mettre tous les ingrédients (sauf les pépites) dans le bol du robot et pétrir environ 15 min à vitesse moyenne.",
+   "Laisser pousser 1 h 30 à température ambiante : la pâte doit doubler de volume.",
+   "Dégazer la pâte et ajouter les pépites de chocolat.",
+   "Diviser en plusieurs boules et leur donner la forme de pains au lait.",
+   "Laisser pousser encore 1 h.",
+   "Badigeonner de dorure (jaune d'œuf + lait) et faire des entailles sur le dessus.",
+   "Cuire 15 à 20 min à 180 °C."
+  ],
+  "source": "https://www.instagram.com/reel/DOJUEXQDGDE/",
+  "notes": "Temps de pousse : 2 h 30 en tout.",
+  "cree": 1797250634670,
+  "maj": 1797250634670,
+  "photo": "",
+  "galerie": []
  }
 ]
