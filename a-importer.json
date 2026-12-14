@@ -597,5 +597,246 @@
   "maj": 1797250634670,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "gateau-biscome-tata-titine",
+  "titre": "Gâteau biscôme (recette de Tata Titine)",
+  "portions": "1 plaque ronde de 30 cm",
+  "prep": "10 min",
+  "cuisson": "30 min",
+  "categories": [
+   "Desserts",
+   "Gâteaux",
+   "Noël"
+  ],
+  "ingredients": [
+   "2 œufs",
+   "3/4 de tasse de sucre",
+   "2 tasses de farine",
+   "2 pincées de sel",
+   "1 tasse de lait tiède",
+   "4 grosses c.s. de miel fondu",
+   "1 paquet de poudre à lever",
+   "1 grosse c.s. d'épices à biscômes"
+  ],
+  "etapes": [
+   "Mélanger tous les ingrédients.",
+   "Huiler une plaque ronde de 30 cm de diamètre et y verser la pâte.",
+   "Cuire 30 min à 200 °C."
+  ],
+  "notes": "Pour une grande plaque : doubler les quantités et ajouter 5 min de cuisson.",
+  "image": "",
+  "source": "Dossier Recettes de David",
+  "cree": 1797250747068,
+  "maj": 1797250747068,
+  "photo": "",
+  "galerie": []
+ },
+ {
+  "id": "biscomes",
+  "titre": "Biscômes",
+  "portions": "environ 40 biscômes",
+  "prep": "30 min + 1 nuit de repos",
+  "cuisson": "5-7 min",
+  "categories": [
+   "Desserts",
+   "Noël"
+  ],
+  "ingredients": [
+   "Pâte :",
+   "1 œuf",
+   "25 g de sucre",
+   "38 g de beurre ou margarine",
+   "250 g de miel",
+   "50 g de sucre",
+   "1,5 c.c. de bicarbonate d'ammoniac",
+   "450 g de farine",
+   "2 c.s. d'épices pour pain d'épice",
+   "Glaçage :",
+   "Sucre glace + un peu d'eau"
+  ],
+  "etapes": [
+   "Blanchir l'œuf avec les 25 g de sucre dans un grand plat (au fouet électrique).",
+   "Chauffer dans une poêle le beurre, le miel et les 50 g de sucre en mélangeant bien. Verser dans le plat.",
+   "Ajouter le bicarbonate d'ammoniac et bien mélanger.",
+   "Mélanger la farine et les épices, puis les ajouter.",
+   "Pétrir légèrement et laisser reposer au frais au moins une nuit.",
+   "Préchauffer le four à 200 °C.",
+   "Abaisser la pâte à 1 cm d'épaisseur et découper les formes.",
+   "Cuire environ 5 min pour des formes normales, ou 7 min pour des biscômes ronds de 8 cm.",
+   "Glacer légèrement les biscômes."
+  ],
+  "notes": "",
+  "image": "https://dadu4.github.io/Recettes-cuisine/photos/biscomes.jpg",
+  "source": "Dossier Recettes de David",
+  "cree": 1797250747068,
+  "maj": 1797250747068,
+  "photo": "",
+  "galerie": []
+ },
+ {
+  "id": "cuchaule",
+  "titre": "Cuchaule",
+  "portions": "3 cuchaules moyennes",
+  "prep": "30 min + 3 h 30 de levée",
+  "cuisson": "30 min",
+  "categories": [
+   "Pains"
+  ],
+  "ingredients": [
+   "550 g de farine",
+   "5 c.s. de sucre (bien pleines)",
+   "1 c.c. de sel",
+   "1/2 cube de levure",
+   "3 dl de lait entier (3,5 %)",
+   "40 g de beurre",
+   "180 mg de safran",
+   "Pour dorer :",
+   "Jaune d'œuf + lait ou crème"
+  ],
+  "etapes": [
+   "Mettre dans le robot (Monsieur Cuisine) la farine, le sucre et le sel.",
+   "Délayer la levure dans un petit fond d'eau froide.",
+   "Fondre doucement le beurre dans une petite casserole, puis ajouter 2,5 dl de lait.",
+   "Chauffer les 0,5 dl de lait restant au micro-ondes (bien chaud) et y diluer le safran.",
+   "Verser ce lait au safran dans la casserole et mélanger.",
+   "Attendre que le mélange soit tiède (trop chaud, il tuerait la levure).",
+   "Verser le mélange puis la levure dans le robot et laisser pétrir (fonction malaxer).",
+   "Couvrir et laisser lever 3 heures.",
+   "Former les cuchaules, faire 4-5 traits verticaux et 4-5 traits en diagonale.",
+   "Badigeonner de jaune d'œuf + lait ou crème. Laisser lever 30 min.",
+   "Cuire 25 min à 190 °C, puis 5 min à 180 °C."
+  ],
+  "notes": "Faire les cuchaules l'une après l'autre. 30 min de cuisson en tout pour 3 cuchaules moyennes.",
+  "image": "https://dadu4.github.io/Recettes-cuisine/photos/cuchaule.jpg",
+  "source": "Dossier Recettes de David",
+  "cree": 1797250747068,
+  "maj": 1797250747068,
+  "photo": "",
+  "galerie": []
+ },
+ {
+  "id": "roules-cannelle",
+  "titre": "Roulés à la cannelle",
+  "portions": "15 roulés",
+  "prep": "40 min + 2 h 30 de levée",
+  "cuisson": "25 min",
+  "categories": [
+   "Desserts"
+  ],
+  "ingredients": [
+   "Pâte :",
+   "500 g de farine",
+   "100 g de beurre bien froid",
+   "2,5 dl de lait",
+   "1 sachet de levure de boulanger ou 1/2 cube de levure fraîche",
+   "60 g de sucre blanc",
+   "1 c.c. de sel",
+   "1 œuf",
+   "Farce :",
+   "75 g de beurre fondu",
+   "90 g de sucre roux",
+   "4,5 c.c. de cannelle moulue",
+   "Glaçage :",
+   "120 g de sucre glace",
+   "1 blanc d'œuf"
+  ],
+  "etapes": [
+   "Dissoudre la levure dans le lait tiède.",
+   "Dans un saladier, mettre la levure, la farine, le sel, le sucre et l'œuf. Pétrir 10 min.",
+   "Ajouter le beurre en morceaux et pétrir encore 10 min.",
+   "Laisser lever 1 h 30 sous un torchon : la pâte doit doubler.",
+   "Mélanger le beurre fondu, le sucre roux et la cannelle.",
+   "Étaler la pâte en rectangle sur un plan fariné et la couvrir du mélange à la cannelle.",
+   "Rouler la pâte sur elle-même pour former un boudin.",
+   "Couper en tranches (roulés individuels ou couronne).",
+   "Couvrir d'un linge et laisser lever 45 min à 1 h.",
+   "Préchauffer le four à 180 °C et cuire 25 min.",
+   "Glaçage : mélanger le sucre glace et le blanc d'œuf, verser sur les roulés refroidis."
+  ],
+  "notes": "La pâte colle beaucoup : la pétrir dans le Monsieur Cuisine.",
+  "image": "https://dadu4.github.io/Recettes-cuisine/photos/roules-cannelle.jpg",
+  "source": "Dossier Recettes de David",
+  "cree": 1797250747068,
+  "maj": 1797250747068,
+  "photo": "",
+  "galerie": []
+ },
+ {
+  "id": "tresse",
+  "titre": "Tresse",
+  "portions": "2 grandes tresses",
+  "prep": "20 min + 3 h 30 de levée",
+  "cuisson": "35 min",
+  "categories": [
+   "Pains"
+  ],
+  "ingredients": [
+   "500 g de farine",
+   "50 g de beurre",
+   "3,2 dl de lait entier (3,5 %)",
+   "1,5 c.c. de sel",
+   "1/2 cube de levure",
+   "Pour dorer :",
+   "Jaune d'œuf + lait ou crème"
+  ],
+  "etapes": [
+   "Mettre la farine et le sel dans le robot (Monsieur Cuisine).",
+   "Dissoudre le beurre et la levure dans le lait tiède.",
+   "Ajouter ce mélange dans le robot et laisser pétrir (fonction malaxer).",
+   "Couvrir et laisser lever 3 heures.",
+   "Tresser, badigeonner de jaune d'œuf + lait ou crème. Laisser lever 30 min.",
+   "Cuire 10 min à 200 °C, puis 25 min à 180 °C."
+  ],
+  "notes": "35 min de cuisson en tout pour 2 grandes tresses.",
+  "image": "https://dadu4.github.io/Recettes-cuisine/photos/tresse.jpg",
+  "source": "Dossier Recettes de David",
+  "cree": 1797250747068,
+  "maj": 1797250747068,
+  "photo": "",
+  "galerie": []
+ },
+ {
+  "id": "tiramisu-glace",
+  "titre": "Tiramisu glacé",
+  "portions": "1 moule à cake",
+  "prep": "40 min + 5 h au congélateur",
+  "cuisson": "",
+  "categories": [
+   "Desserts"
+  ],
+  "ingredients": [
+   "Environ 300 g de boudoirs",
+   "250 ml de café fort sucré",
+   "Environ 1,5 dl d'amaretto",
+   "3-4 œufs (jaunes et blancs séparés)",
+   "200 g de sucre",
+   "500 g de mascarpone à température ambiante",
+   "2 dl de demi-crème",
+   "100 g de chocolat noir",
+   "Cacao en poudre"
+  ],
+  "etapes": [
+   "Préparer le café et le laisser refroidir.",
+   "Mélanger les jaunes d'œufs avec les 200 g de sucre.",
+   "Fouetter au bain-marie jusqu'à ce que le sucre fonde et que le mélange épaississe. Laisser refroidir.",
+   "Fouetter le mascarpone jusqu'à ce qu'il soit crémeux, puis ajouter le mélange aux œufs.",
+   "Fouetter la crème et l'incorporer.",
+   "Battre les blancs en neige ferme et les incorporer.",
+   "Hacher finement le chocolat et l'ajouter à la crème.",
+   "Tapisser le moule à cake de film alimentaire.",
+   "Tremper rapidement les boudoirs dans le café + amaretto et tapisser les côtés puis le fond du moule.",
+   "Verser la moitié de la crème.",
+   "Placer au centre 2-3 boudoirs trempés, verser le reste de la crème et recouvrir d'une dernière couche de boudoirs trempés.",
+   "Couvrir de film alimentaire et mettre au congélateur au moins 5 h.",
+   "Sortir 30 min avant de servir et saupoudrer de cacao."
+  ],
+  "notes": "",
+  "image": "",
+  "source": "Dossier Recettes de David",
+  "cree": 1797250747068,
+  "maj": 1797250747068,
+  "photo": "",
+  "galerie": []
  }
 ]
