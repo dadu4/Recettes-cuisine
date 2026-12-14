@@ -1531,5 +1531,46 @@
   "photo": "",
   "galerie": [],
   "image": "https://dadu4.github.io/Recettes-cuisine/photos/quiche-saumon-poireaux.jpg"
+ },
+ {
+  "id": "cake-imbibe-citron",
+  "titre": "Cake imbibé au citron",
+  "portions": "1 cake (moule de 28-30 cm)",
+  "prep": "20 min",
+  "cuisson": "60-65 min",
+  "categories": [
+   "Desserts",
+   "Gâteaux"
+  ],
+  "ingredients": [
+   "Pâte :",
+   "250 g de margarine (Planta)",
+   "250 g de sucre",
+   "5 œufs",
+   "Le zeste de 2 citrons",
+   "250 g de farine",
+   "2 c. à café de poudre à lever",
+   "1 pincée de sel",
+   "Sirop :",
+   "1 bon dl de jus de citron (3 à 4 citrons)",
+   "100 g de sucre glace",
+   "Pour finir :",
+   "Sucre glace"
+  ],
+  "etapes": [
+   "Travailler la margarine et le sucre en mousse.",
+   "Ajouter les œufs et le zeste des citrons.",
+   "Incorporer la farine, la poudre à lever et le sel, puis verser dans un moule à cake bien graissé.",
+   "Cuire 60 à 65 min au four moyen (180 °C).",
+   "Laisser refroidir quelques instants dans le moule, puis piquer le cake à plusieurs endroits avec une aiguille à tricoter.",
+   "Bien mélanger le jus de citron et le sucre glace, et en imbiber le cake.",
+   "Démouler le cake refroidi et le saupoudrer de sucre glace."
+  ],
+  "source": "Fiche recette (photo)",
+  "notes": "Léger et juteux !",
+  "cree": 1797252173149,
+  "maj": 1797252173149,
+  "photo": "",
+  "galerie": []
  }
 ]
