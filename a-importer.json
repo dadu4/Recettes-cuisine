@@ -1752,5 +1752,51 @@
   "maj": 1797252599841,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "udon-coco-thai-boeuf",
+  "titre": "Udon coco thaï, bœuf caramélisé et œuf mollet",
+  "portions": "2",
+  "prep": "15 min",
+  "cuisson": "20 min",
+  "categories": [
+   "Plats",
+   "Pâtes"
+  ],
+  "ingredients": [
+   "2 portions d'udon",
+   "2 œufs",
+   "250 g de bœuf haché",
+   "30 g de chapelure (+ un peu pour servir)",
+   "40 cl de lait de coco",
+   "Petits légumes au choix (carottes, chou…)",
+   "1 morceau de gingembre",
+   "1 morceau de citronnelle",
+   "2 gousses d'ail",
+   "6 c. à soupe de sauce soja sucrée",
+   "2 c. à café de concentré de tomate",
+   "1 c. à soupe de beurre de cacahuète",
+   "Huile de sésame",
+   "Huile neutre",
+   "Un peu d'eau",
+   "Jus de citron vert",
+   "Coriandre",
+   "Huile pimentée (facultatif)"
+  ],
+  "etapes": [
+   "Mélanger le bœuf, la sauce soja et la chapelure dans un saladier.",
+   "Dans une sauteuse, chauffer un peu d'huile neutre et d'huile de sésame. Ajouter une partie de l'ail, du gingembre et de la citronnelle émincés, puis saisir le bœuf et le laisser bien caraméliser. Réserver.",
+   "Dans la même sauteuse, verser un peu d'eau pour décoller les sucs, puis faire revenir quelques minutes les légumes en julienne. Réserver.",
+   "Remettre un peu des deux huiles, le reste d'ail, de gingembre et de citronnelle, le concentré de tomate et le jus de citron. Faire revenir 1 à 2 min.",
+   "Verser le lait de coco, le beurre de cacahuète et un peu d'eau, mélanger et laisser frémir. Ajouter les udon, couvrir et cuire environ 5 min.",
+   "En parallèle, cuire les œufs 6 min dans l'eau frémissante, les refroidir dans l'eau froide puis les écaler.",
+   "Servir les udon en assiette creuse avec le bœuf, les légumes et l'œuf mollet. Finir avec un peu de chapelure, de la coriandre, un filet de citron vert et quelques gouttes d'huile pimentée."
+  ],
+  "source": "https://www.instagram.com/reel/DdEbPPEMxrS/",
+  "notes": "",
+  "cree": 1797252640374,
+  "maj": 1797252640374,
+  "photo": "",
+  "galerie": []
  }
 ]
