@@ -1460,5 +1460,38 @@
   "maj": 1797251975644,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "crostinis-legumes",
+  "titre": "Crostinis aux légumes",
+  "portions": "12 pièces",
+  "prep": "10 min",
+  "cuisson": "20 min",
+  "categories": [
+   "Apéro",
+   "Végétarien",
+   "Rapide"
+  ],
+  "ingredients": [
+   "1 carotte râpée (râpe à rösti)",
+   "1 courgette râpée (râpe à rösti)",
+   "50 g de gruyère râpé (râpe à rösti)",
+   "1 à 2 gousses d'ail pressées",
+   "3 c. à soupe de crème fraîche",
+   "Sel, poivre",
+   "6 tranches de pain de mie",
+   "Papier cuisson pour la plaque"
+  ],
+  "etapes": [
+   "Mélanger la carotte avec tous les autres ingrédients, crème fraîche comprise, et assaisonner.",
+   "Tartiner les tranches de pain, puis les couper en diagonale.",
+   "Cuire environ 20 min au milieu du four préchauffé à 190 °C (chaleur tournante). Servir aussitôt."
+  ],
+  "source": "Fiche recette (photo)",
+  "notes": "Conseil : ajouter des noisettes de beurre aux herbes avant la cuisson.",
+  "cree": 1797252023976,
+  "maj": 1797252023976,
+  "photo": "",
+  "galerie": []
  }
 ]
