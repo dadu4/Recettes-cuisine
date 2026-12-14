@@ -225,5 +225,296 @@
   "maj": 1797249922330,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "cookies-craqueles-citron",
+  "titre": "Cookies craquelés au citron",
+  "portions": "env. 50 pièces",
+  "prep": "30 min",
+  "cuisson": "10 min",
+  "categories": [
+   "Desserts",
+   "Noël",
+   "Végétarien"
+  ],
+  "ingredients": [
+   "100 g de beurre",
+   "130 g de sucre",
+   "1 pincée de sel",
+   "1 œuf",
+   "1 citron (zeste râpé et jus)",
+   "250 g de farine",
+   "1 c. à café de poudre à lever",
+   "100 g de sucre glace tamisé",
+   "Papier sulfurisé, 2 plaques"
+  ],
+  "etapes": [
+   "Battre le beurre ramolli avec le sucre et le sel au batteur électrique.",
+   "Ajouter l'œuf et battre jusqu'à ce que le mélange blanchisse. Ajouter le zeste et le jus du citron.",
+   "Mélanger la farine et la poudre à lever, puis les incorporer. Mettre la pâte 2 à 3 h au frigo (pas plus longtemps).",
+   "Préchauffer le four à 180 °C chaleur tournante (200 °C traditionnelle).",
+   "Sortir la moitié de la pâte. Former des boules d'environ 10 g, les rouler généreusement dans le sucre glace et les poser espacées sur la plaque. Faire de même avec l'autre moitié, rapidement pour que la pâte reste froide.",
+   "Cuire tout de suite 10 à 12 min au milieu du four. Les cookies sont encore mous à la sortie, ils durcissent en refroidissant sur la plaque."
+  ],
+  "source": "https://www.swissmilk.ch/fr/recettes-idees/recettes/SM2023_DIVE_86/cookies-craqueles-au-citron/",
+  "notes": "Repos au frais : 2 h. Se conservent 2 à 3 semaines dans une boîte hermétique, au frais et au sec.",
+  "cree": 1797250330287,
+  "maj": 1797250330287,
+  "photo": "",
+  "galerie": []
+ },
+ {
+  "id": "viande-hamburger-maison",
+  "titre": "Hamburger maison (préparation de la viande)",
+  "portions": "4",
+  "prep": "10 min",
+  "cuisson": "quelques min",
+  "categories": [
+   "Plats",
+   "Rapide"
+  ],
+  "ingredients": [
+   "600 g de viande hachée (un peu grasse, c'est mieux)",
+   "1 œuf",
+   "1 c. à café d'ail en poudre",
+   "1 c. à soupe de parmesan",
+   "1 oignon frais avec sa tige verte",
+   "Un trait de sauce Worcestershire",
+   "Sel, poivre",
+   "Pour garnir :",
+   "Pains à burger (buns)",
+   "Moutarde, ketchup",
+   "Salade, tomate, oignon, fromage"
+  ],
+  "etapes": [
+   "Ciseler très finement l'oignon frais et sa tige.",
+   "Mettre tous les ingrédients de la viande dans un saladier et mélanger avec les doigts.",
+   "Former les steaks et les laisser reposer 30 min sous un film alimentaire.",
+   "Cuire quelques minutes selon vos goûts.",
+   "Réchauffer les pains et garnir à votre goût : sauces, salade, tomate, oignon et fromage."
+  ],
+  "source": "https://www.lapetitecuisinedenat.com/2014/11/hamburger-maison.html",
+  "notes": "On peut ajouter de petits morceaux de tomate séchée dans la viande.",
+  "cree": 1797250330287,
+  "maj": 1797250330287,
+  "photo": "",
+  "galerie": []
+ },
+ {
+  "id": "pates-poulet-chorizo-creme",
+  "titre": "Pâtes au poulet et chorizo à la crème",
+  "portions": "1",
+  "prep": "8 min",
+  "cuisson": "16 min",
+  "categories": [
+   "Plats",
+   "Pâtes",
+   "Rapide"
+  ],
+  "ingredients": [
+   "100 g de penne",
+   "20 g de chorizo",
+   "1 escalope de poulet",
+   "1 c. à café de crème fraîche",
+   "20 g de parmesan râpé",
+   "½ échalote",
+   "Huile d'olive, sel, poivre"
+  ],
+  "etapes": [
+   "Éplucher et émincer finement l'échalote. Couper le poulet en petits morceaux. Retirer la peau du chorizo si vous voulez, puis le couper en rondelles.",
+   "Chauffer un filet d'huile d'olive dans une poêle à feu moyen et faire revenir l'échalote 2 min.",
+   "Ajouter le poulet, saler, poivrer et cuire 5 à 6 min.",
+   "Pendant ce temps, cuire les pâtes dans l'eau bouillante salée. Garder une petite louche d'eau de cuisson, puis égoutter.",
+   "Ajouter le chorizo dans la poêle et faire revenir 2 min.",
+   "Ajouter la crème, le parmesan et l'eau de cuisson gardée. Mélanger et laisser mijoter 1 min pour épaissir la sauce.",
+   "Ajouter les pâtes, mélanger, parsemer de parmesan et servir."
+  ],
+  "source": "https://jow.fr/recipes/pates-au-poulet-et-chorizo-a-la-creme-8pueasx96gsw8yr516nh",
+  "notes": "Quantités pour 1 personne : multiplier selon le nombre de convives.",
+  "cree": 1797250330287,
+  "maj": 1797250330287,
+  "photo": "",
+  "galerie": []
+ },
+ {
+  "id": "muffins-chocolat",
+  "titre": "Muffins au chocolat",
+  "portions": "9 muffins",
+  "prep": "7 min",
+  "cuisson": "18 min",
+  "categories": [
+   "Desserts",
+   "Gâteaux",
+   "Rapide"
+  ],
+  "ingredients": [
+   "2 œufs",
+   "100 g de sucre",
+   "100 g de chocolat noir",
+   "100 g de beurre salé",
+   "60 g de farine",
+   "½ c. à café de levure"
+  ],
+  "etapes": [
+   "Faire fondre le chocolat avec le beurre 2 min au micro-ondes, puis lisser.",
+   "Ajouter le sucre, puis les œufs un par un, en fouettant à chaque fois.",
+   "Ajouter la farine et la levure, et fouetter juste assez pour que la farine disparaisse.",
+   "Verser dans de petits moules à muffins en silicone.",
+   "Cuire 18 min à 180 °C."
+  ],
+  "source": "https://www.750g.com/muffins-au-chocolat-r7027.htm",
+  "notes": "Pour 9 muffins.",
+  "cree": 1797250330287,
+  "maj": 1797250330287,
+  "photo": "",
+  "galerie": []
+ },
+ {
+  "id": "risotto-tomate",
+  "titre": "Risotto à la tomate",
+  "portions": "4",
+  "prep": "30 min",
+  "cuisson": "35 min",
+  "categories": [
+   "Plats",
+   "Végétarien"
+  ],
+  "ingredients": [
+   "Bouillon à la tomate :",
+   "2 gousses d'ail légèrement écrasées",
+   "2 c. à soupe d'huile d'olive",
+   "1 grande boîte (796 ml) de tomates italiennes entières",
+   "1 litre de bouillon de poulet",
+   "Sel, poivre",
+   "Risotto :",
+   "1 petit oignon haché finement",
+   "60 ml (¼ tasse) de beurre",
+   "500 ml (2 tasses) de riz arborio",
+   "125 ml (½ tasse) de vin blanc",
+   "250 ml (1 tasse) de parmesan râpé",
+   "10 feuilles de basilic frais ciselées"
+  ],
+  "etapes": [
+   "Dorer l'ail dans l'huile, ajouter les tomates et porter à ébullition. Laisser mijoter environ 10 min, jusqu'à ce que les tomates éclatent et prennent une couleur orangée.",
+   "Ajouter le bouillon. Hors du feu, mixer au mixeur plongeant, puis reporter à ébullition. Saler, poivrer et garder au chaud.",
+   "Dans une autre casserole, faire revenir l'oignon dans la moitié du beurre. Ajouter le riz et remuer 1 min pour bien l'enrober.",
+   "Verser le vin blanc et laisser réduire presque complètement.",
+   "À feu moyen, ajouter le bouillon à la tomate environ une tasse à la fois, en remuant souvent, et attendre qu'il soit absorbé avant d'en remettre. Cuire 18 à 22 min, jusqu'à ce que le riz soit al dente.",
+   "Hors du feu, ajouter le parmesan, le basilic et le reste du beurre. Bien mélanger pour obtenir une texture très crémeuse, puis rectifier l'assaisonnement.",
+   "Servir dans des bols, éventuellement avec des tomates cerises confites."
+  ],
+  "source": "https://www.ricardocuisine.com/recettes/6096-risotto-a-la-tomate",
+  "notes": "Pour une version végétarienne, prendre un bouillon de légumes.",
+  "cree": 1797250330287,
+  "maj": 1797250330287,
+  "photo": "",
+  "galerie": []
+ },
+ {
+  "id": "tourte-de-linz",
+  "titre": "Tourte de Linz",
+  "portions": "12 parts (moule de 24 cm)",
+  "prep": "25 min",
+  "cuisson": "40 min",
+  "categories": [
+   "Desserts",
+   "Gâteaux",
+   "Noël",
+   "Végétarien"
+  ],
+  "ingredients": [
+   "180 g de beurre ramolli",
+   "150 g de sucre",
+   "1 pincée de sel",
+   "1 œuf et demi (le demi pour dorer)",
+   "1 c. à café de cannelle",
+   "1 à 2 pointes de couteau de clou de girofle en poudre",
+   "200 g de noisettes moulues",
+   "180 g de farine",
+   "+ 70 g de farine",
+   "230 g de confiture de framboises ou de groseilles",
+   "Papier sulfurisé et beurre pour le moule"
+  ],
+  "etapes": [
+   "Travailler le beurre en pommade, ajouter le sucre et le sel, puis l'œuf, et battre jusqu'à ce que le mélange blanchisse.",
+   "Ajouter les épices, les noisettes et 180 g de farine, bien mélanger.",
+   "Étaler 500 g de pâte au fond du moule chemisé et beurré.",
+   "Ajouter 70 g de farine au reste de pâte, l'étaler entre deux feuilles de papier sulfurisé (env. 4 mm) et la mettre au moins 15 min au frais.",
+   "Étaler la confiture sur le fond en laissant un bord libre d'environ 1,5 cm.",
+   "Préchauffer le four à 180 °C (160 °C chaleur tournante).",
+   "Découper la pâte froide en bandes d'environ 1 cm et les poser en croisillons sur la confiture. Faire un fin boudin avec le reste, le poser sur le pourtour et l'aplatir. Badigeonner d'œuf.",
+   "Cuire 40 à 45 min dans le bas du four, puis laisser refroidir."
+  ],
+  "source": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM201003_14/tourte-de-linz/",
+  "notes": "À Noël, remplacer les bandes par des étoiles découpées à l'emporte-pièce. Se conserve jusqu'à 2 semaines dans une boîte hermétique.",
+  "cree": 1797250330287,
+  "maj": 1797250330287,
+  "photo": "",
+  "galerie": []
+ },
+ {
+  "id": "mousse-chocolat-blanc-toblerone",
+  "titre": "Mousse au chocolat blanc Toblerone",
+  "portions": "6-8",
+  "prep": "40 min",
+  "cuisson": "",
+  "categories": [
+   "Desserts"
+  ],
+  "ingredients": [
+   "300 g de Toblerone blanc",
+   "2 œufs",
+   "2 c. à soupe de sucre glace",
+   "4 dl de crème"
+  ],
+  "etapes": [
+   "Casser le Toblerone en morceaux dans un saladier et le faire fondre au bain-marie (40 °C). Retirer le saladier et mélanger pour obtenir un chocolat lisse.",
+   "Dans un autre saladier, battre les œufs et le sucre glace jusqu'à ce qu'ils blanchissent. Verser tout de suite dans le chocolat et bien mélanger.",
+   "Fouetter la crème en chantilly et l'incorporer délicatement au chocolat.",
+   "Couvrir d'un film et mettre au frais 3 à 4 h, idéalement toute une nuit.",
+   "Former des boules avec deux cuillères, les poser sur des assiettes à dessert et décorer de crème et de fruits."
+  ],
+  "source": "Fiche recette (photo)",
+  "notes": "Conseil : servir avec de la mousse au Toblerone noir sur la même assiette.",
+  "cree": 1797250330287,
+  "maj": 1797250330287,
+  "photo": "",
+  "galerie": []
+ },
+ {
+  "id": "croute-mariniere",
+  "titre": "Croûte marinière",
+  "portions": "4",
+  "prep": "",
+  "cuisson": "35 min",
+  "categories": [
+   "Plats"
+  ],
+  "ingredients": [
+   "1 pâte feuilletée rectangulaire déjà abaissée",
+   "3 c. à soupe de purée de tomates",
+   "150 g de thon (boîte)",
+   "1 à 2 tomates",
+   "Origan, poivre, un peu de sel",
+   "150 g de mozzarella",
+   "100 g de crevettes cuites",
+   "Quelques olives (à volonté)",
+   "1 œuf"
+  ],
+  "etapes": [
+   "Laisser la pâte sur son papier et la couper en deux.",
+   "Pour la décoration, couper une bande d'environ 2 cm de large dans l'une des moitiés.",
+   "Étaler la purée de tomates sur la plus petite moitié en laissant un bord de 2 cm. Garnir avec la moitié du thon.",
+   "Ajouter par couches les tomates en tranches, les épices, la mozzarella, les crevettes, les olives et le reste du thon.",
+   "Badigeonner le bord d'œuf, recouvrir avec l'autre moitié de pâte et bien presser le bord avec l'index.",
+   "Badigeonner d'œuf et décorer avec la bande de pâte, puis badigeonner encore une fois.",
+   "Cuire 35 min au four préchauffé à 200 °C. Servir avec une salade de saison."
+  ],
+  "source": "Fiche recette (photo)",
+  "notes": "",
+  "cree": 1797250330287,
+  "maj": 1797250330287,
+  "photo": "",
+  "galerie": []
  }
 ]
