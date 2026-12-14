@@ -1976,5 +1976,34 @@
   "photo": "",
   "galerie": [],
   "image": "https://dadu4.github.io/Recettes-cuisine/photos/pizza-maison.jpg"
+ },
+ {
+  "id": "gateau-pommes",
+  "titre": "Gâteau aux pommes",
+  "portions": "",
+  "prep": "",
+  "cuisson": "",
+  "categories": [
+   "Desserts",
+   "Gâteaux"
+  ],
+  "ingredients": [
+   "Liaison :",
+   "1,5 dl de crème",
+   "1,5 dl de lait",
+   "1 œuf",
+   "Un peu de poudre d'amandes",
+   "1 sachet de sucre vanillé (sur le dessus)"
+  ],
+  "etapes": [
+   "Liaison : mélanger la crème, le lait, l'œuf et la poudre d'amandes. Il faut environ 4 dl de liaison au total.",
+   "Saupoudrer le sucre vanillé sur le dessus."
+  ],
+  "source": "Note (capture d'écran)",
+  "notes": "Le « 0.15 » de la note a été lu comme 0,15 litre (1,5 dl). La pâte, les pommes et la cuisson sont à compléter.",
+  "cree": 1797253116450,
+  "maj": 1797253116450,
+  "photo": "",
+  "galerie": []
  }
 ]
