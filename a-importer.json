@@ -2101,5 +2101,277 @@
     "galerie": [],
     "cree": 1797253341282,
     "maj": 1797253341282
+  },
+  {
+    "id": "gateau-marbre-chocolat-julia",
+    "titre": "Gâteau marbré au chocolat de grand-maman Julia",
+    "portions": "",
+    "prep": "",
+    "cuisson": "env. 1 h",
+    "categories": [
+      "Gâteaux",
+      "Desserts"
+    ],
+    "ingredients": [
+      "3 œufs",
+      "150 g de sucre",
+      "1 pincée de sel",
+      "1 paquet de sucre vanillé",
+      "300 g de farine",
+      "Environ 1,5 dl de ½ crème",
+      "50 g de beurre",
+      "½ paquet de poudre à lever",
+      "Une petite poignée d'amandes moulues",
+      "100 g de chocolat noir",
+      "Pépites de chocolat",
+      "Une petite giclée de rhum"
+    ],
+    "etapes": [
+      "Préchauffer le four à 180 °C.",
+      "Battre les œufs en mousse, puis ajouter le sucre, le sel, le sucre vanillé, la ½ crème, les amandes moulues, le beurre fondu et la farine mélangée avec la poudre à lever.",
+      "Faire fondre le chocolat noir, puis y ajouter les pépites de chocolat et le rhum.",
+      "Partager la pâte en 2 : une plus grande moitié et une plus petite.",
+      "Mélanger la petite moitié de pâte au mélange chocolaté.",
+      "Dans un moule beurré ou chemisé, couler la pâte nature, puis la pâte au chocolat par-dessus, et ainsi de suite.",
+      "Cuire environ 1 h."
+    ],
+    "source": "Recueil familial (photo)",
+    "notes": [
+      "Recette de grand-maman Julia"
+    ],
+    "photo": "",
+    "galerie": [],
+    "cree": 1797267487589,
+    "maj": 1797267487589
+  },
+  {
+    "id": "poisson-en-sauce",
+    "titre": "Poisson en sauce",
+    "portions": "Poisson : env. 200 g par personne",
+    "prep": "",
+    "cuisson": "env. 45 min",
+    "categories": [
+      "Plats"
+    ],
+    "ingredients": [
+      "Filets de poisson (env. 200 g par personne)",
+      "1 c. à soupe de beurre ou margarine",
+      "1 petit oignon",
+      "1 c. à soupe de farine",
+      "½ jus de citron",
+      "2 dl de bouillon",
+      "Poivre et sel",
+      "1 à 2 dl de ½ crème",
+      "1 paquet de crevettes"
+    ],
+    "etapes": [
+      "Fondre le beurre et y faire revenir l'oignon et la farine.",
+      "Ajouter le citron et le bouillon, puis laisser cuire un petit moment.",
+      "Ajouter la crème et les crevettes.",
+      "Saler et poivrer les filets de poisson, puis les rouler.",
+      "Si on veut, mettre un oignon coupé et/ou du « Cantadou » à l'intérieur des filets.",
+      "Dresser le poisson dans un plat à gratin et le napper de sauce.",
+      "Cuire au four environ 45 min."
+    ],
+    "source": "Recueil familial (photo)",
+    "notes": [],
+    "photo": "",
+    "galerie": [],
+    "cree": 1797267487590,
+    "maj": 1797267487590
+  },
+  {
+    "id": "tarte-vin-cuit",
+    "titre": "Tarte au vin cuit",
+    "portions": "1 tarte (8 portions)",
+    "prep": "",
+    "cuisson": "15 min + 4 min",
+    "categories": [
+      "Desserts"
+    ],
+    "ingredients": [
+      "Pâte brisée sucrée",
+      "1 tube de lait condensé sucré",
+      "2,5 dl de ½ crème",
+      "3 à 4 c. à soupe de vin cuit"
+    ],
+    "etapes": [
+      "Préchauffer le four à 180 °C.",
+      "Poser la pâte sur la plaque et la piquer à la fourchette.",
+      "Cuire la pâte seule pendant 15 min.",
+      "Mélanger le lait condensé, le vin cuit et la crème.",
+      "Sortir la pâte du four.",
+      "Verser le mélange dessus, puis remettre au four pendant 4 min (pas plus)."
+    ],
+    "source": "Recueil familial (photo)",
+    "notes": [],
+    "photo": "",
+    "galerie": [],
+    "cree": 1797267487591,
+    "maj": 1797267487591
+  },
+  {
+    "id": "biscuits-cookies",
+    "titre": "Biscuits « cookies »",
+    "portions": "",
+    "prep": "",
+    "cuisson": "",
+    "categories": [
+      "Desserts"
+    ],
+    "ingredients": [
+      "180 g de beurre ramolli",
+      "2 œufs",
+      "250 g de sucre (½ blanc, ½ brut)",
+      "1 c. à café de sel",
+      "1 paquet de sucre vanillé",
+      "1 c. à café de carbonate (bicarbonate)",
+      "250 g de farine",
+      "1 paquet de chocolat en cubes"
+    ],
+    "etapes": [
+      "Mélanger tous les ingrédients.",
+      "Former de tout petits tas avec une cuillère.",
+      "Bien espacer les biscuits sur la plaque : ils s'étalent beaucoup.",
+      "Cuire à 180 °C."
+    ],
+    "source": "Recueil familial (photo)",
+    "notes": [
+      "La recette n'indique pas le temps de cuisson."
+    ],
+    "photo": "",
+    "galerie": [],
+    "cree": 1797267487592,
+    "maj": 1797267487592
+  },
+  {
+    "id": "petits-gateaux-semoule",
+    "titre": "Petits gâteaux à la semoule",
+    "portions": "",
+    "prep": "",
+    "cuisson": "10-15 min",
+    "categories": [
+      "Gâteaux",
+      "Desserts"
+    ],
+    "ingredients": [
+      "1 ½ tasse de sucre",
+      "1 ½ tasse de farine",
+      "1 ½ tasse de crème entière",
+      "1 ½ tasse de semoule",
+      "2 paquets de sucre vanillé",
+      "1 c. à café de poudre à lever",
+      "4 œufs",
+      "Pépites de chocolat"
+    ],
+    "etapes": [
+      "Mélanger le tout et étaler sur une plaque à gâteau.",
+      "Cuire à 180 °C pendant 10 à 15 min."
+    ],
+    "source": "Recueil familial (photo)",
+    "notes": [],
+    "photo": "",
+    "galerie": [],
+    "cree": 1797267487593,
+    "maj": 1797267487593
+  },
+  {
+    "id": "souffle-fromage",
+    "titre": "Soufflé au fromage",
+    "portions": "2",
+    "prep": "",
+    "cuisson": "env. 45 min",
+    "categories": [
+      "Plats",
+      "Végétarien"
+    ],
+    "ingredients": [
+      "3 œufs",
+      "2 tasses de lait",
+      "2 c. à soupe de farine",
+      "150 g de fromage râpé",
+      "Sel, poivre, muscade",
+      "½ paquet de poudre à lever"
+    ],
+    "etapes": [
+      "Séparer les blancs des jaunes.",
+      "Battre les blancs en neige.",
+      "Aux jaunes, ajouter le lait, la farine, le fromage, le sel et la poudre à lever.",
+      "Incorporer ensuite les blancs en neige.",
+      "Verser le tout dans un moule haut (en verre) bien huilé et fariné, puis cuire à 200-250 °C pendant environ 45 min."
+    ],
+    "source": "Recueil familial (photo)",
+    "notes": [],
+    "photo": "",
+    "galerie": [],
+    "cree": 1797267487594,
+    "maj": 1797267487594
+  },
+  {
+    "id": "gateau-poires-chocolat",
+    "titre": "Gâteau aux poires et chocolat",
+    "portions": "1 plaque ronde",
+    "prep": "",
+    "cuisson": "env. 25 min",
+    "categories": [
+      "Gâteaux",
+      "Desserts"
+    ],
+    "ingredients": [
+      "1 pâte feuilletée pour une plaque ronde",
+      "2 grandes boîtes de conserve de poires",
+      "140 g de chocolat de ménage",
+      "2 œufs",
+      "100 g de beurre ou de margarine « Planta »",
+      "100 g d'amandes moulues",
+      "100 g de sucre"
+    ],
+    "etapes": [
+      "Préchauffer le four à 220 °C.",
+      "Faire fondre le beurre et l'ajouter aux amandes et au sucre.",
+      "Y ajouter les 2 œufs.",
+      "Fondre 120 g de chocolat et l'étaler sur la pâte feuilletée.",
+      "Répartir les poires sur le chocolat.",
+      "Verser la crème (beurre, amandes, sucre) sur le chocolat et les poires.",
+      "Couper en petits morceaux les 20 g de chocolat restants et les répartir entre les poires.",
+      "Cuire environ 25 min."
+    ],
+    "source": "Recueil familial (photo)",
+    "notes": [],
+    "photo": "",
+    "galerie": [],
+    "cree": 1797267487595,
+    "maj": 1797267487595
+  },
+  {
+    "id": "biscuit-eponge",
+    "titre": "Biscuit éponge",
+    "portions": "",
+    "prep": "15 min",
+    "cuisson": "env. 45 min",
+    "categories": [
+      "Gâteaux",
+      "Desserts"
+    ],
+    "ingredients": [
+      "200 g de sucre",
+      "200 g de farine",
+      "3 œufs",
+      "1 jus ou zeste de citron",
+      "À peine ½ verre d'eau",
+      "½ paquet de poudre à lever"
+    ],
+    "etapes": [
+      "Battre les œufs et le sucre en mousse pendant 15 min.",
+      "Ajouter l'eau, la farine, le citron et la poudre à lever.",
+      "Mélanger le tout et verser dans un moule bien fariné.",
+      "Cuire à 180 °C pendant environ 45 min."
+    ],
+    "source": "Recueil familial (photo)",
+    "notes": [],
+    "photo": "",
+    "galerie": [],
+    "cree": 1797267487596,
+    "maj": 1797267487596
   }
 ]
