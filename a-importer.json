@@ -1,2101 +1,2130 @@
 [
- {
-  "id": "cannelloni-sicilienne",
-  "titre": "Cannelloni à la sicilienne",
-  "portions": "4",
-  "prep": "30 min",
-  "cuisson": "25 min",
-  "categories": [
-   "Plats",
-   "Pâtes"
-  ],
-  "ingredients": [
-   "1 boîte de cannelloni",
-   "500 g de bœuf haché",
-   "2 oignons",
-   "1 pot de sauce tomate",
-   "1 boîte de concentré de tomates",
-   "1 pot de coulis de tomate",
-   "50 g de fromage râpé",
-   "2 pincées de paprika",
-   "2 c. à soupe d'huile d'olive",
-   "Sel, poivre",
-   "Un peu de beurre pour le plat"
-  ],
-  "etapes": [
-   "Préchauffer le four à 180 °C. Éplucher et émincer finement les oignons.",
-   "Chauffer l'huile d'olive dans une casserole à feu vif et y faire revenir les oignons 3 min, jusqu'à ce qu'ils soient translucides.",
-   "Ajouter le bœuf haché et cuire environ 10 min en remuant. Saler et poivrer.",
-   "Ajouter le coulis, le concentré de tomates et le paprika. Baisser à feu doux et laisser mijoter quelques minutes en remuant. Retirer du feu.",
-   "Facultatif : précuire les cannelloni 1 à 2 min dans l'eau bouillante, puis les égoutter.",
-   "Beurrer un plat à four. Farcir les cannelloni de viande avec une petite cuillère et les ranger côte à côte dans le plat.",
-   "Napper de sauce tomate et parsemer de fromage râpé.",
-   "Enfourner environ 25 min, jusqu'à ce que le dessus soit bien doré. Servir chaud, avec une salade verte."
-  ],
-  "source": "https://www.cuisineaz.com/recettes/cannelloni-a-la-sicilienne-78712.aspx",
-  "notes": "Astuce des lecteurs : mettre une couche de sauce tomate sous les cannelloni. Version végétarienne : remplacer la viande par du haché végétal.",
-  "cree": 1797249912878,
-  "maj": 1797249912878,
-  "photo": "",
-  "galerie": [],
-  "image": "https://img.cuisineaz.com/1200x675/2015/07/20/i75609-cannelloni-a-la-sicilienne.jpg"
- },
- {
-  "id": "guacamole-pois-chiches",
-  "titre": "Guacamole aux pois chiches",
-  "portions": "",
-  "prep": "5 min",
-  "cuisson": "",
-  "categories": [
-   "Apéro",
-   "Végétarien",
-   "Rapide"
-  ],
-  "ingredients": [
-   "1 avocat bien mûr",
-   "1 boîte de pois chiches égouttés",
-   "Le jus d'1 citron",
-   "1 c. à soupe de graines de sésame",
-   "Sel, poivre, épices au choix"
-  ],
-  "etapes": [
-   "Mixer l'avocat avec les pois chiches.",
-   "Ajouter le jus de citron et les graines de sésame, puis assaisonner à son goût.",
-   "Servir à l'apéro avec des crackers aux graines."
-  ],
-  "source": "https://www.confidentielles.com/listes-a-la-prevert/5cacd6bed86a0120f8585c23-comment-transformer-des-pois-chiches-pas-glamour-en-pois-chiches-ole-ole.html",
-  "notes": "",
-  "cree": 1797249912878,
-  "maj": 1797249912878,
-  "photo": "",
-  "galerie": [],
-  "image": "https://images2.confidentielles.fr/dl/base_photos/7/8/3/6/25/257836.jpg"
- },
- {
-  "id": "puree-carottes-patates-douces-pois-chiches",
-  "titre": "Purée de carottes, patates douces et pois chiches",
-  "portions": "",
-  "prep": "15 min",
-  "cuisson": "20 min",
-  "categories": [
-   "Végétarien"
-  ],
-  "ingredients": [
-   "3 carottes",
-   "2 patates douces",
-   "1 oignon rouge",
-   "1 boîte de pois chiches égouttés",
-   "Huile d'olive",
-   "Thym, sel, poivre",
-   "Pour servir :",
-   "Pignons de pin",
-   "Graines de grenade",
-   "Coriandre"
-  ],
-  "etapes": [
-   "Préchauffer le four à 200 °C.",
-   "Éplucher les carottes et les patates douces, puis les couper en gros cubes.",
-   "Les mélanger dans un saladier avec l'huile d'olive, l'oignon rouge émincé, le thym, le sel et le poivre.",
-   "Rôtir au four une vingtaine de minutes.",
-   "Mixer les légumes rôtis avec les pois chiches.",
-   "Servir chaud, parsemé de pignons, de graines de grenade et de coriandre. Parfait avec un poisson rôti."
-  ],
-  "source": "https://www.confidentielles.com/listes-a-la-prevert/5cacd6bed86a0120f8585c23-comment-transformer-des-pois-chiches-pas-glamour-en-pois-chiches-ole-ole.html",
-  "notes": "",
-  "cree": 1797249912878,
-  "maj": 1797249912878,
-  "photo": "",
-  "galerie": [],
-  "image": "https://www.confidentielles.com/resize/-x500/uploads/media/a0/f9/257837.jpg?t=1554828011"
- },
- {
-  "id": "curry-pois-chiches-coco",
-  "titre": "Curry de pois chiches au lait de coco",
-  "portions": "",
-  "prep": "5 min",
-  "cuisson": "20 min",
-  "categories": [
-   "Plats",
-   "Végétarien",
-   "Rapide"
-  ],
-  "ingredients": [
-   "1 boîte de pois chiches égouttés",
-   "Crème de noix de coco",
-   "Curry en poudre (une bonne dose)",
-   "Sel, poivre",
-   "Riz complet",
-   "Coriandre"
-  ],
-  "etapes": [
-   "Faire cuire le riz complet.",
-   "Pendant ce temps, faire revenir les pois chiches dans une grande poêle avec la crème de coco, le curry, le sel et le poivre.",
-   "Servir le riz dans les assiettes, verser le curry de pois chiches dessus et ajouter un peu de coriandre."
-  ],
-  "source": "https://www.confidentielles.com/listes-a-la-prevert/5cacd6bed86a0120f8585c23-comment-transformer-des-pois-chiches-pas-glamour-en-pois-chiches-ole-ole.html",
-  "notes": "",
-  "cree": 1797249912878,
-  "maj": 1797249912878,
-  "photo": "",
-  "galerie": [],
-  "image": "https://www.confidentielles.com/resize/-x500/uploads/media/6d/74/257838.jpg?t=1554828012"
- },
- {
-  "id": "sauce-bechamel",
-  "titre": "Sauce béchamel",
-  "portions": "50 cl de sauce",
-  "prep": "5 min",
-  "cuisson": "2 min",
-  "categories": [
-   "Sauces",
-   "Rapide"
-  ],
-  "ingredients": [
-   "40 g de beurre",
-   "40 g de farine",
-   "50 cl de lait",
-   "2 pincées de noix de muscade (facultatif)",
-   "Sel, poivre du moulin"
-  ],
-  "etapes": [
-   "Faire fondre le beurre à feu doux (ou 1 minute au micro-ondes).",
-   "Ajouter la farine petit à petit en mélangeant avec une cuillère en bois.",
-   "Verser le lait bouillant et mélanger à la cuillère ou au fouet.",
-   "Laisser épaissir en remuant régulièrement.",
-   "Saler, poivrer, ajouter la muscade râpée et mélanger. C'est prêt."
-  ],
-  "source": "Fiche recette (photo)",
-  "notes": "Variantes : fromage blanc 0 % + crème liquide allégée (version légère), mascarpone mélangé au gorgonzola, ou crème fraîche légère avec du parmesan râpé.",
-  "cree": 1797249912878,
-  "maj": 1797249912878,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "lasagnes-epinards-saumon",
-  "titre": "Lasagnes épinards et saumon",
-  "portions": "4",
-  "prep": "15 min",
-  "cuisson": "25 min",
-  "categories": [
-   "Plats",
-   "Pâtes"
-  ],
-  "ingredients": [
-   "8 feuilles de lasagne",
-   "300 g de saumon fumé",
-   "500 g d'épinards en branches surgelés",
-   "100 g de parmesan râpé",
-   "50 cl de sauce béchamel (voir la recette « Sauce béchamel »)",
-   "1 noix de beurre"
-  ],
-  "etapes": [
-   "Préchauffer le four à 200 °C.",
-   "Cuire les épinards à la casserole ou à la vapeur.",
-   "Cuire les feuilles de lasagne 3 min dans l'eau bouillante salée, les égoutter et les poser sur un torchon propre.",
-   "Beurrer le plat à gratin et étaler une fine couche de béchamel.",
-   "Monter les couches : 2 feuilles de lasagne, du saumon fumé, des épinards, du parmesan, puis de la béchamel. Recommencer.",
-   "Terminer par 2 feuilles de lasagne, le reste de béchamel et du parmesan.",
-   "Enfourner 20 à 25 min, jusqu'à ce que le dessus soit bien doré. Servir bien chaud."
-  ],
-  "source": "Fiche recette (photo)",
-  "notes": "",
-  "cree": 1797249922330,
-  "maj": 1797249922330,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "sauce-satay",
-  "titre": "Sauce satay",
-  "portions": "",
-  "prep": "",
-  "cuisson": "",
-  "categories": [
-   "Sauces"
-  ],
-  "ingredients": [
-   "3 dl de lait de coco",
-   "1 c. à café de sel",
-   "2 c. à café de sucre",
-   "2 c. à café de pâte de curry rouge",
-   "50 g de beurre de cacahuète",
-   "Un peu de jus de citron"
-  ],
-  "etapes": [],
-  "source": "Note (photo)",
-  "notes": "La note ne donne pas les étapes. À compléter avec votre façon de faire (bouton Modifier).",
-  "cree": 1797249922330,
-  "maj": 1797249922330,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "cookies-craqueles-citron",
-  "titre": "Cookies craquelés au citron",
-  "portions": "env. 50 pièces",
-  "prep": "30 min",
-  "cuisson": "10 min",
-  "categories": [
-   "Desserts",
-   "Noël",
-   "Végétarien"
-  ],
-  "ingredients": [
-   "100 g de beurre",
-   "130 g de sucre",
-   "1 pincée de sel",
-   "1 œuf",
-   "1 citron (zeste râpé et jus)",
-   "250 g de farine",
-   "1 c. à café de poudre à lever",
-   "100 g de sucre glace tamisé",
-   "Papier sulfurisé, 2 plaques"
-  ],
-  "etapes": [
-   "Battre le beurre ramolli avec le sucre et le sel au batteur électrique.",
-   "Ajouter l'œuf et battre jusqu'à ce que le mélange blanchisse. Ajouter le zeste et le jus du citron.",
-   "Mélanger la farine et la poudre à lever, puis les incorporer. Mettre la pâte 2 à 3 h au frigo (pas plus longtemps).",
-   "Préchauffer le four à 180 °C chaleur tournante (200 °C traditionnelle).",
-   "Sortir la moitié de la pâte. Former des boules d'environ 10 g, les rouler généreusement dans le sucre glace et les poser espacées sur la plaque. Faire de même avec l'autre moitié, rapidement pour que la pâte reste froide.",
-   "Cuire tout de suite 10 à 12 min au milieu du four. Les cookies sont encore mous à la sortie, ils durcissent en refroidissant sur la plaque."
-  ],
-  "source": "https://www.swissmilk.ch/fr/recettes-idees/recettes/SM2023_DIVE_86/cookies-craqueles-au-citron/",
-  "notes": "Repos au frais : 2 h. Se conservent 2 à 3 semaines dans une boîte hermétique, au frais et au sec.",
-  "cree": 1797250330287,
-  "maj": 1797250330287,
-  "photo": "",
-  "galerie": [],
-  "image": "https://res.cloudinary.com/swissmilk/image/fetch/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/https://api.swissmilk.ch/wp-content/uploads/2023/10/SM2023_DIVE_86_Lemon-Crinkle-Cookies-2560x1708.jpg"
- },
- {
-  "id": "viande-hamburger-maison",
-  "titre": "Hamburger maison (préparation de la viande)",
-  "portions": "4",
-  "prep": "10 min",
-  "cuisson": "quelques min",
-  "categories": [
-   "Plats",
-   "Rapide"
-  ],
-  "ingredients": [
-   "600 g de viande hachée (un peu grasse, c'est mieux)",
-   "1 œuf",
-   "1 c. à café d'ail en poudre",
-   "1 c. à soupe de parmesan",
-   "1 oignon frais avec sa tige verte",
-   "Un trait de sauce Worcestershire",
-   "Sel, poivre",
-   "Pour garnir :",
-   "Pains à burger (buns)",
-   "Moutarde, ketchup",
-   "Salade, tomate, oignon, fromage"
-  ],
-  "etapes": [
-   "Ciseler très finement l'oignon frais et sa tige.",
-   "Mettre tous les ingrédients de la viande dans un saladier et mélanger avec les doigts.",
-   "Former les steaks et les laisser reposer 30 min sous un film alimentaire.",
-   "Cuire quelques minutes selon vos goûts.",
-   "Réchauffer les pains et garnir à votre goût : sauces, salade, tomate, oignon et fromage."
-  ],
-  "source": "https://www.lapetitecuisinedenat.com/2014/11/hamburger-maison.html",
-  "notes": "On peut ajouter de petits morceaux de tomate séchée dans la viande.",
-  "cree": 1797250330287,
-  "maj": 1797250330287,
-  "photo": "",
-  "galerie": [],
-  "image": "https://www.lapetitecuisinedenat.com/wp-content/uploads/2014/11/DSC03592-2048x1365-1-1024x683.jpg"
- },
- {
-  "id": "pates-poulet-chorizo-creme",
-  "titre": "Pâtes au poulet et chorizo à la crème",
-  "portions": "1",
-  "prep": "8 min",
-  "cuisson": "16 min",
-  "categories": [
-   "Plats",
-   "Pâtes",
-   "Rapide"
-  ],
-  "ingredients": [
-   "100 g de penne",
-   "20 g de chorizo",
-   "1 escalope de poulet",
-   "1 c. à café de crème fraîche",
-   "20 g de parmesan râpé",
-   "½ échalote",
-   "Huile d'olive, sel, poivre"
-  ],
-  "etapes": [
-   "Éplucher et émincer finement l'échalote. Couper le poulet en petits morceaux. Retirer la peau du chorizo si vous voulez, puis le couper en rondelles.",
-   "Chauffer un filet d'huile d'olive dans une poêle à feu moyen et faire revenir l'échalote 2 min.",
-   "Ajouter le poulet, saler, poivrer et cuire 5 à 6 min.",
-   "Pendant ce temps, cuire les pâtes dans l'eau bouillante salée. Garder une petite louche d'eau de cuisson, puis égoutter.",
-   "Ajouter le chorizo dans la poêle et faire revenir 2 min.",
-   "Ajouter la crème, le parmesan et l'eau de cuisson gardée. Mélanger et laisser mijoter 1 min pour épaissir la sauce.",
-   "Ajouter les pâtes, mélanger, parsemer de parmesan et servir."
-  ],
-  "source": "https://jow.fr/recipes/pates-au-poulet-et-chorizo-a-la-creme-8pueasx96gsw8yr516nh",
-  "notes": "Quantités pour 1 personne : multiplier selon le nombre de convives.",
-  "cree": 1797250330287,
-  "maj": 1797250330287,
-  "photo": "",
-  "galerie": [],
-  "image": "https://static.jow.fr/1200x630/recipes/Z4S9mj9QXU7y7w.jpg"
- },
- {
-  "id": "muffins-chocolat",
-  "titre": "Muffins au chocolat",
-  "portions": "9 muffins",
-  "prep": "7 min",
-  "cuisson": "18 min",
-  "categories": [
-   "Desserts",
-   "Gâteaux",
-   "Rapide"
-  ],
-  "ingredients": [
-   "2 œufs",
-   "100 g de sucre",
-   "100 g de chocolat noir",
-   "100 g de beurre salé",
-   "60 g de farine",
-   "½ c. à café de levure"
-  ],
-  "etapes": [
-   "Faire fondre le chocolat avec le beurre 2 min au micro-ondes, puis lisser.",
-   "Ajouter le sucre, puis les œufs un par un, en fouettant à chaque fois.",
-   "Ajouter la farine et la levure, et fouetter juste assez pour que la farine disparaisse.",
-   "Verser dans de petits moules à muffins en silicone.",
-   "Cuire 18 min à 180 °C."
-  ],
-  "source": "https://www.750g.com/muffins-au-chocolat-r7027.htm",
-  "notes": "Pour 9 muffins.",
-  "cree": 1797250330287,
-  "maj": 1797250330287,
-  "photo": "",
-  "galerie": [],
-  "image": "https://static.750g.com/images/1200-630/a2812436abe03d3d9eb2424364b6810b/photo-muffins-au-chocolat.jpg"
- },
- {
-  "id": "risotto-tomate",
-  "titre": "Risotto à la tomate",
-  "portions": "4",
-  "prep": "30 min",
-  "cuisson": "35 min",
-  "categories": [
-   "Plats",
-   "Végétarien"
-  ],
-  "ingredients": [
-   "Bouillon à la tomate :",
-   "2 gousses d'ail légèrement écrasées",
-   "2 c. à soupe d'huile d'olive",
-   "1 grande boîte (796 ml) de tomates italiennes entières",
-   "1 litre de bouillon de poulet",
-   "Sel, poivre",
-   "Risotto :",
-   "1 petit oignon haché finement",
-   "60 ml (¼ tasse) de beurre",
-   "500 ml (2 tasses) de riz arborio",
-   "125 ml (½ tasse) de vin blanc",
-   "250 ml (1 tasse) de parmesan râpé",
-   "10 feuilles de basilic frais ciselées"
-  ],
-  "etapes": [
-   "Dorer l'ail dans l'huile, ajouter les tomates et porter à ébullition. Laisser mijoter environ 10 min, jusqu'à ce que les tomates éclatent et prennent une couleur orangée.",
-   "Ajouter le bouillon. Hors du feu, mixer au mixeur plongeant, puis reporter à ébullition. Saler, poivrer et garder au chaud.",
-   "Dans une autre casserole, faire revenir l'oignon dans la moitié du beurre. Ajouter le riz et remuer 1 min pour bien l'enrober.",
-   "Verser le vin blanc et laisser réduire presque complètement.",
-   "À feu moyen, ajouter le bouillon à la tomate environ une tasse à la fois, en remuant souvent, et attendre qu'il soit absorbé avant d'en remettre. Cuire 18 à 22 min, jusqu'à ce que le riz soit al dente.",
-   "Hors du feu, ajouter le parmesan, le basilic et le reste du beurre. Bien mélanger pour obtenir une texture très crémeuse, puis rectifier l'assaisonnement.",
-   "Servir dans des bols, éventuellement avec des tomates cerises confites."
-  ],
-  "source": "https://www.ricardocuisine.com/recettes/6096-risotto-a-la-tomate",
-  "notes": "Pour une version végétarienne, prendre un bouillon de légumes.",
-  "cree": 1797250330287,
-  "maj": 1797250330287,
-  "photo": "",
-  "galerie": [],
-  "image": "https://images.ricardocuisine.com/services/recipes/148929077552de6ec94a0f5.jpg"
- },
- {
-  "id": "tourte-de-linz",
-  "titre": "Tourte de Linz",
-  "portions": "12 parts (moule de 24 cm)",
-  "prep": "25 min",
-  "cuisson": "40 min",
-  "categories": [
-   "Desserts",
-   "Gâteaux",
-   "Noël",
-   "Végétarien"
-  ],
-  "ingredients": [
-   "180 g de beurre ramolli",
-   "150 g de sucre",
-   "1 pincée de sel",
-   "1 œuf et demi (le demi pour dorer)",
-   "1 c. à café de cannelle",
-   "1 à 2 pointes de couteau de clou de girofle en poudre",
-   "200 g de noisettes moulues",
-   "180 g de farine",
-   "+ 70 g de farine",
-   "230 g de confiture de framboises ou de groseilles",
-   "Papier sulfurisé et beurre pour le moule"
-  ],
-  "etapes": [
-   "Travailler le beurre en pommade, ajouter le sucre et le sel, puis l'œuf, et battre jusqu'à ce que le mélange blanchisse.",
-   "Ajouter les épices, les noisettes et 180 g de farine, bien mélanger.",
-   "Étaler 500 g de pâte au fond du moule chemisé et beurré.",
-   "Ajouter 70 g de farine au reste de pâte, l'étaler entre deux feuilles de papier sulfurisé (env. 4 mm) et la mettre au moins 15 min au frais.",
-   "Étaler la confiture sur le fond en laissant un bord libre d'environ 1,5 cm.",
-   "Préchauffer le four à 180 °C (160 °C chaleur tournante).",
-   "Découper la pâte froide en bandes d'environ 1 cm et les poser en croisillons sur la confiture. Faire un fin boudin avec le reste, le poser sur le pourtour et l'aplatir. Badigeonner d'œuf.",
-   "Cuire 40 à 45 min dans le bas du four, puis laisser refroidir."
-  ],
-  "source": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM201003_14/tourte-de-linz/",
-  "notes": "À Noël, remplacer les bandes par des étoiles découpées à l'emporte-pièce. Se conserve jusqu'à 2 semaines dans une boîte hermétique.",
-  "cree": 1797250330287,
-  "maj": 1797250330287,
-  "photo": "",
-  "galerie": [],
-  "image": "https://res.cloudinary.com/swissmilk/image/fetch/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/https://api.swissmilk.ch/wp-content/uploads/2019/06/linzertorte-2560x1706.jpg"
- },
- {
-  "id": "mousse-chocolat-blanc-toblerone",
-  "titre": "Mousse au chocolat blanc Toblerone",
-  "portions": "6-8",
-  "prep": "40 min",
-  "cuisson": "",
-  "categories": [
-   "Desserts"
-  ],
-  "ingredients": [
-   "300 g de Toblerone blanc",
-   "2 œufs",
-   "2 c. à soupe de sucre glace",
-   "4 dl de crème"
-  ],
-  "etapes": [
-   "Casser le Toblerone en morceaux dans un saladier et le faire fondre au bain-marie (40 °C). Retirer le saladier et mélanger pour obtenir un chocolat lisse.",
-   "Dans un autre saladier, battre les œufs et le sucre glace jusqu'à ce qu'ils blanchissent. Verser tout de suite dans le chocolat et bien mélanger.",
-   "Fouetter la crème en chantilly et l'incorporer délicatement au chocolat.",
-   "Couvrir d'un film et mettre au frais 3 à 4 h, idéalement toute une nuit.",
-   "Former des boules avec deux cuillères, les poser sur des assiettes à dessert et décorer de crème et de fruits."
-  ],
-  "source": "Fiche recette (photo)",
-  "notes": "Conseil : servir avec de la mousse au Toblerone noir sur la même assiette.",
-  "cree": 1797250330287,
-  "maj": 1797250330287,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "croute-mariniere",
-  "titre": "Croûte marinière",
-  "portions": "4",
-  "prep": "",
-  "cuisson": "35 min",
-  "categories": [
-   "Plats"
-  ],
-  "ingredients": [
-   "1 pâte feuilletée rectangulaire déjà abaissée",
-   "3 c. à soupe de purée de tomates",
-   "150 g de thon (boîte)",
-   "1 à 2 tomates",
-   "Origan, poivre, un peu de sel",
-   "150 g de mozzarella",
-   "100 g de crevettes cuites",
-   "Quelques olives (à volonté)",
-   "1 œuf"
-  ],
-  "etapes": [
-   "Laisser la pâte sur son papier et la couper en deux.",
-   "Pour la décoration, couper une bande d'environ 2 cm de large dans l'une des moitiés.",
-   "Étaler la purée de tomates sur la plus petite moitié en laissant un bord de 2 cm. Garnir avec la moitié du thon.",
-   "Ajouter par couches les tomates en tranches, les épices, la mozzarella, les crevettes, les olives et le reste du thon.",
-   "Badigeonner le bord d'œuf, recouvrir avec l'autre moitié de pâte et bien presser le bord avec l'index.",
-   "Badigeonner d'œuf et décorer avec la bande de pâte, puis badigeonner encore une fois.",
-   "Cuire 35 min au four préchauffé à 200 °C. Servir avec une salade de saison."
-  ],
-  "source": "Fiche recette (photo)",
-  "notes": "",
-  "cree": 1797250330287,
-  "maj": 1797250330287,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "saucisse-sauce-brune-oignons",
-  "titre": "Saucisse à rôtir, sauce brune aux oignons",
-  "portions": "",
-  "prep": "",
-  "cuisson": "",
-  "categories": [
-   "Plats",
-   "Sauces"
-  ],
-  "ingredients": [
-   "Saucisses à rôtir / de veau",
-   "2 oignons coupés en lamelles",
-   "Un peu de vin blanc",
-   "Un peu d'eau et de bouillon de bœuf",
-   "2 c. à café de farine mélangées à un peu d'eau froide"
-  ],
-  "etapes": [
-   "Cuire et griller les saucisses.",
-   "Ajouter les oignons en lamelles et les faire caraméliser.",
-   "Dès que la saucisse est cuite, la couper en petits morceaux.",
-   "Déglacer avec un peu de vin blanc et laisser s'évaporer.",
-   "Verser un peu d'eau et de bouillon de bœuf.",
-   "Ajouter le mélange farine et eau froide pour épaissir la sauce."
-  ],
-  "source": "Note (capture d'écran)",
-  "notes": "",
-  "cree": 1797250567392,
-  "maj": 1797250567392,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "pains-au-lait-pepites",
-  "titre": "Pains au lait maison aux pépites de chocolat",
-  "portions": "",
-  "prep": "20 min",
-  "cuisson": "15-20 min",
-  "categories": [
-   "Desserts",
-   "Gâteaux"
-  ],
-  "ingredients": [
-   "500 g de farine",
-   "250 g de lait entier tiède",
-   "60 g de sucre",
-   "1 blanc d'œuf",
-   "Vanille en poudre ou arôme",
-   "70 g d'huile neutre",
-   "20 g de levure fraîche",
-   "4 g de sel",
-   "100 g de pépites de chocolat",
-   "Pour la dorure :",
-   "1 jaune d'œuf + un peu de lait"
-  ],
-  "etapes": [
-   "Mettre tous les ingrédients (sauf les pépites) dans le bol du robot et pétrir environ 15 min à vitesse moyenne.",
-   "Laisser pousser 1 h 30 à température ambiante : la pâte doit doubler de volume.",
-   "Dégazer la pâte et ajouter les pépites de chocolat.",
-   "Diviser en plusieurs boules et leur donner la forme de pains au lait.",
-   "Laisser pousser encore 1 h.",
-   "Badigeonner de dorure (jaune d'œuf + lait) et faire des entailles sur le dessus.",
-   "Cuire 15 à 20 min à 180 °C."
-  ],
-  "source": "https://www.instagram.com/reel/DOJUEXQDGDE/",
-  "notes": "Temps de pousse : 2 h 30 en tout.",
-  "cree": 1797250634670,
-  "maj": 1797250634670,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "gateau-biscome-tata-titine",
-  "titre": "Gâteau biscôme (recette de Tata Titine)",
-  "portions": "1 plaque ronde de 30 cm",
-  "prep": "10 min",
-  "cuisson": "30 min",
-  "categories": [
-   "Desserts",
-   "Gâteaux",
-   "Noël"
-  ],
-  "ingredients": [
-   "2 œufs",
-   "3/4 de tasse de sucre",
-   "2 tasses de farine",
-   "2 pincées de sel",
-   "1 tasse de lait tiède",
-   "4 grosses c.s. de miel fondu",
-   "1 paquet de poudre à lever",
-   "1 grosse c.s. d'épices à biscômes"
-  ],
-  "etapes": [
-   "Mélanger tous les ingrédients.",
-   "Huiler une plaque ronde de 30 cm de diamètre et y verser la pâte.",
-   "Cuire 30 min à 200 °C."
-  ],
-  "notes": "Pour une grande plaque : doubler les quantités et ajouter 5 min de cuisson.",
-  "image": "",
-  "source": "Dossier Recettes de David",
-  "cree": 1797250747068,
-  "maj": 1797250747068,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "biscomes",
-  "titre": "Biscômes",
-  "portions": "environ 40 biscômes",
-  "prep": "30 min + 1 nuit de repos",
-  "cuisson": "5-7 min",
-  "categories": [
-   "Desserts",
-   "Noël"
-  ],
-  "ingredients": [
-   "Pâte :",
-   "1 œuf",
-   "25 g de sucre",
-   "38 g de beurre ou margarine",
-   "250 g de miel",
-   "50 g de sucre",
-   "1,5 c.c. de bicarbonate d'ammoniac",
-   "450 g de farine",
-   "2 c.s. d'épices pour pain d'épice",
-   "Glaçage :",
-   "Sucre glace + un peu d'eau"
-  ],
-  "etapes": [
-   "Blanchir l'œuf avec les 25 g de sucre dans un grand plat (au fouet électrique).",
-   "Chauffer dans une poêle le beurre, le miel et les 50 g de sucre en mélangeant bien. Verser dans le plat.",
-   "Ajouter le bicarbonate d'ammoniac et bien mélanger.",
-   "Mélanger la farine et les épices, puis les ajouter.",
-   "Pétrir légèrement et laisser reposer au frais au moins une nuit.",
-   "Préchauffer le four à 200 °C.",
-   "Abaisser la pâte à 1 cm d'épaisseur et découper les formes.",
-   "Cuire environ 5 min pour des formes normales, ou 7 min pour des biscômes ronds de 8 cm.",
-   "Glacer légèrement les biscômes."
-  ],
-  "notes": "",
-  "image": "https://dadu4.github.io/Recettes-cuisine/photos/biscomes.jpg",
-  "source": "Dossier Recettes de David",
-  "cree": 1797250747068,
-  "maj": 1797250747068,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "cuchaule",
-  "titre": "Cuchaule",
-  "portions": "3 cuchaules moyennes",
-  "prep": "30 min + 3 h 30 de levée",
-  "cuisson": "30 min",
-  "categories": [
-   "Pains"
-  ],
-  "ingredients": [
-   "550 g de farine",
-   "5 c.s. de sucre (bien pleines)",
-   "1 c.c. de sel",
-   "1/2 cube de levure",
-   "3 dl de lait entier (3,5 %)",
-   "40 g de beurre",
-   "180 mg de safran",
-   "Pour dorer :",
-   "Jaune d'œuf + lait ou crème"
-  ],
-  "etapes": [
-   "Mettre dans le robot (Monsieur Cuisine) la farine, le sucre et le sel.",
-   "Délayer la levure dans un petit fond d'eau froide.",
-   "Fondre doucement le beurre dans une petite casserole, puis ajouter 2,5 dl de lait.",
-   "Chauffer les 0,5 dl de lait restant au micro-ondes (bien chaud) et y diluer le safran.",
-   "Verser ce lait au safran dans la casserole et mélanger.",
-   "Attendre que le mélange soit tiède (trop chaud, il tuerait la levure).",
-   "Verser le mélange puis la levure dans le robot et laisser pétrir (fonction malaxer).",
-   "Couvrir et laisser lever 3 heures.",
-   "Former les cuchaules, faire 4-5 traits verticaux et 4-5 traits en diagonale.",
-   "Badigeonner de jaune d'œuf + lait ou crème. Laisser lever 30 min.",
-   "Cuire 25 min à 190 °C, puis 5 min à 180 °C."
-  ],
-  "notes": "Faire les cuchaules l'une après l'autre. 30 min de cuisson en tout pour 3 cuchaules moyennes.",
-  "image": "https://dadu4.github.io/Recettes-cuisine/photos/cuchaule.jpg",
-  "source": "Dossier Recettes de David",
-  "cree": 1797250747068,
-  "maj": 1797250747068,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "roules-cannelle",
-  "titre": "Roulés à la cannelle",
-  "portions": "15 roulés",
-  "prep": "40 min + 2 h 30 de levée",
-  "cuisson": "25 min",
-  "categories": [
-   "Desserts"
-  ],
-  "ingredients": [
-   "Pâte :",
-   "500 g de farine",
-   "100 g de beurre bien froid",
-   "2,5 dl de lait",
-   "1 sachet de levure de boulanger ou 1/2 cube de levure fraîche",
-   "60 g de sucre blanc",
-   "1 c.c. de sel",
-   "1 œuf",
-   "Farce :",
-   "75 g de beurre fondu",
-   "90 g de sucre roux",
-   "4,5 c.c. de cannelle moulue",
-   "Glaçage :",
-   "120 g de sucre glace",
-   "1 blanc d'œuf"
-  ],
-  "etapes": [
-   "Dissoudre la levure dans le lait tiède.",
-   "Dans un saladier, mettre la levure, la farine, le sel, le sucre et l'œuf. Pétrir 10 min.",
-   "Ajouter le beurre en morceaux et pétrir encore 10 min.",
-   "Laisser lever 1 h 30 sous un torchon : la pâte doit doubler.",
-   "Mélanger le beurre fondu, le sucre roux et la cannelle.",
-   "Étaler la pâte en rectangle sur un plan fariné et la couvrir du mélange à la cannelle.",
-   "Rouler la pâte sur elle-même pour former un boudin.",
-   "Couper en tranches (roulés individuels ou couronne).",
-   "Couvrir d'un linge et laisser lever 45 min à 1 h.",
-   "Préchauffer le four à 180 °C et cuire 25 min.",
-   "Glaçage : mélanger le sucre glace et le blanc d'œuf, verser sur les roulés refroidis."
-  ],
-  "notes": "La pâte colle beaucoup : la pétrir dans le Monsieur Cuisine.",
-  "image": "https://dadu4.github.io/Recettes-cuisine/photos/roules-cannelle.jpg",
-  "source": "Dossier Recettes de David",
-  "cree": 1797250747068,
-  "maj": 1797250747068,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "tresse",
-  "titre": "Tresse",
-  "portions": "2 grandes tresses",
-  "prep": "20 min + 3 h 30 de levée",
-  "cuisson": "35 min",
-  "categories": [
-   "Pains"
-  ],
-  "ingredients": [
-   "500 g de farine",
-   "50 g de beurre",
-   "3,2 dl de lait entier (3,5 %)",
-   "1,5 c.c. de sel",
-   "1/2 cube de levure",
-   "Pour dorer :",
-   "Jaune d'œuf + lait ou crème"
-  ],
-  "etapes": [
-   "Mettre la farine et le sel dans le robot (Monsieur Cuisine).",
-   "Dissoudre le beurre et la levure dans le lait tiède.",
-   "Ajouter ce mélange dans le robot et laisser pétrir (fonction malaxer).",
-   "Couvrir et laisser lever 3 heures.",
-   "Tresser, badigeonner de jaune d'œuf + lait ou crème. Laisser lever 30 min.",
-   "Cuire 10 min à 200 °C, puis 25 min à 180 °C."
-  ],
-  "notes": "35 min de cuisson en tout pour 2 grandes tresses.",
-  "image": "https://dadu4.github.io/Recettes-cuisine/photos/tresse.jpg",
-  "source": "Dossier Recettes de David",
-  "cree": 1797250747068,
-  "maj": 1797250747068,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "tiramisu-glace",
-  "titre": "Tiramisu glacé",
-  "portions": "1 moule à cake",
-  "prep": "40 min + 5 h au congélateur",
-  "cuisson": "",
-  "categories": [
-   "Desserts"
-  ],
-  "ingredients": [
-   "Environ 300 g de boudoirs",
-   "250 ml de café fort sucré",
-   "Environ 1,5 dl d'amaretto",
-   "3-4 œufs (jaunes et blancs séparés)",
-   "200 g de sucre",
-   "500 g de mascarpone à température ambiante",
-   "2 dl de demi-crème",
-   "100 g de chocolat noir",
-   "Cacao en poudre"
-  ],
-  "etapes": [
-   "Préparer le café et le laisser refroidir.",
-   "Mélanger les jaunes d'œufs avec les 200 g de sucre.",
-   "Fouetter au bain-marie jusqu'à ce que le sucre fonde et que le mélange épaississe. Laisser refroidir.",
-   "Fouetter le mascarpone jusqu'à ce qu'il soit crémeux, puis ajouter le mélange aux œufs.",
-   "Fouetter la crème et l'incorporer.",
-   "Battre les blancs en neige ferme et les incorporer.",
-   "Hacher finement le chocolat et l'ajouter à la crème.",
-   "Tapisser le moule à cake de film alimentaire.",
-   "Tremper rapidement les boudoirs dans le café + amaretto et tapisser les côtés puis le fond du moule.",
-   "Verser la moitié de la crème.",
-   "Placer au centre 2-3 boudoirs trempés, verser le reste de la crème et recouvrir d'une dernière couche de boudoirs trempés.",
-   "Couvrir de film alimentaire et mettre au congélateur au moins 5 h.",
-   "Sortir 30 min avant de servir et saupoudrer de cacao."
-  ],
-  "notes": "",
-  "image": "",
-  "source": "Dossier Recettes de David",
-  "cree": 1797250747068,
-  "maj": 1797250747068,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "sauce-bolognese-24",
-  "titre": "Sauce bolognèse (grande quantité)",
-  "portions": "24",
-  "prep": "",
-  "cuisson": "",
-  "categories": [
-   "Plats",
-   "Sauces",
-   "Pâtes"
-  ],
-  "ingredients": [
-   "1800 g de viande hachée",
-   "2 à 3 gros oignons",
-   "5 carottes",
-   "3 à 4 grands bocaux de sauce tomate"
-  ],
-  "etapes": [],
-  "source": "Note (capture d'écran)",
-  "notes": "Recette faite pour 24 personnes. La note ne donne pas les étapes : à compléter avec « Modifier ».\n\nPour des lasagnes : trop de viande hachée et pas assez de pâtes, du coup tout était mou et ça ne se tenait pas. Mettre au moins 4 couches de pâtes.",
-  "cree": 1797251391483,
-  "maj": 1797251391483,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "boeuf-sauce-poivre-noir",
-  "titre": "Bœuf au poivre (sauce au poivre noir maison)",
-  "portions": "4",
-  "prep": "15 min + 30 min de marinade",
-  "cuisson": "15 min",
-  "categories": [
-   "Plats"
-  ],
-  "ingredients": [
-   "Sauce au poivre noir (env. 500 ml) :",
-   "13 g de poivre noir en grains",
-   "375 ml de bouillon de bœuf",
-   "3 c. à soupe de sauce d'huîtres",
-   "2 c. à soupe de ketchup",
-   "2 c. à soupe de cassonade",
-   "1 c. à soupe de sauce soja claire",
-   "2 c. à café de sauce soja foncée",
-   "1 c. à café de vinaigre de riz",
-   "1 c. à café d'ail en poudre",
-   "1 c. à café de sel",
-   "5 c. à café de fécule de maïs",
-   "5 c. à café d'eau",
-   "Marinade du bœuf :",
-   "500 g de bœuf (bavette, filet, faux-filet, haut de surlonge)",
-   "1 c. à soupe de sauce soja claire",
-   "1 c. à soupe de vin de cuisson Shaoxing",
-   "2 c. à café de fécule de maïs",
-   "2 c. à café d'huile de canola",
-   "1 c. à café et demie de sucre",
-   "1 c. à café de bicarbonate de soude (facultatif)",
-   "Légumes :",
-   "3 gousses d'ail en tranches fines",
-   "75 g d'oignon jaune en morceaux de 2-3 cm",
-   "100 g de poivron rouge en morceaux de 2-3 cm",
-   "100 g de poivron vert en morceaux de 2-3 cm",
-   "Pour servir :",
-   "190 à 250 ml de sauce au poivre maison",
-   "Huile pour le wok",
-   "Riz jasmin"
-  ],
-  "etapes": [
-   "Couper le bœuf perpendiculairement aux fibres, en petites tranches d'une bouchée et de 2 à 3 mm d'épaisseur. Mélanger avec la marinade et laisser mariner au moins 30 min.",
-   "Torréfier les grains de poivre quelques minutes à sec dans une poêle à feu moyen. Quand ils commencent à sauter, retirer du feu, laisser refroidir puis moudre au moulin à épices.",
-   "Dans une petite casserole, mettre le poivre moulu et tous les ingrédients de la sauce sauf la fécule et l'eau. Porter à ébullition à feu moyen et laisser bouillir 5 min à découvert en remuant de temps en temps.",
-   "Mélanger la fécule et l'eau dans un bol, verser dans la sauce en remuant et reporter à ébullition. Quand la sauce a épaissi, retirer du feu, couvrir et réserver.",
-   "Dans un wok bien chaud avec un peu d'huile, saisir la moitié de la viande 1 min sans remuer, puis remuer et cuire encore 1 à 2 min. Réserver sur une assiette et faire de même avec le reste.",
-   "Remettre un peu d'huile et faire revenir les légumes environ 3 min.",
-   "Ajouter la sauce au poivre et cuire 1 min 30 (commencer avec environ 190 ml si vous ne servez pas de riz). Ajouter le bœuf et mélanger 30 s. Goûter, rajouter de la sauce si besoin, puis servir avec du riz jasmin."
-  ],
-  "source": "https://christinapotvin.com/boeuf-au-poivre/",
-  "notes": "",
-  "cree": 1797251508357,
-  "maj": 1797251591345,
-  "photo": "",
-  "galerie": [],
-  "image": "https://i0.wp.com/christinapotvin.com/wp-content/uploads/2023/08/Boeuf-au-poivre.jpg"
- },
- {
-  "id": "gaufres-liegeoises",
-  "titre": "Gaufres liégeoises",
-  "portions": "6",
-  "prep": "20 min + 1 h de repos",
-  "cuisson": "20 min",
-  "categories": [
-   "Desserts"
-  ],
-  "ingredients": [
-   "375 g de farine",
-   "22 cl de lait tiède",
-   "1 sachet de levure de boulanger (type briochin)",
-   "2 œufs",
-   "1 sachet de sucre vanillé",
-   "150 g de beurre fondu",
-   "100 g de sucre perlé",
-   "1 pincée de sel"
-  ],
-  "etapes": [
-   "Mélanger la farine, le sucre vanillé et le sel. Faire un puits et y casser les œufs.",
-   "Délayer la levure dans le lait tiède, puis l'ajouter au mélange.",
-   "Bien mélanger à la cuillère ou à la spatule : la pâte doit être assez compacte. Laisser reposer 30 min à température ambiante, à l'abri des courants d'air.",
-   "Ajouter le beurre fondu et le sucre perlé, et bien mélanger. La pâte se détend un peu. Laisser reposer encore au moins 20 à 30 min.",
-   "Déposer une bonne cuillère à soupe de pâte au centre du gaufrier bien chaud. Surveiller : la cuisson est rapide, les gaufres sont prêtes dès qu'elles sont bien dorées."
-  ],
-  "source": "https://cuisine.journaldesfemmes.fr/recette/326281-gaufres-liegeoises",
-  "image": "https://img-3.journaldesfemmes.fr/4B5P5qszOMD1WYI59ttHl1s2MdI=/800x600/08e5ca84b9d74ae7a4df9ead24123f6e/ccmcms-jdf/39917892.jpg",
-  "notes": "Nos ajustements : 2 œufs, 80 g de sucre au lieu de 100 g, 100 g de beurre au lieu de 150 g.",
-  "cree": 1797251520678,
-  "maj": 1797251520678,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "sauce-tenders",
-  "titre": "Sauce pour tenders",
-  "portions": "",
-  "prep": "5 min",
-  "cuisson": "",
-  "categories": [
-   "Sauces",
-   "Rapide"
-  ],
-  "ingredients": [
-   "2 c. à soupe de mayonnaise",
-   "1 c. à soupe de moutarde",
-   "1 c. à café de sauce Worcestershire",
-   "1 c. à café de vinaigre",
-   "Ail en poudre",
-   "Paprika",
-   "Sel, poivre",
-   "Sucre",
-   "Quelques gouttes de sauce piment"
-  ],
-  "etapes": [
-   "Mélanger tous les ingrédients et ajuster les épices à votre goût."
-  ],
-  "source": "Note (capture d'écran)",
-  "notes": "",
-  "cree": 1797251550318,
-  "maj": 1797251550318,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "teriyaki-boeuf",
-  "titre": "Teriyaki de bœuf",
-  "portions": "4",
-  "prep": "20 min + 30 min de marinade",
-  "cuisson": "15 min",
-  "categories": [
-   "Plats"
-  ],
-  "ingredients": [
-   "500 g de steaks de bœuf",
-   "2 gousses d'ail",
-   "1 c. à café de gingembre râpé",
-   "6 c. à soupe de sauce soja",
-   "3 c. à soupe de vinaigre de riz",
-   "40 g de sucre de canne roux ou cassonade",
-   "3 c. à soupe d'huile de sésame",
-   "20 g de graines de sésame",
-   "1 botte de ciboulette",
-   "2 carottes",
-   "240 g de riz basmati"
-  ],
-  "etapes": [
-   "Couper les steaks en lanières, hacher l'ail, éplucher les carottes et les couper en bâtonnets.",
-   "Dans un grand bol, mélanger le gingembre, la sauce soja, le vinaigre de riz, l'ail et la cassonade. Ajouter le bœuf, mélanger et laisser mariner 30 min au frais.",
-   "Cuire le riz selon le paquet.",
-   "Au wok, faire sauter les carottes 5 min avec 1 c. à soupe d'huile de sésame, puis les réserver.",
-   "Verser le reste de l'huile, saisir rapidement le bœuf pour bien le colorer, puis ajouter la marinade et cuire encore 30 s.",
-   "Servir le riz et les carottes en assiette creuse, ajouter le bœuf, puis parsemer de graines de sésame et de ciboulette ciselée."
-  ],
-  "source": "https://www.750g.com/teriyaki-de-boeuf-r205801.htm",
-  "image": "https://static.750g.com/images/1200-630/4ce031f95bf97eb33a54e19869b5bcb1/teriyaki-de-boeuf.jpg",
-  "notes": "",
-  "cree": 1797251591345,
-  "maj": 1797251591345,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "mini-quiches-jambon",
-  "titre": "Mini-quiches sans pâte au jambon",
-  "portions": "15 mini-quiches",
-  "prep": "10 min",
-  "cuisson": "20-30 min",
-  "categories": [
-   "Apéro",
-   "Entrées",
-   "Rapide"
-  ],
-  "ingredients": [
-   "3 œufs",
-   "150 g d'allumettes de jambon",
-   "60 g de gruyère râpé",
-   "15 g de parmesan râpé",
-   "20 cl de lait demi-écrémé",
-   "1 c. à soupe de farine",
-   "Noix de muscade",
-   "Sel, poivre",
-   "Huile pour le moule"
-  ],
-  "etapes": [
-   "Préchauffer le four à 180 °C.",
-   "Mélanger le jambon, le gruyère et le parmesan dans un bol.",
-   "Dans un saladier, battre les œufs avec le lait, la farine, une pincée de muscade, du sel et du poivre.",
-   "Huiler un moule à muffins et répartir le mélange jambon-fromages au fond de chaque empreinte.",
-   "Verser l'appareil aux œufs par-dessus.",
-   "Cuire 20 à 30 min, jusqu'à ce que les quiches soient bien dorées, puis les laisser reposer quelques minutes sur une grille."
-  ],
-  "source": "https://www.750g.com/mini-quiches-sans-pate-au-jambon-la-recette-ultra-pratique-a-faire-simplement-dans-un-moule-a-muffins-a40032.htm",
-  "image": "https://static.750g.com/images/1200-675/42e42fe5413f35020fc6c4d734eaa3db/quiche-sans-pate-580771534.jpeg",
-  "notes": "Se gardent 2 jours au frigo et se réchauffent quelques minutes au four. Variantes : cantal, cheddar, raclette… ou curry, paprika fumé à la place de la muscade.",
-  "cree": 1797251591345,
-  "maj": 1797251591345,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "lentilles-corail-curry",
-  "titre": "Lentilles corail au curry",
-  "portions": "4",
-  "prep": "10 min",
-  "cuisson": "15 min",
-  "categories": [
-   "Plats",
-   "Végétarien",
-   "Rapide"
-  ],
-  "ingredients": [
-   "200 g de lentilles corail",
-   "Tomates (1 dans la recette, nous en mettons plus)",
-   "Poivrons",
-   "Noix de cajou",
-   "1 oignon",
-   "2 gousses d'ail",
-   "Huile",
-   "1 piment oiseau",
-   "Curry (environ 1 c. à café)",
-   "Sel, poivre",
-   "Coriandre fraîche (facultatif)",
-   "Riz ou céréales au choix"
-  ],
-  "etapes": [
-   "Faire revenir l'oignon et l'ail émincés dans l'huile.",
-   "Ajouter les poivrons en dés, les tomates épépinées en petits cubes, le piment émincé, les lentilles rincées, le curry, du sel et du poivre.",
-   "Couvrir d'eau pour dépasser les lentilles de 1 à 2 cm. Porter à ébullition, couvrir et cuire environ 15 min en surveillant : elles cuisent vite et tournent en purée si on les oublie.",
-   "Ajouter les noix de cajou à la fin.",
-   "Servir avec du riz, parsemé de coriandre."
-  ],
-  "source": "https://www.marmiton.org/recettes/recette_lentilles-corail-au-curry_40286.aspx",
-  "image": "https://assets.afcdn.com/recipe/20220916/135157_w1024cx671cy1055cxt0cyt0cxb1414cyb2121.webp",
-  "notes": "Notre version : on rajoute tomates, poivrons et noix de cajou.",
-  "cree": 1797251612248,
-  "maj": 1797251612248,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "papet-vaudois",
-  "titre": "Papet vaudois",
-  "portions": "4",
-  "prep": "35 min",
-  "cuisson": "35 min",
-  "categories": [
-   "Plats"
-  ],
-  "ingredients": [
-   "2 saucisses aux choux",
-   "1 saucisson vaudois (facultatif)",
-   "2 oignons finement hachés",
-   "Beurre",
-   "1 kg de poireau en morceaux de 3 cm",
-   "2,5 dl de vin blanc",
-   "2,5 dl de bouillon",
-   "500 g de pommes de terre en gros dés",
-   "1 dl de crème",
-   "1 c. à soupe de vinaigre blanc",
-   "Sel, poivre, noix de muscade"
-  ],
-  "etapes": [
-   "Cuire le saucisson et les saucisses aux choux 30 à 40 min dans l'eau frémissante (on peut les piquer d'un ou deux cure-dents), puis réserver.",
-   "Faire revenir les oignons dans le beurre, ajouter le poireau et le faire revenir aussi.",
-   "Mouiller avec le vin et le bouillon, et cuire environ 15 min.",
-   "Ajouter les pommes de terre et laisser mijoter environ 20 min.",
-   "Incorporer la crème et le vinaigre, puis rectifier l'assaisonnement.",
-   "Servir sur des assiettes chaudes, garni des saucisses et du saucisson coupés en tranches."
-  ],
-  "source": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM199905_29_MEN905B028A/papet-vaudois/",
-  "image": "https://res.cloudinary.com/swissmilk/image/fetch/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/https://api.swissmilk.ch/wp-content/uploads/2021/09/LM199905_29_MEN905B028A_Papet-vaudois-scaled.jpg",
-  "notes": "",
-  "cree": 1797251632546,
-  "maj": 1797251632546,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "brownie-brocolis",
-  "titre": "« Brownie » salé au brocoli",
-  "portions": "",
-  "prep": "15 min",
-  "cuisson": "30 min",
-  "categories": [
-   "Plats",
-   "Apéro"
-  ],
-  "ingredients": [
-   "1 brocoli (frais ou surgelé), cru",
-   "2 œufs",
-   "160 g de farine",
-   "½ feta",
-   "Lardons ou allumettes de jambon",
-   "250 ml de lait",
-   "Sel, poivre, ail en poudre",
-   "Huile d'olive",
-   "Comté râpé",
-   "1 sachet entier de poudre à lever",
-   "Un peu de fromage frais (si envie)"
-  ],
-  "etapes": [
-   "Préchauffer le four à 190 °C.",
-   "Hacher le brocoli cru (pas besoin de le cuire avant).",
-   "Mélanger les œufs, le lait, la farine, le sachet entier de poudre à lever, un filet d'huile d'olive, le sel, le poivre et l'ail en poudre.",
-   "Ajouter le brocoli, la feta émiettée, les lardons ou le jambon, et un peu de fromage frais si envie.",
-   "Verser dans un moule huilé, parsemer de comté râpé.",
-   "Cuire 30 min à 190 °C, en haut du four."
-  ],
-  "source": "https://www.instagram.com/reel/DQMj7DFiK0O/",
-  "notes": "Nos ajustements : ne pas cuire le brocoli avant, 1 sachet entier de poudre à lever, un peu de fromage frais si envie, cuire 30 min à 190 °C en haut du four.",
-  "cree": 1797251646918,
-  "maj": 1797251683192,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "petites-buches-salees",
-  "titre": "Petites bûches salées apéritives",
-  "portions": "",
-  "prep": "20 min + 30 min de repos",
-  "cuisson": "",
-  "categories": [
-   "Apéro",
-   "Noël"
-  ],
-  "ingredients": [
-   "Pâte à gaufres :",
-   "1 œuf",
-   "125 g de farine",
-   "3 g de levure sèche de boulanger",
-   "120 ml de lait tiède",
-   "120 ml d'eau tiède",
-   "50 g de beurre (fondu en beurre noisette)",
-   "1 pincée de sel",
-   "Un peu d'aneth émincé (facultatif)",
-   "Garniture :",
-   "Au choix (fromage frais, saumon fumé, jambon…)"
-  ],
-  "etapes": [
-   "Mélanger la levure avec le lait tiède.",
-   "Fouetter l'œuf avec l'eau tiède et une pincée de sel.",
-   "Ajouter la farine, puis le mélange lait-levure, et mélanger jusqu'à obtenir une pâte bien lisse.",
-   "Ajouter le beurre noisette, bien mélanger, puis l'aneth.",
-   "Laisser reposer 30 min à température ambiante.",
-   "Cuire de fines gaufres, les garnir selon vos envies puis les rouler en petites bûches."
-  ],
-  "source": "https://www.instagram.com/reel/DRZC0fICnD7/",
-  "notes": "La vidéo ne détaille que la pâte : la cuisson et le roulage (dernière étape) sont à ajuster, et la garniture est au choix.",
-  "cree": 1797251700819,
-  "maj": 1797251700819,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "poulet-creme-poivron-riz",
-  "titre": "Poulet à la crème de poivron sur lit de riz (Monsieur Cuisine)",
-  "portions": "4",
-  "prep": "15 min",
-  "cuisson": "env. 20 min",
-  "categories": [
-   "Plats"
-  ],
-  "ingredients": [
-   "15 brins de persil",
-   "80 g d'oignon",
-   "10 g de beurre",
-   "450 g de poivrons rouges",
-   "1 kg de blancs de poulet",
-   "3 c. à café de paprika doux",
-   "½ c. à café de sel",
-   "¼ c. à café de poivre",
-   "300 g de riz long grain (cuisson 15 min)",
-   "1 litre de bouillon de légumes très chaud",
-   "20 g de fécule (Maïzena)",
-   "200 g de crème liquide",
-   "50 g d'ajvar",
-   "20 g de concentré de tomates"
-  ],
-  "etapes": [
-   "Hacher le persil 8 s / vitesse 6, le réserver et rincer le bol.",
-   "Mettre l'oignon coupé en deux, hacher Turbo 1 s, racler. Ajouter le beurre et faire revenir sans gobelet : Saisir / 2 min / 110 °C.",
-   "Couper les poivrons en fines lanières (0,5 cm) et le poulet en lamelles de 1,5 cm.",
-   "Mélanger le poulet avec 2 c. à café de paprika, le sel et le poivre, puis le répartir avec les poivrons dans les deux paniers vapeur.",
-   "Mettre le panier de cuisson avec le riz dans le bol, verser le bouillon très chaud. Poser les paniers vapeur, couvrir et cuire : Cuisson vapeur / 10 min.",
-   "Mettre de côté les paniers vapeur fermés et le panier de cuisson.",
-   "Délayer la fécule dans 2 c. à soupe d'eau froide, la mettre dans le bol avec la crème, l'ajvar, le concentré de tomates et 1 c. à café de paprika. Cuire sans gobelet 5 min / vitesse 3 / 130 °C. Saler, poivrer, puis mélanger 10 s / vitesse 3.",
-   "Servir le riz, le poulet et les poivrons avec la crème de poivron, parsemé de persil."
-  ],
-  "source": "https://www.monsieur-cuisine.com/fr/recipe/poulet-a-la-creme-de-poivron-sur-lit-de-riz-2",
-  "image": "https://mc-web-content-cdn.tecpal.com/wp-content/uploads/2021/11/16161135/25991rezeptfoto.jpg",
-  "notes": "Recette pour le robot Monsieur Cuisine. D'après les avis : choisir « préchauffer » au moment de la cuisson vapeur, sinon riz et poulet peuvent manquer de cuisson. Certains trouvent la sauce un peu liquide.",
-  "cree": 1797251745342,
-  "maj": 1797251745342,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "puree-patates-douces",
-  "titre": "Purée de patates douces",
-  "portions": "",
-  "prep": "10 min",
-  "cuisson": "20 min",
-  "categories": [
-   "Végétarien",
-   "Rapide"
-  ],
-  "ingredients": [
-   "Patates douces",
-   "Sel, poivre",
-   "Un peu de lait",
-   "Un filet d'huile d'olive (facultatif)"
-  ],
-  "etapes": [
-   "Éplucher et couper les patates douces en dés.",
-   "Les cuire dans l'eau.",
-   "Vider l'eau en laissant un petit fond, puis mixer.",
-   "Assaisonner : sel, poivre, un peu de lait et éventuellement un filet d'huile d'olive."
-  ],
-  "source": "Note (capture d'écran)",
-  "notes": "",
-  "cree": 1797251753953,
-  "maj": 1797251753953,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "filets-poisson-panes",
-  "titre": "Filets de poisson panés au four",
-  "portions": "",
-  "prep": "10 min",
-  "cuisson": "20 min",
-  "categories": [
-   "Plats",
-   "Rapide"
-  ],
-  "ingredients": [
-   "Filets de carrelet",
-   "Panure (œuf, chapelure…)"
-  ],
-  "etapes": [
-   "Paner les filets de carrelet.",
-   "Les disposer sur une plaque couverte de papier cuisson.",
-   "Cuire au four à 180 °C environ 20 min."
-  ],
-  "source": "Note (capture d'écran)",
-  "notes": "",
-  "cree": 1797251769649,
-  "maj": 1797251769649,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "samoussas",
-  "titre": "Samoussas",
-  "portions": "",
-  "prep": "",
-  "cuisson": "",
-  "categories": [
-   "Apéro",
-   "Entrées"
-  ],
-  "ingredients": [
-   "Viande hachée",
-   "Carottes râpées",
-   "Maïs",
-   "Petits pois",
-   "Sel, poivre, curry",
-   "Feuilles de brick (pour plier les samoussas)"
-  ],
-  "etapes": [],
-  "source": "Note (capture d'écran)",
-  "notes": "La note ne donne que la farce. Les feuilles de brick sont un ajout de Claude, et les étapes sont à compléter avec « Modifier ».",
-  "cree": 1797251791419,
-  "maj": 1797251791419,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "patates-douces-four",
-  "titre": "Patates douces au four",
-  "portions": "",
-  "prep": "10 min",
-  "cuisson": "30-35 min",
-  "categories": [
-   "Végétarien",
-   "Rapide"
-  ],
-  "ingredients": [
-   "Patates douces",
-   "Huile d'olive",
-   "Paprika",
-   "Sel",
-   "Bouts de lard (facultatif)"
-  ],
-  "etapes": [
-   "Couper les patates douces en dés.",
-   "Assaisonner avec l'huile d'olive, le paprika et le sel.",
-   "Cuire 30 à 35 min au four à 200 °C.",
-   "Facultatif : ajouter des bouts de lard quand il reste 5 à 10 min de cuisson."
-  ],
-  "source": "Note (capture d'écran)",
-  "notes": "",
-  "cree": 1797251914125,
-  "maj": 1797251914125,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "niku-udon",
-  "titre": "Niku udon (soupe de nouilles au bœuf)",
-  "portions": "2",
-  "prep": "10 min",
-  "cuisson": "15 min",
-  "categories": [
-   "Plats",
-   "Pâtes",
-   "Rapide"
-  ],
-  "ingredients": [
-   "2 portions de nouilles udon précuites",
-   "Bœuf et marinade :",
-   "200 g de bœuf en fines tranches",
-   "3 gousses d'ail en tranches",
-   "4 c. à soupe de sauce soja light",
-   "2 c. à soupe de mirin",
-   "2 c. à soupe de sucre",
-   "1 c. à café de maïzena",
-   "Bouillon :",
-   "500 ml d'eau",
-   "1 c. à café de dashi en poudre",
-   "1 c. à soupe de sauce soja light",
-   "1 c. à soupe de mirin",
-   "1 c. à café d'huile de sésame",
-   "Pour servir :",
-   "Jeunes oignons en tranches",
-   "Narutomaki en tranches"
-  ],
-  "etapes": [
-   "Faire mariner le bœuf 10 min avec la sauce soja, le mirin, le sucre et la maïzena.",
-   "Dans un wok chaud à feu moyen-vif avec un fond d'huile, faire sauter l'ail 1 min.",
-   "Ajouter le bœuf et le faire sauter jusqu'à ce qu'il soit cuit. Réserver.",
-   "Dans une casserole, mettre l'eau et les ingrédients du bouillon, puis porter à ébullition à feu moyen.",
-   "Ajouter les udon et les cuire selon le paquet, puis retirer du feu.",
-   "Répartir les nouilles et le bouillon dans des bols et poser le bœuf dessus.",
-   "Parsemer de jeunes oignons et de quelques tranches de narutomaki."
-  ],
-  "source": "https://marcwiner.com/niku-udon/",
-  "image": "https://marcwiner.com/wp-content/uploads/2024/07/Niku-udon-en-tete.jpg",
-  "notes": "",
-  "cree": 1797251949619,
-  "maj": 1797251949619,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "gyozas",
-  "titre": "Gyozas au poulet",
-  "portions": "25 gyozas",
-  "prep": "",
-  "cuisson": "10 min",
-  "categories": [
-   "Apéro",
-   "Entrées",
-   "Plats"
-  ],
-  "ingredients": [
-   "Pâte :",
-   "Farine",
-   "Sel",
-   "Eau chaude",
-   "Farce :",
-   "Poulet",
-   "Oignons",
-   "Ail",
-   "Gingembre",
-   "Pâte de piment",
-   "Sauce soja",
-   "Fécule de maïs",
-   "Cuisson :",
-   "Huile de sésame",
-   "Un peu d'eau"
-  ],
-  "etapes": [
-   "Pâte : mélanger la farine, le sel et l'eau chaude à la fourchette. Former une boule et la pétrir 5 min.",
-   "Étaler la pâte très finement et découper des cercles à l'emporte-pièce.",
-   "Farce : mixer le poulet avec les oignons, l'ail, le gingembre, la pâte de piment, la sauce soja et la fécule de maïs.",
-   "Garnir les cercles de farce, humidifier les bords et replier la pâte pour former les gyozas.",
-   "Dans une poêle avec un peu d'huile de sésame, faire griller les gyozas 3 à 4 min.",
-   "Quand ils sont colorés, ajouter un petit fond d'eau, couvrir et cuire environ 5 min."
-  ],
-  "source": "Note (capture d'écran)",
-  "notes": "La recette ne donne pas les quantités : à compléter avec « Modifier » après un premier essai.",
-  "cree": 1797251975644,
-  "maj": 1797251975644,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "crostinis-legumes",
-  "titre": "Crostinis aux légumes",
-  "portions": "12 pièces",
-  "prep": "10 min",
-  "cuisson": "20 min",
-  "categories": [
-   "Apéro",
-   "Végétarien",
-   "Rapide"
-  ],
-  "ingredients": [
-   "1 carotte râpée (râpe à rösti)",
-   "1 courgette râpée (râpe à rösti)",
-   "50 g de gruyère râpé (râpe à rösti)",
-   "1 à 2 gousses d'ail pressées",
-   "3 c. à soupe de crème fraîche",
-   "Sel, poivre",
-   "6 tranches de pain de mie",
-   "Papier cuisson pour la plaque"
-  ],
-  "etapes": [
-   "Mélanger la carotte avec tous les autres ingrédients, crème fraîche comprise, et assaisonner.",
-   "Tartiner les tranches de pain, puis les couper en diagonale.",
-   "Cuire environ 20 min au milieu du four préchauffé à 190 °C (chaleur tournante). Servir aussitôt."
-  ],
-  "source": "Fiche recette (photo)",
-  "notes": "Conseil : ajouter des noisettes de beurre aux herbes avant la cuisson.",
-  "cree": 1797252023976,
-  "maj": 1797252023976,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "quiche-saumon-poireaux",
-  "titre": "Quiche saumon poireaux",
-  "portions": "1 quiche (moule de 25 cm)",
-  "prep": "20 min",
-  "cuisson": "45 min",
-  "categories": [
-   "Plats"
-  ],
-  "ingredients": [
-   "1 pâte feuilletée",
-   "2 poireaux",
-   "2 pavés de saumon frais",
-   "3 œufs",
-   "100 ml de lait",
-   "100 g de crème fraîche",
-   "3 c. à café de moutarde à l'ancienne",
-   "Beurre ou huile d'olive",
-   "Sel, poivre"
-  ],
-  "etapes": [
-   "Décongeler le saumon si besoin. Préchauffer le four à 180 °C.",
-   "Mettre la pâte dans le moule, la piquer à la fourchette et la précuire 5 min.",
-   "Retirer le vert des poireaux, les laver, les couper en deux dans la longueur puis en fines lamelles.",
-   "Faire revenir les poireaux 2 min dans une poêle chaude avec une noisette de beurre, ajouter un filet d'eau, couvrir et cuire encore 6 min. Réserver.",
-   "Dans un saladier, fouetter les œufs, le lait et la crème, saler et poivrer.",
-   "Retirer la peau du saumon si besoin et le couper en cubes.",
-   "Étaler la moutarde sur le fond de pâte, puis ajouter les poireaux et le saumon.",
-   "Verser le mélange aux œufs, saler, poivrer et enfourner 45 min à 180 °C."
-  ],
-  "source": "Captures d'écran",
-  "notes": "",
-  "cree": 1797252121940,
-  "maj": 1797252139541,
-  "photo": "",
-  "galerie": [],
-  "image": "https://dadu4.github.io/Recettes-cuisine/photos/quiche-saumon-poireaux.jpg"
- },
- {
-  "id": "cake-imbibe-citron",
-  "titre": "Cake imbibé au citron",
-  "portions": "1 cake (moule de 28-30 cm)",
-  "prep": "20 min",
-  "cuisson": "60-65 min",
-  "categories": [
-   "Desserts",
-   "Gâteaux"
-  ],
-  "ingredients": [
-   "Pâte :",
-   "250 g de margarine (Planta)",
-   "250 g de sucre",
-   "5 œufs",
-   "Le zeste de 2 citrons",
-   "250 g de farine",
-   "2 c. à café de poudre à lever",
-   "1 pincée de sel",
-   "Sirop :",
-   "1 bon dl de jus de citron (3 à 4 citrons)",
-   "100 g de sucre glace",
-   "Pour finir :",
-   "Sucre glace"
-  ],
-  "etapes": [
-   "Travailler la margarine et le sucre en mousse.",
-   "Ajouter les œufs et le zeste des citrons.",
-   "Incorporer la farine, la poudre à lever et le sel, puis verser dans un moule à cake bien graissé.",
-   "Cuire 60 à 65 min au four moyen (180 °C).",
-   "Laisser refroidir quelques instants dans le moule, puis piquer le cake à plusieurs endroits avec une aiguille à tricoter.",
-   "Bien mélanger le jus de citron et le sucre glace, et en imbiber le cake.",
-   "Démouler le cake refroidi et le saupoudrer de sucre glace."
-  ],
-  "source": "Fiche recette (photo)",
-  "notes": "Nos astuces :\n- Beurre (ou margarine) : le sortir 2 h avant, le faire fondre légèrement au micro-ondes si besoin (pommade), sinon il se mélange mal avec le sucre.\n- Œufs : les sortir 2 h à l'avance, ils doivent être à température ambiante.\n- Cuisson : après 10-15 min, faire une raie au milieu (pour bien imbiber après).\n- Jus de citron : faire des petites entailles et verser tout le dl de jus, même si ça paraît beaucoup.\n\nLéger et juteux !",
-  "cree": 1797252173149,
-  "maj": 1797252661197,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "salade-pates-crispy",
-  "titre": "Salade de pâtes ultra crispy",
-  "portions": "4",
-  "prep": "15 min",
-  "cuisson": "15 min",
-  "categories": [
-   "Plats",
-   "Pâtes"
-  ],
-  "ingredients": [
-   "300 g de pâtes cuites",
-   "1 filet d'huile d'olive",
-   "100 g de parmesan râpé",
-   "200 g de tomates",
-   "½ concombre",
-   "1 avocat",
-   "2 bonnes c. à soupe de mélange de graines et de noix",
-   "4 tranches de jambon blanc"
-  ],
-  "etapes": [
-   "Préchauffer le four à 180 °C.",
-   "Mettre les pâtes déjà cuites dans un plat, ajouter un filet d'huile d'olive et le parmesan, et bien mélanger pour les enrober.",
-   "Enfourner 15 min, jusqu'à ce qu'elles soient bien dorées et croustillantes.",
-   "Pendant ce temps, couper les tomates, éplucher le concombre et le couper en fines lamelles, couper l'avocat en petits dés. Tout mettre dans un grand saladier.",
-   "Ajouter le mélange de graines et de noix, puis le jambon coupé en petits morceaux.",
-   "Ajouter les pâtes croustillantes encore tièdes par-dessus, mélanger et servir."
-  ],
-  "source": "Instagram (capture d'écran)",
-  "notes": "",
-  "cree": 1797252197784,
-  "maj": 1797252197784,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "pate-crepes-fine",
-  "titre": "Pâte à crêpes fine",
-  "portions": "",
-  "prep": "10 min + repos",
-  "cuisson": "",
-  "categories": [
-   "Desserts"
-  ],
-  "ingredients": [
-   "120 g de farine",
-   "4 œufs",
-   "4 dl de lait",
-   "40 g de beurre",
-   "1 c. à café d'huile (pour la poêle)"
-  ],
-  "etapes": [
-   "Mettre la farine dans un saladier et faire un puits.",
-   "Délayer les œufs et le lait, puis les mélanger à la farine en remuant jusqu'à ce que la pâte fasse des bulles.",
-   "Faire fondre le beurre et l'ajouter.",
-   "Laisser reposer à couvert quelques heures à température ambiante.",
-   "Chauffer l'huile dans une poêle, verser une louche de pâte et incliner la poêle dans tous les sens pour former une crêpe aussi fine que possible.",
-   "Cuire à feu moyen, retourner et dorer l'autre côté. Recommencer jusqu'à épuisement de la pâte."
-  ],
-  "source": "Livre de cuisine (photo), p. 257",
-  "notes": "Pour éviter les grumeaux : mettre un tout petit peu de lait au début dans le puits, mélanger au fouet électrique, puis ajouter le reste du lait.\n\nLe temps de repos était illisible sur la page (probablement « quelques heures »). La colonne de gauche du livre donne aussi une petite quantité : 30 g de farine, 1 œuf, 1 dl de lait, 10 g de beurre.",
-  "cree": 1797252231024,
-  "maj": 1797252296828,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "baghrir-crepes-mille-trous",
-  "titre": "Crêpes mille trous (baghrir)",
-  "portions": "",
-  "prep": "10 min + 20-30 min de repos",
-  "cuisson": "",
-  "categories": [
-   "Desserts"
-  ],
-  "ingredients": [
-   "2 verres de semoule fine",
-   "1 verre de farine",
-   "1 c. à café de levure boulangère instantanée",
-   "1 c. à café de levure chimique",
-   "1 c. à soupe de sucre",
-   "½ c. à café de sel",
-   "4 verres d'eau tiède",
-   "Pour servir : miel, beurre fondu, confiture…"
-  ],
-  "etapes": [
-   "Mélanger dans un saladier la semoule, la farine, les deux levures, le sucre et le sel (toujours avec le même verre pour mesurer).",
-   "Ajouter l'eau tiède en plusieurs fois en mixant au mixeur plongeant, jusqu'à obtenir une pâte lisse.",
-   "Cuire tout de suite, ou mieux, laisser reposer 20 à 30 min.",
-   "Graisser légèrement une poêle antiadhésive avec du papier absorbant et la faire chauffer.",
-   "Verser une petite louche de pâte et cuire sans jamais retourner, jusqu'à ce que le dessus ne soit plus cru et que les trous soient bien formés.",
-   "Ne pas empiler les crêpes tant qu'elles sont brûlantes. Servir tiède avec du miel et du beurre fondu."
-  ],
-  "source": "https://www.topsante.com/petit-dejeuner/crepe-mille-trous-baghrir-la-recette-facile-et-moelleuse-pour-le-petit-dejeuner-ou-le-gouter-990599",
-  "image": "https://sf1.topsante.com/wp-content/uploads/topsante/2026/09/crepe-mille-trous-baghrir-la-recette-facile-et-moelleuse-pour-le-petit-dejeuner-ou-le-gouter.jpeg",
-  "notes": "Pas de trous ? La pâte est trop épaisse ou n'a pas assez reposé : ajouter un peu d'eau tiède et attendre. Ça colle ? La poêle n'est pas assez chaude ou pas assez graissée. Se gardent 4 jours au frigo, 3 mois au congélateur.",
-  "cree": 1797252457977,
-  "maj": 1797252457977,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "curry-poulet-lentilles-petits-pois",
-  "titre": "Curry de poulet, lentilles et petits pois",
-  "portions": "",
-  "prep": "",
-  "cuisson": "",
-  "categories": [
-   "Plats"
-  ],
-  "ingredients": [
-   "Poulet",
-   "Un peu d'oignon",
-   "Ail",
-   "Lait de coco",
-   "Lentilles",
-   "Petits pois",
-   "Curry, paprika",
-   "Sel, poivre",
-   "Un peu de lait"
-  ],
-  "etapes": [
-   "Faire cuire le poulet avec un peu d'oignon et d'ail.",
-   "Mettre le poulet de côté.",
-   "Verser le lait de coco dans la poêle et y faire cuire les lentilles.",
-   "Ajouter le curry, le poivre, le paprika et le sel.",
-   "Ajouter les petits pois.",
-   "Remettre le poulet.",
-   "Remuer, en ajoutant un peu de lait pour que tout cuise bien."
-  ],
-  "source": "Note (capture d'écran)",
-  "notes": "La note ne donne pas les quantités : à compléter avec « Modifier ».",
-  "cree": 1797252519455,
-  "maj": 1797252535951,
-  "photo": "",
-  "galerie": [],
-  "image": "https://dadu4.github.io/Recettes-cuisine/photos/curry-poulet-lentilles.jpg"
- },
- {
-  "id": "pad-kra-pao",
-  "titre": "Pad kra pao (porc au basilic thaï)",
-  "portions": "",
-  "prep": "10 min",
-  "cuisson": "10 min",
-  "categories": [
-   "Plats",
-   "Rapide"
-  ],
-  "ingredients": [
-   "300 g de viande hachée (porc)",
-   "1 belle poignée de basilic sacré (krapao)",
-   "1 œuf",
-   "Riz thaï",
-   "Pâte au mortier :",
-   "4 gousses d'ail",
-   "10 piments rouges thaï",
-   "½ c. à café de poivre noir en grains",
-   "Sauce :",
-   "1 c. à soupe de sauce d'huître",
-   "1 c. à soupe de sauce soja claire",
-   "½ c. à soupe de sauce soja noire",
-   "1 c. à soupe de sauce de poisson (nam pla)",
-   "1 c. à café de sucre de canne",
-   "2 c. à soupe d'eau"
-  ],
-  "etapes": [
-   "Piler l'ail, les piments et le poivre au mortier pour obtenir une pâte.",
-   "Faire frire l'œuf dans un fond d'huile très chaude, le réserver et retirer l'huile.",
-   "Saisir la viande à feu vif jusqu'à ce qu'elle commence à griller dans sa graisse.",
-   "Ajouter la pâte ail-piment et faire sauter 1 min, puis verser la sauce (avec un peu d'eau si besoin) pour enrober la viande.",
-   "Hors du feu, ajouter le basilic pour qu'il flétrisse.",
-   "Servir tout de suite sur du riz chaud, avec l'œuf frit."
-  ],
-  "source": "https://www.instagram.com/reel/DdmE4saILJn/",
-  "notes": "10 piments, c'est très fort : en mettre moins pour les enfants.",
-  "cree": 1797252599841,
-  "maj": 1797252599841,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "udon-coco-thai-boeuf",
-  "titre": "Udon coco thaï, bœuf caramélisé et œuf mollet",
-  "portions": "2",
-  "prep": "15 min",
-  "cuisson": "20 min",
-  "categories": [
-   "Plats",
-   "Pâtes"
-  ],
-  "ingredients": [
-   "2 portions d'udon",
-   "2 œufs",
-   "250 g de bœuf haché",
-   "30 g de chapelure (+ un peu pour servir)",
-   "40 cl de lait de coco",
-   "Petits légumes au choix (carottes, chou…)",
-   "1 morceau de gingembre",
-   "1 morceau de citronnelle",
-   "2 gousses d'ail",
-   "6 c. à soupe de sauce soja sucrée",
-   "2 c. à café de concentré de tomate",
-   "1 c. à soupe de beurre de cacahuète",
-   "Huile de sésame",
-   "Huile neutre",
-   "Un peu d'eau",
-   "Jus de citron vert",
-   "Coriandre",
-   "Huile pimentée (facultatif)"
-  ],
-  "etapes": [
-   "Mélanger le bœuf, la sauce soja et la chapelure dans un saladier.",
-   "Dans une sauteuse, chauffer un peu d'huile neutre et d'huile de sésame. Ajouter une partie de l'ail, du gingembre et de la citronnelle émincés, puis saisir le bœuf et le laisser bien caraméliser. Réserver.",
-   "Dans la même sauteuse, verser un peu d'eau pour décoller les sucs, puis faire revenir quelques minutes les légumes en julienne. Réserver.",
-   "Remettre un peu des deux huiles, le reste d'ail, de gingembre et de citronnelle, le concentré de tomate et le jus de citron. Faire revenir 1 à 2 min.",
-   "Verser le lait de coco, le beurre de cacahuète et un peu d'eau, mélanger et laisser frémir. Ajouter les udon, couvrir et cuire environ 5 min.",
-   "En parallèle, cuire les œufs 6 min dans l'eau frémissante, les refroidir dans l'eau froide puis les écaler.",
-   "Servir les udon en assiette creuse avec le bœuf, les légumes et l'œuf mollet. Finir avec un peu de chapelure, de la coriandre, un filet de citron vert et quelques gouttes d'huile pimentée."
-  ],
-  "source": "https://www.instagram.com/reel/DdEbPPEMxrS/",
-  "notes": "",
-  "cree": 1797252640374,
-  "maj": 1797252640374,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "soupe-courge-mc",
-  "titre": "Soupe à la courge (Monsieur Cuisine)",
-  "portions": "",
-  "prep": "15 min",
-  "cuisson": "30 min",
-  "categories": [
-   "Entrées",
-   "Végétarien"
-  ],
-  "ingredients": [
-   "1 courge butternut",
-   "1 courge potimarron",
-   "1 litre d'eau",
-   "Un peu de bouillon",
-   "Poivre",
-   "Un peu de crème",
-   "Persil"
-  ],
-  "etapes": [
-   "Couper la butternut et le potimarron en dés.",
-   "Les mettre dans le Monsieur Cuisine. Ajouter 1 litre d'eau (le niveau juste en dessous des courges) et un peu de bouillon.",
-   "Cuisson personnalisée : 110 °C, 30 min, vitesse 1, rotation à gauche.",
-   "Mixer 1 min 30, rotation à droite.",
-   "Poivrer.",
-   "Servir avec un peu de crème sur le dessus et du persil."
-  ],
-  "source": "Note (capture d'écran)",
-  "notes": "",
-  "cree": 1797252680901,
-  "maj": 1797253152828,
-  "photo": "",
-  "galerie": [],
-  "image": "https://dadu4.github.io/Recettes-cuisine/photos/soupe-courge.jpg"
- },
- {
-  "id": "gateau-courge",
-  "titre": "Gâteau à la courge",
-  "portions": "",
-  "prep": "",
-  "cuisson": "env. 20 min",
-  "categories": [
-   "Desserts",
-   "Gâteaux"
-  ],
-  "ingredients": [
-   "Courge cuite et mixée, sans assaisonnement (quantité libre)",
-   "2 œufs",
-   "Un peu de crème",
-   "Un peu de cannelle",
-   "6 c. à soupe de sucre",
-   "Un peu de poudre d'amandes"
-  ],
-  "etapes": [
-   "Cuire des morceaux de courge, puis les mixer sans rien ajouter.",
-   "Ajouter les œufs, la crème, la cannelle, le sucre et la poudre d'amandes, puis bien mélanger.",
-   "Verser dans un moule beurré et cuire environ 20 min au four, th. 6-7 (env. 200 °C), comme pour la tarte à la citrouille.",
-   "Le gâteau est prêt quand il est ferme. S'il est encore liquide au centre, prolonger la cuisson."
-  ],
-  "source": "Note (capture d'écran)",
-  "notes": "La quantité de courge n'a pas d'importance. Cuisson reprise de la tarte à la citrouille.",
-  "cree": 1797252696939,
-  "maj": 1797252897985,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "udon-boeuf-ou-poulet",
-  "titre": "Udon de bœuf ou de poulet",
-  "portions": "2",
-  "prep": "10 min",
-  "cuisson": "20 min",
-  "categories": [
-   "Plats",
-   "Pâtes"
-  ],
-  "ingredients": [
-   "200 g de bœuf (ou de poulet) en lamelles",
-   "200 g de nouilles udon précuites",
-   "1 oignon en tranches",
-   "3 gousses d'ail émincées",
-   "4 feuilles de chou chinois en lamelles (blancs séparés des verts)",
-   "2 tiges d'oignon vert en tronçons de 1 cm",
-   "Sauce :",
-   "2,5 c. à soupe de sauce soja foncée (dont 1 pour la marinade)",
-   "2 c. à soupe de sauce d'huître",
-   "1 c. à soupe de mirin",
-   "2 c. à café de cassonade",
-   "½ c. à café de vinaigre de riz",
-   "Huile"
-  ],
-  "etapes": [
-   "Faire mariner la viande 10 min dans 1 c. à soupe de sauce soja foncée.",
-   "Cuire les udon 2 min dans l'eau bouillante, puis les passer à l'eau froide.",
-   "Mélanger les ingrédients de la sauce dans un bol.",
-   "Dans une poêle ou un wok à feu vif avec un fond d'huile, faire sauter la viande 5 min, puis la réserver.",
-   "Faire revenir l'ail 2 min jusqu'à ce qu'il dore.",
-   "Ajouter l'oignon et les blancs de chou, et faire sauter 5 min.",
-   "Ajouter les verts du chou et l'oignon vert, faire sauter 2 min.",
-   "Remettre la viande, ajouter les nouilles et faire sauter 3 min.",
-   "Verser la sauce et laisser réduire environ 5 min en mélangeant."
-  ],
-  "source": "https://marcwiner.com/yaki-udon-au-boeuf/",
-  "image": "https://marcwiner.com/wp-content/uploads/2021/05/udon-au-boeuf-final-scaled.jpg",
-  "notes": "Notre version au poulet :\n1. Cuire l'émincé de poulet (350 g), l'arroser d'un peu de sauce soja, puis ajouter l'ail haché et les oignons en lamelles.\n2. Légumes : carottes, poivrons jaune et rouge, cuits dans l'eau (ils doivent rester croquants).\n3. Nouilles udon : cuire dans l'eau, 2 paquets violets.\n4. Mettre les nouilles et les légumes avec la viande.\n5. Ajouter la sauce et faire réduire 5 min.\n6. Ajouter des noix de cajou.",
-  "cree": 1797252952264,
-  "maj": 1797252967857,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "baked-potatoes-saumon",
-  "titre": "Baked potatoes au saumon",
-  "portions": "",
-  "prep": "15 min",
-  "cuisson": "1 h",
-  "categories": [
-   "Plats"
-  ],
-  "ingredients": [
-   "Pommes de terre (1 par personne)",
-   "Papier d'aluminium",
-   "Huile de tournesol",
-   "Sel",
-   "Pavés de saumon",
-   "Farce :",
-   "Fromage frais aux herbes",
-   "Crème fraîche",
-   "Un peu de lait"
-  ],
-  "etapes": [
-   "Pour chaque pomme de terre, étaler un peu d'huile de tournesol et de sel sur une feuille d'aluminium. Poser la pomme de terre, remettre un peu d'huile et de sel, puis fermer le papier.",
-   "Cuire les pommes de terre 1 h au four à 200 °C.",
-   "Cuire les pavés de saumon 15 min au four.",
-   "Préparer la farce : mélanger le fromage frais, la crème fraîche et un peu de lait.",
-   "Dressage : entailler les pommes de terre sur le dessus, les ouvrir un peu, puis garnir de saumon et de farce."
-  ],
-  "source": "Note (capture d'écran)",
-  "notes": "",
-  "cree": 1797252998260,
-  "maj": 1797252998260,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "pate-pizza-maison",
-  "titre": "Pâte à pizza maison",
-  "portions": "2 grandes pizzas",
-  "prep": "20 min + 1 h 45 à 2 h 15 de repos",
-  "cuisson": "8-12 min",
-  "categories": [
-   "Plats"
-  ],
-  "ingredients": [
-   "500 g de farine (type 00 ou farine blanche)",
-   "300 ml d'eau tiède",
-   "7 g de levure boulangère sèche (ou 20 g de levure fraîche)",
-   "2 c. à soupe d'huile d'olive",
-   "1 c. à café de sel"
-  ],
-  "etapes": [
-   "Mélanger la levure avec l'eau tiède et laisser reposer 5 à 10 min.",
-   "Dans un saladier, mélanger la farine et le sel.",
-   "Ajouter l'eau avec la levure et l'huile d'olive.",
-   "Pétrir 8 à 10 min, jusqu'à obtenir une pâte souple et élastique.",
-   "Couvrir d'un linge propre et laisser lever 1 h 30 à 2 h dans un endroit tiède : la pâte doit doubler de volume.",
-   "Diviser en deux boules et laisser reposer encore 15 min avant de les étaler.",
-   "Préchauffer le four au maximum (250 °C si possible).",
-   "Étaler les pâtes et les garnir.",
-   "Enfourner 8 à 12 min, selon le four."
-  ],
-  "source": "Capture d'écran",
-  "notes": "Conseil : pour une pâte moelleuse avec des bords un peu croustillants, ne pas trop l'aplatir au rouleau, mais plutôt l'étirer avec les mains.",
-  "cree": 1797253013601,
-  "maj": 1797253049229,
-  "photo": "",
-  "galerie": [],
-  "image": "https://dadu4.github.io/Recettes-cuisine/photos/pizza-maison.jpg"
- },
- {
-  "id": "gateau-pommes",
-  "titre": "Gâteau aux pommes",
-  "portions": "",
-  "prep": "",
-  "cuisson": "",
-  "categories": [
-   "Desserts",
-   "Gâteaux"
-  ],
-  "ingredients": [
-   "Liaison :",
-   "1,5 dl de crème",
-   "1,5 dl de lait",
-   "1 œuf",
-   "Un peu de poudre d'amandes",
-   "1 sachet de sucre vanillé (sur le dessus)"
-  ],
-  "etapes": [
-   "Liaison : mélanger la crème, le lait, l'œuf et la poudre d'amandes. Il faut environ 4 dl de liaison au total.",
-   "Saupoudrer le sucre vanillé sur le dessus."
-  ],
-  "source": "Note (capture d'écran)",
-  "notes": "Le « 0.15 » de la note a été lu comme 0,15 litre (1,5 dl). La pâte, les pommes et la cuisson sont à compléter.",
-  "cree": 1797253116450,
-  "maj": 1797253133784,
-  "photo": "",
-  "galerie": [],
-  "image": "https://dadu4.github.io/Recettes-cuisine/photos/gateau-pommes.jpg"
- },
- {
-  "id": "gateau-crumble-pomme-cannelle",
-  "titre": "Gâteau crumble pomme-cannelle",
-  "portions": "",
-  "prep": "",
-  "cuisson": "45-50 min",
-  "categories": [
-   "Desserts",
-   "Gâteaux"
-  ],
-  "ingredients": [
-   "Base :",
-   "3 œufs",
-   "80 g de sucre",
-   "1 yaourt nature",
-   "100 g de beurre fondu",
-   "Un peu de vanille liquide",
-   "180 g de farine",
-   "1 sachet de levure chimique",
-   "2 pommes",
-   "Marbrage cannelle :",
-   "50 g de beurre fondu",
-   "30 g de sucre roux",
-   "2 c. à café de cannelle",
-   "Crumble :",
-   "60 g de beurre",
-   "40 g de poudre d'amandes",
-   "40 g de farine",
-   "60 g de sucre",
-   "2 c. à café de cannelle"
-  ],
-  "etapes": [
-   "Préchauffer le four à 180 °C.",
-   "Fouetter les œufs avec le sucre. Ajouter le yaourt, le beurre fondu et la vanille, puis la farine et la levure.",
-   "Incorporer les pommes coupées en dés et verser la pâte dans un moule.",
-   "Marbrage : mélanger le beurre fondu, le sucre roux et la cannelle. Verser sur la pâte et faire quelques tourbillons.",
-   "Crumble : mélanger tous les ingrédients du bout des doigts et répartir sur le dessus.",
-   "Cuire 45 à 50 min à 180 °C. Laisser tiédir un peu avant de découper."
-  ],
-  "source": "Capture d'écran",
-  "notes": "Un gâteau aux pommes ultra moelleux, marbré à la cannelle, avec un crumble.",
-  "cree": 1797253180745,
-  "maj": 1797253190749,
-  "photo": "",
-  "galerie": []
- },
- {
-  "id": "frites-butternut",
-  "titre": "Frites de courge butternut",
-  "portions": "",
-  "prep": "20 min",
-  "cuisson": "25-35 min",
-  "categories": [
-   "Végétarien",
-   "Apéro"
-  ],
-  "ingredients": [
-   "1 grosse courge butternut",
-   "4 c. à soupe d'huile d'olive",
-   "2 pincées de sel",
-   "1 c. à soupe de paprika fumé",
-   "1 c. à soupe d'origan",
-   "1 c. à soupe de poudre d'oignon",
-   "Parmesan râpé",
-   "Sauce :",
-   "4 c. à soupe de yaourt grec épais (ou crème épaisse)",
-   "2 c. à soupe de mayonnaise",
-   "1 c. à café de paprika fumé",
-   "1 c. à café de poudre d'oignon",
-   "Sel, poivre",
-   "Le jus d'un demi citron vert",
-   "Ciboulette fraîche"
-  ],
-  "etapes": [
-   "Couper la butternut en deux, retirer les graines puis l'éplucher.",
-   "La couper en frites assez épaisses (comme des potatoes).",
-   "Dans un grand bol, mélanger l'huile d'olive, le sel, le paprika fumé, l'origan et la poudre d'oignon. Ajouter les frites et bien les enrober.",
-   "Mettre le parmesan dans un autre bol et y tremper chaque frite pour bien couvrir les deux faces.",
-   "Disposer sur une plaque avec du papier cuisson et cuire 20 à 30 min à 200 °C. Après 20 min, retourner les frites, ajouter un peu de fromage si on veut et remettre 3-4 min au four pour dorer.",
-   "Sauce : mélanger le yaourt grec, la mayonnaise, le paprika fumé, la poudre d'oignon, le sel, le jus de citron vert et la ciboulette. Goûter et ajuster.",
-   "Servir bien chaud et croustillant."
-  ],
-  "source": "Capture d'écran",
-  "notes": "",
-  "cree": 1797253229052,
-  "maj": 1797253252528,
-  "photo": "",
-  "galerie": [],
-  "image": "https://dadu4.github.io/Recettes-cuisine/photos/frites-butternut.jpg"
- }
+  {
+    "id": "cannelloni-sicilienne",
+    "titre": "Cannelloni à la sicilienne",
+    "portions": "4",
+    "prep": "30 min",
+    "cuisson": "25 min",
+    "categories": [
+      "Plats",
+      "Pâtes"
+    ],
+    "ingredients": [
+      "1 boîte de cannelloni",
+      "500 g de bœuf haché",
+      "2 oignons",
+      "1 pot de sauce tomate",
+      "1 boîte de concentré de tomates",
+      "1 pot de coulis de tomate",
+      "50 g de fromage râpé",
+      "2 pincées de paprika",
+      "2 c. à soupe d'huile d'olive",
+      "Sel, poivre",
+      "Un peu de beurre pour le plat"
+    ],
+    "etapes": [
+      "Préchauffer le four à 180 °C. Éplucher et émincer finement les oignons.",
+      "Chauffer l'huile d'olive dans une casserole à feu vif et y faire revenir les oignons 3 min, jusqu'à ce qu'ils soient translucides.",
+      "Ajouter le bœuf haché et cuire environ 10 min en remuant. Saler et poivrer.",
+      "Ajouter le coulis, le concentré de tomates et le paprika. Baisser à feu doux et laisser mijoter quelques minutes en remuant. Retirer du feu.",
+      "Facultatif : précuire les cannelloni 1 à 2 min dans l'eau bouillante, puis les égoutter.",
+      "Beurrer un plat à four. Farcir les cannelloni de viande avec une petite cuillère et les ranger côte à côte dans le plat.",
+      "Napper de sauce tomate et parsemer de fromage râpé.",
+      "Enfourner environ 25 min, jusqu'à ce que le dessus soit bien doré. Servir chaud, avec une salade verte."
+    ],
+    "source": "https://www.cuisineaz.com/recettes/cannelloni-a-la-sicilienne-78712.aspx",
+    "notes": "Astuce des lecteurs : mettre une couche de sauce tomate sous les cannelloni. Version végétarienne : remplacer la viande par du haché végétal.",
+    "cree": 1797249912878,
+    "maj": 1797249912878,
+    "photo": "",
+    "galerie": [],
+    "image": "https://img.cuisineaz.com/1200x675/2015/07/20/i75609-cannelloni-a-la-sicilienne.jpg"
+  },
+  {
+    "id": "guacamole-pois-chiches",
+    "titre": "Guacamole aux pois chiches",
+    "portions": "",
+    "prep": "5 min",
+    "cuisson": "",
+    "categories": [
+      "Apéro",
+      "Végétarien",
+      "Rapide"
+    ],
+    "ingredients": [
+      "1 avocat bien mûr",
+      "1 boîte de pois chiches égouttés",
+      "Le jus d'1 citron",
+      "1 c. à soupe de graines de sésame",
+      "Sel, poivre, épices au choix"
+    ],
+    "etapes": [
+      "Mixer l'avocat avec les pois chiches.",
+      "Ajouter le jus de citron et les graines de sésame, puis assaisonner à son goût.",
+      "Servir à l'apéro avec des crackers aux graines."
+    ],
+    "source": "https://www.confidentielles.com/listes-a-la-prevert/5cacd6bed86a0120f8585c23-comment-transformer-des-pois-chiches-pas-glamour-en-pois-chiches-ole-ole.html",
+    "notes": "",
+    "cree": 1797249912878,
+    "maj": 1797249912878,
+    "photo": "",
+    "galerie": [],
+    "image": "https://images2.confidentielles.fr/dl/base_photos/7/8/3/6/25/257836.jpg"
+  },
+  {
+    "id": "puree-carottes-patates-douces-pois-chiches",
+    "titre": "Purée de carottes, patates douces et pois chiches",
+    "portions": "",
+    "prep": "15 min",
+    "cuisson": "20 min",
+    "categories": [
+      "Végétarien"
+    ],
+    "ingredients": [
+      "3 carottes",
+      "2 patates douces",
+      "1 oignon rouge",
+      "1 boîte de pois chiches égouttés",
+      "Huile d'olive",
+      "Thym, sel, poivre",
+      "Pour servir :",
+      "Pignons de pin",
+      "Graines de grenade",
+      "Coriandre"
+    ],
+    "etapes": [
+      "Préchauffer le four à 200 °C.",
+      "Éplucher les carottes et les patates douces, puis les couper en gros cubes.",
+      "Les mélanger dans un saladier avec l'huile d'olive, l'oignon rouge émincé, le thym, le sel et le poivre.",
+      "Rôtir au four une vingtaine de minutes.",
+      "Mixer les légumes rôtis avec les pois chiches.",
+      "Servir chaud, parsemé de pignons, de graines de grenade et de coriandre. Parfait avec un poisson rôti."
+    ],
+    "source": "https://www.confidentielles.com/listes-a-la-prevert/5cacd6bed86a0120f8585c23-comment-transformer-des-pois-chiches-pas-glamour-en-pois-chiches-ole-ole.html",
+    "notes": "",
+    "cree": 1797249912878,
+    "maj": 1797249912878,
+    "photo": "",
+    "galerie": [],
+    "image": "https://www.confidentielles.com/resize/-x500/uploads/media/a0/f9/257837.jpg?t=1554828011"
+  },
+  {
+    "id": "curry-pois-chiches-coco",
+    "titre": "Curry de pois chiches au lait de coco",
+    "portions": "",
+    "prep": "5 min",
+    "cuisson": "20 min",
+    "categories": [
+      "Plats",
+      "Végétarien",
+      "Rapide"
+    ],
+    "ingredients": [
+      "1 boîte de pois chiches égouttés",
+      "Crème de noix de coco",
+      "Curry en poudre (une bonne dose)",
+      "Sel, poivre",
+      "Riz complet",
+      "Coriandre"
+    ],
+    "etapes": [
+      "Faire cuire le riz complet.",
+      "Pendant ce temps, faire revenir les pois chiches dans une grande poêle avec la crème de coco, le curry, le sel et le poivre.",
+      "Servir le riz dans les assiettes, verser le curry de pois chiches dessus et ajouter un peu de coriandre."
+    ],
+    "source": "https://www.confidentielles.com/listes-a-la-prevert/5cacd6bed86a0120f8585c23-comment-transformer-des-pois-chiches-pas-glamour-en-pois-chiches-ole-ole.html",
+    "notes": "",
+    "cree": 1797249912878,
+    "maj": 1797249912878,
+    "photo": "",
+    "galerie": [],
+    "image": "https://www.confidentielles.com/resize/-x500/uploads/media/6d/74/257838.jpg?t=1554828012"
+  },
+  {
+    "id": "sauce-bechamel",
+    "titre": "Sauce béchamel",
+    "portions": "50 cl de sauce",
+    "prep": "5 min",
+    "cuisson": "2 min",
+    "categories": [
+      "Sauces",
+      "Rapide"
+    ],
+    "ingredients": [
+      "40 g de beurre",
+      "40 g de farine",
+      "50 cl de lait",
+      "2 pincées de noix de muscade (facultatif)",
+      "Sel, poivre du moulin"
+    ],
+    "etapes": [
+      "Faire fondre le beurre à feu doux (ou 1 minute au micro-ondes).",
+      "Ajouter la farine petit à petit en mélangeant avec une cuillère en bois.",
+      "Verser le lait bouillant et mélanger à la cuillère ou au fouet.",
+      "Laisser épaissir en remuant régulièrement.",
+      "Saler, poivrer, ajouter la muscade râpée et mélanger. C'est prêt."
+    ],
+    "source": "Fiche recette (photo)",
+    "notes": "Variantes : fromage blanc 0 % + crème liquide allégée (version légère), mascarpone mélangé au gorgonzola, ou crème fraîche légère avec du parmesan râpé.",
+    "cree": 1797249912878,
+    "maj": 1797249912878,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "lasagnes-epinards-saumon",
+    "titre": "Lasagnes épinards et saumon",
+    "portions": "4",
+    "prep": "15 min",
+    "cuisson": "25 min",
+    "categories": [
+      "Plats",
+      "Pâtes"
+    ],
+    "ingredients": [
+      "8 feuilles de lasagne",
+      "300 g de saumon fumé",
+      "500 g d'épinards en branches surgelés",
+      "100 g de parmesan râpé",
+      "50 cl de sauce béchamel (voir la recette « Sauce béchamel »)",
+      "1 noix de beurre"
+    ],
+    "etapes": [
+      "Préchauffer le four à 200 °C.",
+      "Cuire les épinards à la casserole ou à la vapeur.",
+      "Cuire les feuilles de lasagne 3 min dans l'eau bouillante salée, les égoutter et les poser sur un torchon propre.",
+      "Beurrer le plat à gratin et étaler une fine couche de béchamel.",
+      "Monter les couches : 2 feuilles de lasagne, du saumon fumé, des épinards, du parmesan, puis de la béchamel. Recommencer.",
+      "Terminer par 2 feuilles de lasagne, le reste de béchamel et du parmesan.",
+      "Enfourner 20 à 25 min, jusqu'à ce que le dessus soit bien doré. Servir bien chaud."
+    ],
+    "source": "Fiche recette (photo)",
+    "notes": "",
+    "cree": 1797249922330,
+    "maj": 1797249922330,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "sauce-satay",
+    "titre": "Sauce satay",
+    "portions": "",
+    "prep": "",
+    "cuisson": "",
+    "categories": [
+      "Sauces"
+    ],
+    "ingredients": [
+      "3 dl de lait de coco",
+      "1 c. à café de sel",
+      "2 c. à café de sucre",
+      "2 c. à café de pâte de curry rouge",
+      "50 g de beurre de cacahuète",
+      "Un peu de jus de citron"
+    ],
+    "etapes": [],
+    "source": "Note (photo)",
+    "notes": "La note ne donne pas les étapes. À compléter avec votre façon de faire (bouton Modifier).",
+    "cree": 1797249922330,
+    "maj": 1797249922330,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "cookies-craqueles-citron",
+    "titre": "Cookies craquelés au citron",
+    "portions": "env. 50 pièces",
+    "prep": "30 min",
+    "cuisson": "10 min",
+    "categories": [
+      "Desserts",
+      "Noël",
+      "Végétarien"
+    ],
+    "ingredients": [
+      "100 g de beurre",
+      "130 g de sucre",
+      "1 pincée de sel",
+      "1 œuf",
+      "1 citron (zeste râpé et jus)",
+      "250 g de farine",
+      "1 c. à café de poudre à lever",
+      "100 g de sucre glace tamisé",
+      "Papier sulfurisé, 2 plaques"
+    ],
+    "etapes": [
+      "Battre le beurre ramolli avec le sucre et le sel au batteur électrique.",
+      "Ajouter l'œuf et battre jusqu'à ce que le mélange blanchisse. Ajouter le zeste et le jus du citron.",
+      "Mélanger la farine et la poudre à lever, puis les incorporer. Mettre la pâte 2 à 3 h au frigo (pas plus longtemps).",
+      "Préchauffer le four à 180 °C chaleur tournante (200 °C traditionnelle).",
+      "Sortir la moitié de la pâte. Former des boules d'environ 10 g, les rouler généreusement dans le sucre glace et les poser espacées sur la plaque. Faire de même avec l'autre moitié, rapidement pour que la pâte reste froide.",
+      "Cuire tout de suite 10 à 12 min au milieu du four. Les cookies sont encore mous à la sortie, ils durcissent en refroidissant sur la plaque."
+    ],
+    "source": "https://www.swissmilk.ch/fr/recettes-idees/recettes/SM2023_DIVE_86/cookies-craqueles-au-citron/",
+    "notes": "Repos au frais : 2 h. Se conservent 2 à 3 semaines dans une boîte hermétique, au frais et au sec.",
+    "cree": 1797250330287,
+    "maj": 1797250330287,
+    "photo": "",
+    "galerie": [],
+    "image": "https://res.cloudinary.com/swissmilk/image/fetch/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/https://api.swissmilk.ch/wp-content/uploads/2023/10/SM2023_DIVE_86_Lemon-Crinkle-Cookies-2560x1708.jpg"
+  },
+  {
+    "id": "viande-hamburger-maison",
+    "titre": "Hamburger maison (préparation de la viande)",
+    "portions": "4",
+    "prep": "10 min",
+    "cuisson": "quelques min",
+    "categories": [
+      "Plats",
+      "Rapide"
+    ],
+    "ingredients": [
+      "600 g de viande hachée (un peu grasse, c'est mieux)",
+      "1 œuf",
+      "1 c. à café d'ail en poudre",
+      "1 c. à soupe de parmesan",
+      "1 oignon frais avec sa tige verte",
+      "Un trait de sauce Worcestershire",
+      "Sel, poivre",
+      "Pour garnir :",
+      "Pains à burger (buns)",
+      "Moutarde, ketchup",
+      "Salade, tomate, oignon, fromage"
+    ],
+    "etapes": [
+      "Ciseler très finement l'oignon frais et sa tige.",
+      "Mettre tous les ingrédients de la viande dans un saladier et mélanger avec les doigts.",
+      "Former les steaks et les laisser reposer 30 min sous un film alimentaire.",
+      "Cuire quelques minutes selon vos goûts.",
+      "Réchauffer les pains et garnir à votre goût : sauces, salade, tomate, oignon et fromage."
+    ],
+    "source": "https://www.lapetitecuisinedenat.com/2014/11/hamburger-maison.html",
+    "notes": "On peut ajouter de petits morceaux de tomate séchée dans la viande.",
+    "cree": 1797250330287,
+    "maj": 1797250330287,
+    "photo": "",
+    "galerie": [],
+    "image": "https://www.lapetitecuisinedenat.com/wp-content/uploads/2014/11/DSC03592-2048x1365-1-1024x683.jpg"
+  },
+  {
+    "id": "pates-poulet-chorizo-creme",
+    "titre": "Pâtes au poulet et chorizo à la crème",
+    "portions": "1",
+    "prep": "8 min",
+    "cuisson": "16 min",
+    "categories": [
+      "Plats",
+      "Pâtes",
+      "Rapide"
+    ],
+    "ingredients": [
+      "100 g de penne",
+      "20 g de chorizo",
+      "1 escalope de poulet",
+      "1 c. à café de crème fraîche",
+      "20 g de parmesan râpé",
+      "½ échalote",
+      "Huile d'olive, sel, poivre"
+    ],
+    "etapes": [
+      "Éplucher et émincer finement l'échalote. Couper le poulet en petits morceaux. Retirer la peau du chorizo si vous voulez, puis le couper en rondelles.",
+      "Chauffer un filet d'huile d'olive dans une poêle à feu moyen et faire revenir l'échalote 2 min.",
+      "Ajouter le poulet, saler, poivrer et cuire 5 à 6 min.",
+      "Pendant ce temps, cuire les pâtes dans l'eau bouillante salée. Garder une petite louche d'eau de cuisson, puis égoutter.",
+      "Ajouter le chorizo dans la poêle et faire revenir 2 min.",
+      "Ajouter la crème, le parmesan et l'eau de cuisson gardée. Mélanger et laisser mijoter 1 min pour épaissir la sauce.",
+      "Ajouter les pâtes, mélanger, parsemer de parmesan et servir."
+    ],
+    "source": "https://jow.fr/recipes/pates-au-poulet-et-chorizo-a-la-creme-8pueasx96gsw8yr516nh",
+    "notes": "Quantités pour 1 personne : multiplier selon le nombre de convives.",
+    "cree": 1797250330287,
+    "maj": 1797250330287,
+    "photo": "",
+    "galerie": [],
+    "image": "https://static.jow.fr/1200x630/recipes/Z4S9mj9QXU7y7w.jpg"
+  },
+  {
+    "id": "muffins-chocolat",
+    "titre": "Muffins au chocolat",
+    "portions": "9 muffins",
+    "prep": "7 min",
+    "cuisson": "18 min",
+    "categories": [
+      "Desserts",
+      "Gâteaux",
+      "Rapide"
+    ],
+    "ingredients": [
+      "2 œufs",
+      "100 g de sucre",
+      "100 g de chocolat noir",
+      "100 g de beurre salé",
+      "60 g de farine",
+      "½ c. à café de levure"
+    ],
+    "etapes": [
+      "Faire fondre le chocolat avec le beurre 2 min au micro-ondes, puis lisser.",
+      "Ajouter le sucre, puis les œufs un par un, en fouettant à chaque fois.",
+      "Ajouter la farine et la levure, et fouetter juste assez pour que la farine disparaisse.",
+      "Verser dans de petits moules à muffins en silicone.",
+      "Cuire 18 min à 180 °C."
+    ],
+    "source": "https://www.750g.com/muffins-au-chocolat-r7027.htm",
+    "notes": "Pour 9 muffins.",
+    "cree": 1797250330287,
+    "maj": 1797250330287,
+    "photo": "",
+    "galerie": [],
+    "image": "https://static.750g.com/images/1200-630/a2812436abe03d3d9eb2424364b6810b/photo-muffins-au-chocolat.jpg"
+  },
+  {
+    "id": "risotto-tomate",
+    "titre": "Risotto à la tomate",
+    "portions": "4",
+    "prep": "30 min",
+    "cuisson": "35 min",
+    "categories": [
+      "Plats",
+      "Végétarien"
+    ],
+    "ingredients": [
+      "Bouillon à la tomate :",
+      "2 gousses d'ail légèrement écrasées",
+      "2 c. à soupe d'huile d'olive",
+      "1 grande boîte (796 ml) de tomates italiennes entières",
+      "1 litre de bouillon de poulet",
+      "Sel, poivre",
+      "Risotto :",
+      "1 petit oignon haché finement",
+      "60 ml (¼ tasse) de beurre",
+      "500 ml (2 tasses) de riz arborio",
+      "125 ml (½ tasse) de vin blanc",
+      "250 ml (1 tasse) de parmesan râpé",
+      "10 feuilles de basilic frais ciselées"
+    ],
+    "etapes": [
+      "Dorer l'ail dans l'huile, ajouter les tomates et porter à ébullition. Laisser mijoter environ 10 min, jusqu'à ce que les tomates éclatent et prennent une couleur orangée.",
+      "Ajouter le bouillon. Hors du feu, mixer au mixeur plongeant, puis reporter à ébullition. Saler, poivrer et garder au chaud.",
+      "Dans une autre casserole, faire revenir l'oignon dans la moitié du beurre. Ajouter le riz et remuer 1 min pour bien l'enrober.",
+      "Verser le vin blanc et laisser réduire presque complètement.",
+      "À feu moyen, ajouter le bouillon à la tomate environ une tasse à la fois, en remuant souvent, et attendre qu'il soit absorbé avant d'en remettre. Cuire 18 à 22 min, jusqu'à ce que le riz soit al dente.",
+      "Hors du feu, ajouter le parmesan, le basilic et le reste du beurre. Bien mélanger pour obtenir une texture très crémeuse, puis rectifier l'assaisonnement.",
+      "Servir dans des bols, éventuellement avec des tomates cerises confites."
+    ],
+    "source": "https://www.ricardocuisine.com/recettes/6096-risotto-a-la-tomate",
+    "notes": "Pour une version végétarienne, prendre un bouillon de légumes.",
+    "cree": 1797250330287,
+    "maj": 1797250330287,
+    "photo": "",
+    "galerie": [],
+    "image": "https://images.ricardocuisine.com/services/recipes/148929077552de6ec94a0f5.jpg"
+  },
+  {
+    "id": "tourte-de-linz",
+    "titre": "Tourte de Linz",
+    "portions": "12 parts (moule de 24 cm)",
+    "prep": "25 min",
+    "cuisson": "40 min",
+    "categories": [
+      "Desserts",
+      "Gâteaux",
+      "Noël",
+      "Végétarien"
+    ],
+    "ingredients": [
+      "180 g de beurre ramolli",
+      "150 g de sucre",
+      "1 pincée de sel",
+      "1 œuf et demi (le demi pour dorer)",
+      "1 c. à café de cannelle",
+      "1 à 2 pointes de couteau de clou de girofle en poudre",
+      "200 g de noisettes moulues",
+      "180 g de farine",
+      "+ 70 g de farine",
+      "230 g de confiture de framboises ou de groseilles",
+      "Papier sulfurisé et beurre pour le moule"
+    ],
+    "etapes": [
+      "Travailler le beurre en pommade, ajouter le sucre et le sel, puis l'œuf, et battre jusqu'à ce que le mélange blanchisse.",
+      "Ajouter les épices, les noisettes et 180 g de farine, bien mélanger.",
+      "Étaler 500 g de pâte au fond du moule chemisé et beurré.",
+      "Ajouter 70 g de farine au reste de pâte, l'étaler entre deux feuilles de papier sulfurisé (env. 4 mm) et la mettre au moins 15 min au frais.",
+      "Étaler la confiture sur le fond en laissant un bord libre d'environ 1,5 cm.",
+      "Préchauffer le four à 180 °C (160 °C chaleur tournante).",
+      "Découper la pâte froide en bandes d'environ 1 cm et les poser en croisillons sur la confiture. Faire un fin boudin avec le reste, le poser sur le pourtour et l'aplatir. Badigeonner d'œuf.",
+      "Cuire 40 à 45 min dans le bas du four, puis laisser refroidir."
+    ],
+    "source": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM201003_14/tourte-de-linz/",
+    "notes": "À Noël, remplacer les bandes par des étoiles découpées à l'emporte-pièce. Se conserve jusqu'à 2 semaines dans une boîte hermétique.",
+    "cree": 1797250330287,
+    "maj": 1797250330287,
+    "photo": "",
+    "galerie": [],
+    "image": "https://res.cloudinary.com/swissmilk/image/fetch/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/https://api.swissmilk.ch/wp-content/uploads/2019/06/linzertorte-2560x1706.jpg"
+  },
+  {
+    "id": "mousse-chocolat-blanc-toblerone",
+    "titre": "Mousse au chocolat blanc Toblerone",
+    "portions": "6-8",
+    "prep": "40 min",
+    "cuisson": "",
+    "categories": [
+      "Desserts"
+    ],
+    "ingredients": [
+      "300 g de Toblerone blanc",
+      "2 œufs",
+      "2 c. à soupe de sucre glace",
+      "4 dl de crème"
+    ],
+    "etapes": [
+      "Casser le Toblerone en morceaux dans un saladier et le faire fondre au bain-marie (40 °C). Retirer le saladier et mélanger pour obtenir un chocolat lisse.",
+      "Dans un autre saladier, battre les œufs et le sucre glace jusqu'à ce qu'ils blanchissent. Verser tout de suite dans le chocolat et bien mélanger.",
+      "Fouetter la crème en chantilly et l'incorporer délicatement au chocolat.",
+      "Couvrir d'un film et mettre au frais 3 à 4 h, idéalement toute une nuit.",
+      "Former des boules avec deux cuillères, les poser sur des assiettes à dessert et décorer de crème et de fruits."
+    ],
+    "source": "Fiche recette (photo)",
+    "notes": "Conseil : servir avec de la mousse au Toblerone noir sur la même assiette.",
+    "cree": 1797250330287,
+    "maj": 1797250330287,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "croute-mariniere",
+    "titre": "Croûte marinière",
+    "portions": "4",
+    "prep": "",
+    "cuisson": "35 min",
+    "categories": [
+      "Plats"
+    ],
+    "ingredients": [
+      "1 pâte feuilletée rectangulaire déjà abaissée",
+      "3 c. à soupe de purée de tomates",
+      "150 g de thon (boîte)",
+      "1 à 2 tomates",
+      "Origan, poivre, un peu de sel",
+      "150 g de mozzarella",
+      "100 g de crevettes cuites",
+      "Quelques olives (à volonté)",
+      "1 œuf"
+    ],
+    "etapes": [
+      "Laisser la pâte sur son papier et la couper en deux.",
+      "Pour la décoration, couper une bande d'environ 2 cm de large dans l'une des moitiés.",
+      "Étaler la purée de tomates sur la plus petite moitié en laissant un bord de 2 cm. Garnir avec la moitié du thon.",
+      "Ajouter par couches les tomates en tranches, les épices, la mozzarella, les crevettes, les olives et le reste du thon.",
+      "Badigeonner le bord d'œuf, recouvrir avec l'autre moitié de pâte et bien presser le bord avec l'index.",
+      "Badigeonner d'œuf et décorer avec la bande de pâte, puis badigeonner encore une fois.",
+      "Cuire 35 min au four préchauffé à 200 °C. Servir avec une salade de saison."
+    ],
+    "source": "Fiche recette (photo)",
+    "notes": "",
+    "cree": 1797250330287,
+    "maj": 1797250330287,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "saucisse-sauce-brune-oignons",
+    "titre": "Saucisse à rôtir, sauce brune aux oignons",
+    "portions": "",
+    "prep": "",
+    "cuisson": "",
+    "categories": [
+      "Plats",
+      "Sauces"
+    ],
+    "ingredients": [
+      "Saucisses à rôtir / de veau",
+      "2 oignons coupés en lamelles",
+      "Un peu de vin blanc",
+      "Un peu d'eau et de bouillon de bœuf",
+      "2 c. à café de farine mélangées à un peu d'eau froide"
+    ],
+    "etapes": [
+      "Cuire et griller les saucisses.",
+      "Ajouter les oignons en lamelles et les faire caraméliser.",
+      "Dès que la saucisse est cuite, la couper en petits morceaux.",
+      "Déglacer avec un peu de vin blanc et laisser s'évaporer.",
+      "Verser un peu d'eau et de bouillon de bœuf.",
+      "Ajouter le mélange farine et eau froide pour épaissir la sauce."
+    ],
+    "source": "Note (capture d'écran)",
+    "notes": "",
+    "cree": 1797250567392,
+    "maj": 1797250567392,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "pains-au-lait-pepites",
+    "titre": "Pains au lait maison aux pépites de chocolat",
+    "portions": "",
+    "prep": "20 min",
+    "cuisson": "15-20 min",
+    "categories": [
+      "Desserts",
+      "Gâteaux"
+    ],
+    "ingredients": [
+      "500 g de farine",
+      "250 g de lait entier tiède",
+      "60 g de sucre",
+      "1 blanc d'œuf",
+      "Vanille en poudre ou arôme",
+      "70 g d'huile neutre",
+      "20 g de levure fraîche",
+      "4 g de sel",
+      "100 g de pépites de chocolat",
+      "Pour la dorure :",
+      "1 jaune d'œuf + un peu de lait"
+    ],
+    "etapes": [
+      "Mettre tous les ingrédients (sauf les pépites) dans le bol du robot et pétrir environ 15 min à vitesse moyenne.",
+      "Laisser pousser 1 h 30 à température ambiante : la pâte doit doubler de volume.",
+      "Dégazer la pâte et ajouter les pépites de chocolat.",
+      "Diviser en plusieurs boules et leur donner la forme de pains au lait.",
+      "Laisser pousser encore 1 h.",
+      "Badigeonner de dorure (jaune d'œuf + lait) et faire des entailles sur le dessus.",
+      "Cuire 15 à 20 min à 180 °C."
+    ],
+    "source": "https://www.instagram.com/reel/DOJUEXQDGDE/",
+    "notes": "Temps de pousse : 2 h 30 en tout.",
+    "cree": 1797250634670,
+    "maj": 1797250634670,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "gateau-biscome-tata-titine",
+    "titre": "Gâteau biscôme (recette de Tata Titine)",
+    "portions": "1 plaque ronde de 30 cm",
+    "prep": "10 min",
+    "cuisson": "30 min",
+    "categories": [
+      "Desserts",
+      "Gâteaux",
+      "Noël"
+    ],
+    "ingredients": [
+      "2 œufs",
+      "3/4 de tasse de sucre",
+      "2 tasses de farine",
+      "2 pincées de sel",
+      "1 tasse de lait tiède",
+      "4 grosses c.s. de miel fondu",
+      "1 paquet de poudre à lever",
+      "1 grosse c.s. d'épices à biscômes"
+    ],
+    "etapes": [
+      "Mélanger tous les ingrédients.",
+      "Huiler une plaque ronde de 30 cm de diamètre et y verser la pâte.",
+      "Cuire 30 min à 200 °C."
+    ],
+    "notes": "Pour une grande plaque : doubler les quantités et ajouter 5 min de cuisson.",
+    "image": "",
+    "source": "Dossier Recettes de David",
+    "cree": 1797250747068,
+    "maj": 1797250747068,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "biscomes",
+    "titre": "Biscômes",
+    "portions": "environ 40 biscômes",
+    "prep": "30 min + 1 nuit de repos",
+    "cuisson": "5-7 min",
+    "categories": [
+      "Desserts",
+      "Noël"
+    ],
+    "ingredients": [
+      "Pâte :",
+      "1 œuf",
+      "25 g de sucre",
+      "38 g de beurre ou margarine",
+      "250 g de miel",
+      "50 g de sucre",
+      "1,5 c.c. de bicarbonate d'ammoniac",
+      "450 g de farine",
+      "2 c.s. d'épices pour pain d'épice",
+      "Glaçage :",
+      "Sucre glace + un peu d'eau"
+    ],
+    "etapes": [
+      "Blanchir l'œuf avec les 25 g de sucre dans un grand plat (au fouet électrique).",
+      "Chauffer dans une poêle le beurre, le miel et les 50 g de sucre en mélangeant bien. Verser dans le plat.",
+      "Ajouter le bicarbonate d'ammoniac et bien mélanger.",
+      "Mélanger la farine et les épices, puis les ajouter.",
+      "Pétrir légèrement et laisser reposer au frais au moins une nuit.",
+      "Préchauffer le four à 200 °C.",
+      "Abaisser la pâte à 1 cm d'épaisseur et découper les formes.",
+      "Cuire environ 5 min pour des formes normales, ou 7 min pour des biscômes ronds de 8 cm.",
+      "Glacer légèrement les biscômes."
+    ],
+    "notes": "",
+    "image": "https://dadu4.github.io/Recettes-cuisine/photos/biscomes.jpg",
+    "source": "Dossier Recettes de David",
+    "cree": 1797250747068,
+    "maj": 1797250747068,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "cuchaule",
+    "titre": "Cuchaule",
+    "portions": "3 cuchaules moyennes",
+    "prep": "30 min + 3 h 30 de levée",
+    "cuisson": "30 min",
+    "categories": [
+      "Pains"
+    ],
+    "ingredients": [
+      "550 g de farine",
+      "5 c.s. de sucre (bien pleines)",
+      "1 c.c. de sel",
+      "1/2 cube de levure",
+      "3 dl de lait entier (3,5 %)",
+      "40 g de beurre",
+      "180 mg de safran",
+      "Pour dorer :",
+      "Jaune d'œuf + lait ou crème"
+    ],
+    "etapes": [
+      "Mettre dans le robot (Monsieur Cuisine) la farine, le sucre et le sel.",
+      "Délayer la levure dans un petit fond d'eau froide.",
+      "Fondre doucement le beurre dans une petite casserole, puis ajouter 2,5 dl de lait.",
+      "Chauffer les 0,5 dl de lait restant au micro-ondes (bien chaud) et y diluer le safran.",
+      "Verser ce lait au safran dans la casserole et mélanger.",
+      "Attendre que le mélange soit tiède (trop chaud, il tuerait la levure).",
+      "Verser le mélange puis la levure dans le robot et laisser pétrir (fonction malaxer).",
+      "Couvrir et laisser lever 3 heures.",
+      "Former les cuchaules, faire 4-5 traits verticaux et 4-5 traits en diagonale.",
+      "Badigeonner de jaune d'œuf + lait ou crème. Laisser lever 30 min.",
+      "Cuire 25 min à 190 °C, puis 5 min à 180 °C."
+    ],
+    "notes": "Faire les cuchaules l'une après l'autre. 30 min de cuisson en tout pour 3 cuchaules moyennes.",
+    "image": "https://dadu4.github.io/Recettes-cuisine/photos/cuchaule.jpg",
+    "source": "Dossier Recettes de David",
+    "cree": 1797250747068,
+    "maj": 1797250747068,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "roules-cannelle",
+    "titre": "Roulés à la cannelle",
+    "portions": "15 roulés",
+    "prep": "40 min + 2 h 30 de levée",
+    "cuisson": "25 min",
+    "categories": [
+      "Desserts"
+    ],
+    "ingredients": [
+      "Pâte :",
+      "500 g de farine",
+      "100 g de beurre bien froid",
+      "2,5 dl de lait",
+      "1 sachet de levure de boulanger ou 1/2 cube de levure fraîche",
+      "60 g de sucre blanc",
+      "1 c.c. de sel",
+      "1 œuf",
+      "Farce :",
+      "75 g de beurre fondu",
+      "90 g de sucre roux",
+      "4,5 c.c. de cannelle moulue",
+      "Glaçage :",
+      "120 g de sucre glace",
+      "1 blanc d'œuf"
+    ],
+    "etapes": [
+      "Dissoudre la levure dans le lait tiède.",
+      "Dans un saladier, mettre la levure, la farine, le sel, le sucre et l'œuf. Pétrir 10 min.",
+      "Ajouter le beurre en morceaux et pétrir encore 10 min.",
+      "Laisser lever 1 h 30 sous un torchon : la pâte doit doubler.",
+      "Mélanger le beurre fondu, le sucre roux et la cannelle.",
+      "Étaler la pâte en rectangle sur un plan fariné et la couvrir du mélange à la cannelle.",
+      "Rouler la pâte sur elle-même pour former un boudin.",
+      "Couper en tranches (roulés individuels ou couronne).",
+      "Couvrir d'un linge et laisser lever 45 min à 1 h.",
+      "Préchauffer le four à 180 °C et cuire 25 min.",
+      "Glaçage : mélanger le sucre glace et le blanc d'œuf, verser sur les roulés refroidis."
+    ],
+    "notes": "La pâte colle beaucoup : la pétrir dans le Monsieur Cuisine.",
+    "image": "https://dadu4.github.io/Recettes-cuisine/photos/roules-cannelle.jpg",
+    "source": "Dossier Recettes de David",
+    "cree": 1797250747068,
+    "maj": 1797250747068,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "tresse",
+    "titre": "Tresse",
+    "portions": "2 grandes tresses",
+    "prep": "20 min + 3 h 30 de levée",
+    "cuisson": "35 min",
+    "categories": [
+      "Pains"
+    ],
+    "ingredients": [
+      "500 g de farine",
+      "50 g de beurre",
+      "3,2 dl de lait entier (3,5 %)",
+      "1,5 c.c. de sel",
+      "1/2 cube de levure",
+      "Pour dorer :",
+      "Jaune d'œuf + lait ou crème"
+    ],
+    "etapes": [
+      "Mettre la farine et le sel dans le robot (Monsieur Cuisine).",
+      "Dissoudre le beurre et la levure dans le lait tiède.",
+      "Ajouter ce mélange dans le robot et laisser pétrir (fonction malaxer).",
+      "Couvrir et laisser lever 3 heures.",
+      "Tresser, badigeonner de jaune d'œuf + lait ou crème. Laisser lever 30 min.",
+      "Cuire 10 min à 200 °C, puis 25 min à 180 °C."
+    ],
+    "notes": "35 min de cuisson en tout pour 2 grandes tresses.",
+    "image": "https://dadu4.github.io/Recettes-cuisine/photos/tresse.jpg",
+    "source": "Dossier Recettes de David",
+    "cree": 1797250747068,
+    "maj": 1797250747068,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "tiramisu-glace",
+    "titre": "Tiramisu glacé",
+    "portions": "1 moule à cake",
+    "prep": "40 min + 5 h au congélateur",
+    "cuisson": "",
+    "categories": [
+      "Desserts"
+    ],
+    "ingredients": [
+      "Environ 300 g de boudoirs",
+      "250 ml de café fort sucré",
+      "Environ 1,5 dl d'amaretto",
+      "3-4 œufs (jaunes et blancs séparés)",
+      "200 g de sucre",
+      "500 g de mascarpone à température ambiante",
+      "2 dl de demi-crème",
+      "100 g de chocolat noir",
+      "Cacao en poudre"
+    ],
+    "etapes": [
+      "Préparer le café et le laisser refroidir.",
+      "Mélanger les jaunes d'œufs avec les 200 g de sucre.",
+      "Fouetter au bain-marie jusqu'à ce que le sucre fonde et que le mélange épaississe. Laisser refroidir.",
+      "Fouetter le mascarpone jusqu'à ce qu'il soit crémeux, puis ajouter le mélange aux œufs.",
+      "Fouetter la crème et l'incorporer.",
+      "Battre les blancs en neige ferme et les incorporer.",
+      "Hacher finement le chocolat et l'ajouter à la crème.",
+      "Tapisser le moule à cake de film alimentaire.",
+      "Tremper rapidement les boudoirs dans le café + amaretto et tapisser les côtés puis le fond du moule.",
+      "Verser la moitié de la crème.",
+      "Placer au centre 2-3 boudoirs trempés, verser le reste de la crème et recouvrir d'une dernière couche de boudoirs trempés.",
+      "Couvrir de film alimentaire et mettre au congélateur au moins 5 h.",
+      "Sortir 30 min avant de servir et saupoudrer de cacao."
+    ],
+    "notes": "",
+    "image": "",
+    "source": "Dossier Recettes de David",
+    "cree": 1797250747068,
+    "maj": 1797250747068,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "sauce-bolognese-24",
+    "titre": "Sauce bolognèse (grande quantité)",
+    "portions": "24",
+    "prep": "",
+    "cuisson": "",
+    "categories": [
+      "Plats",
+      "Sauces",
+      "Pâtes"
+    ],
+    "ingredients": [
+      "1800 g de viande hachée",
+      "2 à 3 gros oignons",
+      "5 carottes",
+      "3 à 4 grands bocaux de sauce tomate"
+    ],
+    "etapes": [],
+    "source": "Note (capture d'écran)",
+    "notes": "Recette faite pour 24 personnes. La note ne donne pas les étapes : à compléter avec « Modifier ».\n\nPour des lasagnes : trop de viande hachée et pas assez de pâtes, du coup tout était mou et ça ne se tenait pas. Mettre au moins 4 couches de pâtes.",
+    "cree": 1797251391483,
+    "maj": 1797251391483,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "boeuf-sauce-poivre-noir",
+    "titre": "Bœuf au poivre (sauce au poivre noir maison)",
+    "portions": "4",
+    "prep": "15 min + 30 min de marinade",
+    "cuisson": "15 min",
+    "categories": [
+      "Plats"
+    ],
+    "ingredients": [
+      "Sauce au poivre noir (env. 500 ml) :",
+      "13 g de poivre noir en grains",
+      "375 ml de bouillon de bœuf",
+      "3 c. à soupe de sauce d'huîtres",
+      "2 c. à soupe de ketchup",
+      "2 c. à soupe de cassonade",
+      "1 c. à soupe de sauce soja claire",
+      "2 c. à café de sauce soja foncée",
+      "1 c. à café de vinaigre de riz",
+      "1 c. à café d'ail en poudre",
+      "1 c. à café de sel",
+      "5 c. à café de fécule de maïs",
+      "5 c. à café d'eau",
+      "Marinade du bœuf :",
+      "500 g de bœuf (bavette, filet, faux-filet, haut de surlonge)",
+      "1 c. à soupe de sauce soja claire",
+      "1 c. à soupe de vin de cuisson Shaoxing",
+      "2 c. à café de fécule de maïs",
+      "2 c. à café d'huile de canola",
+      "1 c. à café et demie de sucre",
+      "1 c. à café de bicarbonate de soude (facultatif)",
+      "Légumes :",
+      "3 gousses d'ail en tranches fines",
+      "75 g d'oignon jaune en morceaux de 2-3 cm",
+      "100 g de poivron rouge en morceaux de 2-3 cm",
+      "100 g de poivron vert en morceaux de 2-3 cm",
+      "Pour servir :",
+      "190 à 250 ml de sauce au poivre maison",
+      "Huile pour le wok",
+      "Riz jasmin"
+    ],
+    "etapes": [
+      "Couper le bœuf perpendiculairement aux fibres, en petites tranches d'une bouchée et de 2 à 3 mm d'épaisseur. Mélanger avec la marinade et laisser mariner au moins 30 min.",
+      "Torréfier les grains de poivre quelques minutes à sec dans une poêle à feu moyen. Quand ils commencent à sauter, retirer du feu, laisser refroidir puis moudre au moulin à épices.",
+      "Dans une petite casserole, mettre le poivre moulu et tous les ingrédients de la sauce sauf la fécule et l'eau. Porter à ébullition à feu moyen et laisser bouillir 5 min à découvert en remuant de temps en temps.",
+      "Mélanger la fécule et l'eau dans un bol, verser dans la sauce en remuant et reporter à ébullition. Quand la sauce a épaissi, retirer du feu, couvrir et réserver.",
+      "Dans un wok bien chaud avec un peu d'huile, saisir la moitié de la viande 1 min sans remuer, puis remuer et cuire encore 1 à 2 min. Réserver sur une assiette et faire de même avec le reste.",
+      "Remettre un peu d'huile et faire revenir les légumes environ 3 min.",
+      "Ajouter la sauce au poivre et cuire 1 min 30 (commencer avec environ 190 ml si vous ne servez pas de riz). Ajouter le bœuf et mélanger 30 s. Goûter, rajouter de la sauce si besoin, puis servir avec du riz jasmin."
+    ],
+    "source": "https://christinapotvin.com/boeuf-au-poivre/",
+    "notes": "",
+    "cree": 1797251508357,
+    "maj": 1797251591345,
+    "photo": "",
+    "galerie": [],
+    "image": "https://i0.wp.com/christinapotvin.com/wp-content/uploads/2023/08/Boeuf-au-poivre.jpg"
+  },
+  {
+    "id": "gaufres-liegeoises",
+    "titre": "Gaufres liégeoises",
+    "portions": "6",
+    "prep": "20 min + 1 h de repos",
+    "cuisson": "20 min",
+    "categories": [
+      "Desserts"
+    ],
+    "ingredients": [
+      "375 g de farine",
+      "22 cl de lait tiède",
+      "1 sachet de levure de boulanger (type briochin)",
+      "2 œufs",
+      "1 sachet de sucre vanillé",
+      "150 g de beurre fondu",
+      "100 g de sucre perlé",
+      "1 pincée de sel"
+    ],
+    "etapes": [
+      "Mélanger la farine, le sucre vanillé et le sel. Faire un puits et y casser les œufs.",
+      "Délayer la levure dans le lait tiède, puis l'ajouter au mélange.",
+      "Bien mélanger à la cuillère ou à la spatule : la pâte doit être assez compacte. Laisser reposer 30 min à température ambiante, à l'abri des courants d'air.",
+      "Ajouter le beurre fondu et le sucre perlé, et bien mélanger. La pâte se détend un peu. Laisser reposer encore au moins 20 à 30 min.",
+      "Déposer une bonne cuillère à soupe de pâte au centre du gaufrier bien chaud. Surveiller : la cuisson est rapide, les gaufres sont prêtes dès qu'elles sont bien dorées."
+    ],
+    "source": "https://cuisine.journaldesfemmes.fr/recette/326281-gaufres-liegeoises",
+    "image": "https://img-3.journaldesfemmes.fr/4B5P5qszOMD1WYI59ttHl1s2MdI=/800x600/08e5ca84b9d74ae7a4df9ead24123f6e/ccmcms-jdf/39917892.jpg",
+    "notes": "Nos ajustements : 2 œufs, 80 g de sucre au lieu de 100 g, 100 g de beurre au lieu de 150 g.",
+    "cree": 1797251520678,
+    "maj": 1797251520678,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "sauce-tenders",
+    "titre": "Sauce pour tenders",
+    "portions": "",
+    "prep": "5 min",
+    "cuisson": "",
+    "categories": [
+      "Sauces",
+      "Rapide"
+    ],
+    "ingredients": [
+      "2 c. à soupe de mayonnaise",
+      "1 c. à soupe de moutarde",
+      "1 c. à café de sauce Worcestershire",
+      "1 c. à café de vinaigre",
+      "Ail en poudre",
+      "Paprika",
+      "Sel, poivre",
+      "Sucre",
+      "Quelques gouttes de sauce piment"
+    ],
+    "etapes": [
+      "Mélanger tous les ingrédients et ajuster les épices à votre goût."
+    ],
+    "source": "Note (capture d'écran)",
+    "notes": "",
+    "cree": 1797251550318,
+    "maj": 1797251550318,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "teriyaki-boeuf",
+    "titre": "Teriyaki de bœuf",
+    "portions": "4",
+    "prep": "20 min + 30 min de marinade",
+    "cuisson": "15 min",
+    "categories": [
+      "Plats"
+    ],
+    "ingredients": [
+      "500 g de steaks de bœuf",
+      "2 gousses d'ail",
+      "1 c. à café de gingembre râpé",
+      "6 c. à soupe de sauce soja",
+      "3 c. à soupe de vinaigre de riz",
+      "40 g de sucre de canne roux ou cassonade",
+      "3 c. à soupe d'huile de sésame",
+      "20 g de graines de sésame",
+      "1 botte de ciboulette",
+      "2 carottes",
+      "240 g de riz basmati"
+    ],
+    "etapes": [
+      "Couper les steaks en lanières, hacher l'ail, éplucher les carottes et les couper en bâtonnets.",
+      "Dans un grand bol, mélanger le gingembre, la sauce soja, le vinaigre de riz, l'ail et la cassonade. Ajouter le bœuf, mélanger et laisser mariner 30 min au frais.",
+      "Cuire le riz selon le paquet.",
+      "Au wok, faire sauter les carottes 5 min avec 1 c. à soupe d'huile de sésame, puis les réserver.",
+      "Verser le reste de l'huile, saisir rapidement le bœuf pour bien le colorer, puis ajouter la marinade et cuire encore 30 s.",
+      "Servir le riz et les carottes en assiette creuse, ajouter le bœuf, puis parsemer de graines de sésame et de ciboulette ciselée."
+    ],
+    "source": "https://www.750g.com/teriyaki-de-boeuf-r205801.htm",
+    "image": "https://static.750g.com/images/1200-630/4ce031f95bf97eb33a54e19869b5bcb1/teriyaki-de-boeuf.jpg",
+    "notes": "",
+    "cree": 1797251591345,
+    "maj": 1797251591345,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "mini-quiches-jambon",
+    "titre": "Mini-quiches sans pâte au jambon",
+    "portions": "15 mini-quiches",
+    "prep": "10 min",
+    "cuisson": "20-30 min",
+    "categories": [
+      "Apéro",
+      "Entrées",
+      "Rapide"
+    ],
+    "ingredients": [
+      "3 œufs",
+      "150 g d'allumettes de jambon",
+      "60 g de gruyère râpé",
+      "15 g de parmesan râpé",
+      "20 cl de lait demi-écrémé",
+      "1 c. à soupe de farine",
+      "Noix de muscade",
+      "Sel, poivre",
+      "Huile pour le moule"
+    ],
+    "etapes": [
+      "Préchauffer le four à 180 °C.",
+      "Mélanger le jambon, le gruyère et le parmesan dans un bol.",
+      "Dans un saladier, battre les œufs avec le lait, la farine, une pincée de muscade, du sel et du poivre.",
+      "Huiler un moule à muffins et répartir le mélange jambon-fromages au fond de chaque empreinte.",
+      "Verser l'appareil aux œufs par-dessus.",
+      "Cuire 20 à 30 min, jusqu'à ce que les quiches soient bien dorées, puis les laisser reposer quelques minutes sur une grille."
+    ],
+    "source": "https://www.750g.com/mini-quiches-sans-pate-au-jambon-la-recette-ultra-pratique-a-faire-simplement-dans-un-moule-a-muffins-a40032.htm",
+    "image": "https://static.750g.com/images/1200-675/42e42fe5413f35020fc6c4d734eaa3db/quiche-sans-pate-580771534.jpeg",
+    "notes": "Se gardent 2 jours au frigo et se réchauffent quelques minutes au four. Variantes : cantal, cheddar, raclette… ou curry, paprika fumé à la place de la muscade.",
+    "cree": 1797251591345,
+    "maj": 1797251591345,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "lentilles-corail-curry",
+    "titre": "Lentilles corail au curry",
+    "portions": "4",
+    "prep": "10 min",
+    "cuisson": "15 min",
+    "categories": [
+      "Plats",
+      "Végétarien",
+      "Rapide"
+    ],
+    "ingredients": [
+      "200 g de lentilles corail",
+      "Tomates (1 dans la recette, nous en mettons plus)",
+      "Poivrons",
+      "Noix de cajou",
+      "1 oignon",
+      "2 gousses d'ail",
+      "Huile",
+      "1 piment oiseau",
+      "Curry (environ 1 c. à café)",
+      "Sel, poivre",
+      "Coriandre fraîche (facultatif)",
+      "Riz ou céréales au choix"
+    ],
+    "etapes": [
+      "Faire revenir l'oignon et l'ail émincés dans l'huile.",
+      "Ajouter les poivrons en dés, les tomates épépinées en petits cubes, le piment émincé, les lentilles rincées, le curry, du sel et du poivre.",
+      "Couvrir d'eau pour dépasser les lentilles de 1 à 2 cm. Porter à ébullition, couvrir et cuire environ 15 min en surveillant : elles cuisent vite et tournent en purée si on les oublie.",
+      "Ajouter les noix de cajou à la fin.",
+      "Servir avec du riz, parsemé de coriandre."
+    ],
+    "source": "https://www.marmiton.org/recettes/recette_lentilles-corail-au-curry_40286.aspx",
+    "image": "https://assets.afcdn.com/recipe/20220916/135157_w1024cx671cy1055cxt0cyt0cxb1414cyb2121.webp",
+    "notes": "Notre version : on rajoute tomates, poivrons et noix de cajou.",
+    "cree": 1797251612248,
+    "maj": 1797251612248,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "papet-vaudois",
+    "titre": "Papet vaudois",
+    "portions": "4",
+    "prep": "35 min",
+    "cuisson": "35 min",
+    "categories": [
+      "Plats"
+    ],
+    "ingredients": [
+      "2 saucisses aux choux",
+      "1 saucisson vaudois (facultatif)",
+      "2 oignons finement hachés",
+      "Beurre",
+      "1 kg de poireau en morceaux de 3 cm",
+      "2,5 dl de vin blanc",
+      "2,5 dl de bouillon",
+      "500 g de pommes de terre en gros dés",
+      "1 dl de crème",
+      "1 c. à soupe de vinaigre blanc",
+      "Sel, poivre, noix de muscade"
+    ],
+    "etapes": [
+      "Cuire le saucisson et les saucisses aux choux 30 à 40 min dans l'eau frémissante (on peut les piquer d'un ou deux cure-dents), puis réserver.",
+      "Faire revenir les oignons dans le beurre, ajouter le poireau et le faire revenir aussi.",
+      "Mouiller avec le vin et le bouillon, et cuire environ 15 min.",
+      "Ajouter les pommes de terre et laisser mijoter environ 20 min.",
+      "Incorporer la crème et le vinaigre, puis rectifier l'assaisonnement.",
+      "Servir sur des assiettes chaudes, garni des saucisses et du saucisson coupés en tranches."
+    ],
+    "source": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM199905_29_MEN905B028A/papet-vaudois/",
+    "image": "https://res.cloudinary.com/swissmilk/image/fetch/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/https://api.swissmilk.ch/wp-content/uploads/2021/09/LM199905_29_MEN905B028A_Papet-vaudois-scaled.jpg",
+    "notes": "",
+    "cree": 1797251632546,
+    "maj": 1797251632546,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "brownie-brocolis",
+    "titre": "« Brownie » salé au brocoli",
+    "portions": "",
+    "prep": "15 min",
+    "cuisson": "30 min",
+    "categories": [
+      "Plats",
+      "Apéro"
+    ],
+    "ingredients": [
+      "1 brocoli (frais ou surgelé), cru",
+      "2 œufs",
+      "160 g de farine",
+      "½ feta",
+      "Lardons ou allumettes de jambon",
+      "250 ml de lait",
+      "Sel, poivre, ail en poudre",
+      "Huile d'olive",
+      "Comté râpé",
+      "1 sachet entier de poudre à lever",
+      "Un peu de fromage frais (si envie)"
+    ],
+    "etapes": [
+      "Préchauffer le four à 190 °C.",
+      "Hacher le brocoli cru (pas besoin de le cuire avant).",
+      "Mélanger les œufs, le lait, la farine, le sachet entier de poudre à lever, un filet d'huile d'olive, le sel, le poivre et l'ail en poudre.",
+      "Ajouter le brocoli, la feta émiettée, les lardons ou le jambon, et un peu de fromage frais si envie.",
+      "Verser dans un moule huilé, parsemer de comté râpé.",
+      "Cuire 30 min à 190 °C, en haut du four."
+    ],
+    "source": "https://www.instagram.com/reel/DQMj7DFiK0O/",
+    "notes": "Nos ajustements : ne pas cuire le brocoli avant, 1 sachet entier de poudre à lever, un peu de fromage frais si envie, cuire 30 min à 190 °C en haut du four.",
+    "cree": 1797251646918,
+    "maj": 1797251683192,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "petites-buches-salees",
+    "titre": "Petites bûches salées apéritives",
+    "portions": "",
+    "prep": "20 min + 30 min de repos",
+    "cuisson": "",
+    "categories": [
+      "Apéro",
+      "Noël"
+    ],
+    "ingredients": [
+      "Pâte à gaufres :",
+      "1 œuf",
+      "125 g de farine",
+      "3 g de levure sèche de boulanger",
+      "120 ml de lait tiède",
+      "120 ml d'eau tiède",
+      "50 g de beurre (fondu en beurre noisette)",
+      "1 pincée de sel",
+      "Un peu d'aneth émincé (facultatif)",
+      "Garniture :",
+      "Au choix (fromage frais, saumon fumé, jambon…)"
+    ],
+    "etapes": [
+      "Mélanger la levure avec le lait tiède.",
+      "Fouetter l'œuf avec l'eau tiède et une pincée de sel.",
+      "Ajouter la farine, puis le mélange lait-levure, et mélanger jusqu'à obtenir une pâte bien lisse.",
+      "Ajouter le beurre noisette, bien mélanger, puis l'aneth.",
+      "Laisser reposer 30 min à température ambiante.",
+      "Cuire de fines gaufres, les garnir selon vos envies puis les rouler en petites bûches."
+    ],
+    "source": "https://www.instagram.com/reel/DRZC0fICnD7/",
+    "notes": "La vidéo ne détaille que la pâte : la cuisson et le roulage (dernière étape) sont à ajuster, et la garniture est au choix.",
+    "cree": 1797251700819,
+    "maj": 1797251700819,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "poulet-creme-poivron-riz",
+    "titre": "Poulet à la crème de poivron sur lit de riz (Monsieur Cuisine)",
+    "portions": "4",
+    "prep": "15 min",
+    "cuisson": "env. 20 min",
+    "categories": [
+      "Plats"
+    ],
+    "ingredients": [
+      "15 brins de persil",
+      "80 g d'oignon",
+      "10 g de beurre",
+      "450 g de poivrons rouges",
+      "1 kg de blancs de poulet",
+      "3 c. à café de paprika doux",
+      "½ c. à café de sel",
+      "¼ c. à café de poivre",
+      "300 g de riz long grain (cuisson 15 min)",
+      "1 litre de bouillon de légumes très chaud",
+      "20 g de fécule (Maïzena)",
+      "200 g de crème liquide",
+      "50 g d'ajvar",
+      "20 g de concentré de tomates"
+    ],
+    "etapes": [
+      "Hacher le persil 8 s / vitesse 6, le réserver et rincer le bol.",
+      "Mettre l'oignon coupé en deux, hacher Turbo 1 s, racler. Ajouter le beurre et faire revenir sans gobelet : Saisir / 2 min / 110 °C.",
+      "Couper les poivrons en fines lanières (0,5 cm) et le poulet en lamelles de 1,5 cm.",
+      "Mélanger le poulet avec 2 c. à café de paprika, le sel et le poivre, puis le répartir avec les poivrons dans les deux paniers vapeur.",
+      "Mettre le panier de cuisson avec le riz dans le bol, verser le bouillon très chaud. Poser les paniers vapeur, couvrir et cuire : Cuisson vapeur / 10 min.",
+      "Mettre de côté les paniers vapeur fermés et le panier de cuisson.",
+      "Délayer la fécule dans 2 c. à soupe d'eau froide, la mettre dans le bol avec la crème, l'ajvar, le concentré de tomates et 1 c. à café de paprika. Cuire sans gobelet 5 min / vitesse 3 / 130 °C. Saler, poivrer, puis mélanger 10 s / vitesse 3.",
+      "Servir le riz, le poulet et les poivrons avec la crème de poivron, parsemé de persil."
+    ],
+    "source": "https://www.monsieur-cuisine.com/fr/recipe/poulet-a-la-creme-de-poivron-sur-lit-de-riz-2",
+    "image": "https://mc-web-content-cdn.tecpal.com/wp-content/uploads/2021/11/16161135/25991rezeptfoto.jpg",
+    "notes": "Recette pour le robot Monsieur Cuisine. D'après les avis : choisir « préchauffer » au moment de la cuisson vapeur, sinon riz et poulet peuvent manquer de cuisson. Certains trouvent la sauce un peu liquide.",
+    "cree": 1797251745342,
+    "maj": 1797251745342,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "puree-patates-douces",
+    "titre": "Purée de patates douces",
+    "portions": "",
+    "prep": "10 min",
+    "cuisson": "20 min",
+    "categories": [
+      "Végétarien",
+      "Rapide"
+    ],
+    "ingredients": [
+      "Patates douces",
+      "Sel, poivre",
+      "Un peu de lait",
+      "Un filet d'huile d'olive (facultatif)"
+    ],
+    "etapes": [
+      "Éplucher et couper les patates douces en dés.",
+      "Les cuire dans l'eau.",
+      "Vider l'eau en laissant un petit fond, puis mixer.",
+      "Assaisonner : sel, poivre, un peu de lait et éventuellement un filet d'huile d'olive."
+    ],
+    "source": "Note (capture d'écran)",
+    "notes": "",
+    "cree": 1797251753953,
+    "maj": 1797251753953,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "filets-poisson-panes",
+    "titre": "Filets de poisson panés au four",
+    "portions": "",
+    "prep": "10 min",
+    "cuisson": "20 min",
+    "categories": [
+      "Plats",
+      "Rapide"
+    ],
+    "ingredients": [
+      "Filets de carrelet",
+      "Panure (œuf, chapelure…)"
+    ],
+    "etapes": [
+      "Paner les filets de carrelet.",
+      "Les disposer sur une plaque couverte de papier cuisson.",
+      "Cuire au four à 180 °C environ 20 min."
+    ],
+    "source": "Note (capture d'écran)",
+    "notes": "",
+    "cree": 1797251769649,
+    "maj": 1797251769649,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "samoussas",
+    "titre": "Samoussas",
+    "portions": "",
+    "prep": "",
+    "cuisson": "",
+    "categories": [
+      "Apéro",
+      "Entrées"
+    ],
+    "ingredients": [
+      "Viande hachée",
+      "Carottes râpées",
+      "Maïs",
+      "Petits pois",
+      "Sel, poivre, curry",
+      "Feuilles de brick (pour plier les samoussas)"
+    ],
+    "etapes": [],
+    "source": "Note (capture d'écran)",
+    "notes": "La note ne donne que la farce. Les feuilles de brick sont un ajout de Claude, et les étapes sont à compléter avec « Modifier ».",
+    "cree": 1797251791419,
+    "maj": 1797251791419,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "patates-douces-four",
+    "titre": "Patates douces au four",
+    "portions": "",
+    "prep": "10 min",
+    "cuisson": "30-35 min",
+    "categories": [
+      "Végétarien",
+      "Rapide"
+    ],
+    "ingredients": [
+      "Patates douces",
+      "Huile d'olive",
+      "Paprika",
+      "Sel",
+      "Bouts de lard (facultatif)"
+    ],
+    "etapes": [
+      "Couper les patates douces en dés.",
+      "Assaisonner avec l'huile d'olive, le paprika et le sel.",
+      "Cuire 30 à 35 min au four à 200 °C.",
+      "Facultatif : ajouter des bouts de lard quand il reste 5 à 10 min de cuisson."
+    ],
+    "source": "Note (capture d'écran)",
+    "notes": "",
+    "cree": 1797251914125,
+    "maj": 1797251914125,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "niku-udon",
+    "titre": "Niku udon (soupe de nouilles au bœuf)",
+    "portions": "2",
+    "prep": "10 min",
+    "cuisson": "15 min",
+    "categories": [
+      "Plats",
+      "Pâtes",
+      "Rapide"
+    ],
+    "ingredients": [
+      "2 portions de nouilles udon précuites",
+      "Bœuf et marinade :",
+      "200 g de bœuf en fines tranches",
+      "3 gousses d'ail en tranches",
+      "4 c. à soupe de sauce soja light",
+      "2 c. à soupe de mirin",
+      "2 c. à soupe de sucre",
+      "1 c. à café de maïzena",
+      "Bouillon :",
+      "500 ml d'eau",
+      "1 c. à café de dashi en poudre",
+      "1 c. à soupe de sauce soja light",
+      "1 c. à soupe de mirin",
+      "1 c. à café d'huile de sésame",
+      "Pour servir :",
+      "Jeunes oignons en tranches",
+      "Narutomaki en tranches"
+    ],
+    "etapes": [
+      "Faire mariner le bœuf 10 min avec la sauce soja, le mirin, le sucre et la maïzena.",
+      "Dans un wok chaud à feu moyen-vif avec un fond d'huile, faire sauter l'ail 1 min.",
+      "Ajouter le bœuf et le faire sauter jusqu'à ce qu'il soit cuit. Réserver.",
+      "Dans une casserole, mettre l'eau et les ingrédients du bouillon, puis porter à ébullition à feu moyen.",
+      "Ajouter les udon et les cuire selon le paquet, puis retirer du feu.",
+      "Répartir les nouilles et le bouillon dans des bols et poser le bœuf dessus.",
+      "Parsemer de jeunes oignons et de quelques tranches de narutomaki."
+    ],
+    "source": "https://marcwiner.com/niku-udon/",
+    "image": "https://marcwiner.com/wp-content/uploads/2024/07/Niku-udon-en-tete.jpg",
+    "notes": "",
+    "cree": 1797251949619,
+    "maj": 1797251949619,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "gyozas",
+    "titre": "Gyozas au poulet",
+    "portions": "25 gyozas",
+    "prep": "",
+    "cuisson": "10 min",
+    "categories": [
+      "Apéro",
+      "Entrées",
+      "Plats"
+    ],
+    "ingredients": [
+      "Pâte :",
+      "Farine",
+      "Sel",
+      "Eau chaude",
+      "Farce :",
+      "Poulet",
+      "Oignons",
+      "Ail",
+      "Gingembre",
+      "Pâte de piment",
+      "Sauce soja",
+      "Fécule de maïs",
+      "Cuisson :",
+      "Huile de sésame",
+      "Un peu d'eau"
+    ],
+    "etapes": [
+      "Pâte : mélanger la farine, le sel et l'eau chaude à la fourchette. Former une boule et la pétrir 5 min.",
+      "Étaler la pâte très finement et découper des cercles à l'emporte-pièce.",
+      "Farce : mixer le poulet avec les oignons, l'ail, le gingembre, la pâte de piment, la sauce soja et la fécule de maïs.",
+      "Garnir les cercles de farce, humidifier les bords et replier la pâte pour former les gyozas.",
+      "Dans une poêle avec un peu d'huile de sésame, faire griller les gyozas 3 à 4 min.",
+      "Quand ils sont colorés, ajouter un petit fond d'eau, couvrir et cuire environ 5 min."
+    ],
+    "source": "Note (capture d'écran)",
+    "notes": "La recette ne donne pas les quantités : à compléter avec « Modifier » après un premier essai.",
+    "cree": 1797251975644,
+    "maj": 1797251975644,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "crostinis-legumes",
+    "titre": "Crostinis aux légumes",
+    "portions": "12 pièces",
+    "prep": "10 min",
+    "cuisson": "20 min",
+    "categories": [
+      "Apéro",
+      "Végétarien",
+      "Rapide"
+    ],
+    "ingredients": [
+      "1 carotte râpée (râpe à rösti)",
+      "1 courgette râpée (râpe à rösti)",
+      "50 g de gruyère râpé (râpe à rösti)",
+      "1 à 2 gousses d'ail pressées",
+      "3 c. à soupe de crème fraîche",
+      "Sel, poivre",
+      "6 tranches de pain de mie",
+      "Papier cuisson pour la plaque"
+    ],
+    "etapes": [
+      "Mélanger la carotte avec tous les autres ingrédients, crème fraîche comprise, et assaisonner.",
+      "Tartiner les tranches de pain, puis les couper en diagonale.",
+      "Cuire environ 20 min au milieu du four préchauffé à 190 °C (chaleur tournante). Servir aussitôt."
+    ],
+    "source": "Fiche recette (photo)",
+    "notes": "Conseil : ajouter des noisettes de beurre aux herbes avant la cuisson.",
+    "cree": 1797252023976,
+    "maj": 1797252023976,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "quiche-saumon-poireaux",
+    "titre": "Quiche saumon poireaux",
+    "portions": "1 quiche (moule de 25 cm)",
+    "prep": "20 min",
+    "cuisson": "45 min",
+    "categories": [
+      "Plats"
+    ],
+    "ingredients": [
+      "1 pâte feuilletée",
+      "2 poireaux",
+      "2 pavés de saumon frais",
+      "3 œufs",
+      "100 ml de lait",
+      "100 g de crème fraîche",
+      "3 c. à café de moutarde à l'ancienne",
+      "Beurre ou huile d'olive",
+      "Sel, poivre"
+    ],
+    "etapes": [
+      "Décongeler le saumon si besoin. Préchauffer le four à 180 °C.",
+      "Mettre la pâte dans le moule, la piquer à la fourchette et la précuire 5 min.",
+      "Retirer le vert des poireaux, les laver, les couper en deux dans la longueur puis en fines lamelles.",
+      "Faire revenir les poireaux 2 min dans une poêle chaude avec une noisette de beurre, ajouter un filet d'eau, couvrir et cuire encore 6 min. Réserver.",
+      "Dans un saladier, fouetter les œufs, le lait et la crème, saler et poivrer.",
+      "Retirer la peau du saumon si besoin et le couper en cubes.",
+      "Étaler la moutarde sur le fond de pâte, puis ajouter les poireaux et le saumon.",
+      "Verser le mélange aux œufs, saler, poivrer et enfourner 45 min à 180 °C."
+    ],
+    "source": "Captures d'écran",
+    "notes": "",
+    "cree": 1797252121940,
+    "maj": 1797252139541,
+    "photo": "",
+    "galerie": [],
+    "image": "https://dadu4.github.io/Recettes-cuisine/photos/quiche-saumon-poireaux.jpg"
+  },
+  {
+    "id": "cake-imbibe-citron",
+    "titre": "Cake imbibé au citron",
+    "portions": "1 cake (moule de 28-30 cm)",
+    "prep": "20 min",
+    "cuisson": "60-65 min",
+    "categories": [
+      "Desserts",
+      "Gâteaux"
+    ],
+    "ingredients": [
+      "Pâte :",
+      "250 g de margarine (Planta)",
+      "250 g de sucre",
+      "5 œufs",
+      "Le zeste de 2 citrons",
+      "250 g de farine",
+      "2 c. à café de poudre à lever",
+      "1 pincée de sel",
+      "Sirop :",
+      "1 bon dl de jus de citron (3 à 4 citrons)",
+      "100 g de sucre glace",
+      "Pour finir :",
+      "Sucre glace"
+    ],
+    "etapes": [
+      "Travailler la margarine et le sucre en mousse.",
+      "Ajouter les œufs et le zeste des citrons.",
+      "Incorporer la farine, la poudre à lever et le sel, puis verser dans un moule à cake bien graissé.",
+      "Cuire 60 à 65 min au four moyen (180 °C).",
+      "Laisser refroidir quelques instants dans le moule, puis piquer le cake à plusieurs endroits avec une aiguille à tricoter.",
+      "Bien mélanger le jus de citron et le sucre glace, et en imbiber le cake.",
+      "Démouler le cake refroidi et le saupoudrer de sucre glace."
+    ],
+    "source": "Fiche recette (photo)",
+    "notes": "Nos astuces :\n- Beurre (ou margarine) : le sortir 2 h avant, le faire fondre légèrement au micro-ondes si besoin (pommade), sinon il se mélange mal avec le sucre.\n- Œufs : les sortir 2 h à l'avance, ils doivent être à température ambiante.\n- Cuisson : après 10-15 min, faire une raie au milieu (pour bien imbiber après).\n- Jus de citron : faire des petites entailles et verser tout le dl de jus, même si ça paraît beaucoup.\n\nLéger et juteux !",
+    "cree": 1797252173149,
+    "maj": 1797252661197,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "salade-pates-crispy",
+    "titre": "Salade de pâtes ultra crispy",
+    "portions": "4",
+    "prep": "15 min",
+    "cuisson": "15 min",
+    "categories": [
+      "Plats",
+      "Pâtes"
+    ],
+    "ingredients": [
+      "300 g de pâtes cuites",
+      "1 filet d'huile d'olive",
+      "100 g de parmesan râpé",
+      "200 g de tomates",
+      "½ concombre",
+      "1 avocat",
+      "2 bonnes c. à soupe de mélange de graines et de noix",
+      "4 tranches de jambon blanc"
+    ],
+    "etapes": [
+      "Préchauffer le four à 180 °C.",
+      "Mettre les pâtes déjà cuites dans un plat, ajouter un filet d'huile d'olive et le parmesan, et bien mélanger pour les enrober.",
+      "Enfourner 15 min, jusqu'à ce qu'elles soient bien dorées et croustillantes.",
+      "Pendant ce temps, couper les tomates, éplucher le concombre et le couper en fines lamelles, couper l'avocat en petits dés. Tout mettre dans un grand saladier.",
+      "Ajouter le mélange de graines et de noix, puis le jambon coupé en petits morceaux.",
+      "Ajouter les pâtes croustillantes encore tièdes par-dessus, mélanger et servir."
+    ],
+    "source": "Instagram (capture d'écran)",
+    "notes": "",
+    "cree": 1797252197784,
+    "maj": 1797252197784,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "pate-crepes-fine",
+    "titre": "Pâte à crêpes fine",
+    "portions": "",
+    "prep": "10 min + repos",
+    "cuisson": "",
+    "categories": [
+      "Desserts"
+    ],
+    "ingredients": [
+      "120 g de farine",
+      "4 œufs",
+      "4 dl de lait",
+      "40 g de beurre",
+      "1 c. à café d'huile (pour la poêle)"
+    ],
+    "etapes": [
+      "Mettre la farine dans un saladier et faire un puits.",
+      "Délayer les œufs et le lait, puis les mélanger à la farine en remuant jusqu'à ce que la pâte fasse des bulles.",
+      "Faire fondre le beurre et l'ajouter.",
+      "Laisser reposer à couvert quelques heures à température ambiante.",
+      "Chauffer l'huile dans une poêle, verser une louche de pâte et incliner la poêle dans tous les sens pour former une crêpe aussi fine que possible.",
+      "Cuire à feu moyen, retourner et dorer l'autre côté. Recommencer jusqu'à épuisement de la pâte."
+    ],
+    "source": "Livre de cuisine (photo), p. 257",
+    "notes": "Pour éviter les grumeaux : mettre un tout petit peu de lait au début dans le puits, mélanger au fouet électrique, puis ajouter le reste du lait.\n\nLe temps de repos était illisible sur la page (probablement « quelques heures »). La colonne de gauche du livre donne aussi une petite quantité : 30 g de farine, 1 œuf, 1 dl de lait, 10 g de beurre.",
+    "cree": 1797252231024,
+    "maj": 1797252296828,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "baghrir-crepes-mille-trous",
+    "titre": "Crêpes mille trous (baghrir)",
+    "portions": "",
+    "prep": "10 min + 20-30 min de repos",
+    "cuisson": "",
+    "categories": [
+      "Desserts"
+    ],
+    "ingredients": [
+      "2 verres de semoule fine",
+      "1 verre de farine",
+      "1 c. à café de levure boulangère instantanée",
+      "1 c. à café de levure chimique",
+      "1 c. à soupe de sucre",
+      "½ c. à café de sel",
+      "4 verres d'eau tiède",
+      "Pour servir : miel, beurre fondu, confiture…"
+    ],
+    "etapes": [
+      "Mélanger dans un saladier la semoule, la farine, les deux levures, le sucre et le sel (toujours avec le même verre pour mesurer).",
+      "Ajouter l'eau tiède en plusieurs fois en mixant au mixeur plongeant, jusqu'à obtenir une pâte lisse.",
+      "Cuire tout de suite, ou mieux, laisser reposer 20 à 30 min.",
+      "Graisser légèrement une poêle antiadhésive avec du papier absorbant et la faire chauffer.",
+      "Verser une petite louche de pâte et cuire sans jamais retourner, jusqu'à ce que le dessus ne soit plus cru et que les trous soient bien formés.",
+      "Ne pas empiler les crêpes tant qu'elles sont brûlantes. Servir tiède avec du miel et du beurre fondu."
+    ],
+    "source": "https://www.topsante.com/petit-dejeuner/crepe-mille-trous-baghrir-la-recette-facile-et-moelleuse-pour-le-petit-dejeuner-ou-le-gouter-990599",
+    "image": "https://sf1.topsante.com/wp-content/uploads/topsante/2026/09/crepe-mille-trous-baghrir-la-recette-facile-et-moelleuse-pour-le-petit-dejeuner-ou-le-gouter.jpeg",
+    "notes": "Pas de trous ? La pâte est trop épaisse ou n'a pas assez reposé : ajouter un peu d'eau tiède et attendre. Ça colle ? La poêle n'est pas assez chaude ou pas assez graissée. Se gardent 4 jours au frigo, 3 mois au congélateur.",
+    "cree": 1797252457977,
+    "maj": 1797252457977,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "curry-poulet-lentilles-petits-pois",
+    "titre": "Curry de poulet, lentilles et petits pois",
+    "portions": "",
+    "prep": "",
+    "cuisson": "",
+    "categories": [
+      "Plats"
+    ],
+    "ingredients": [
+      "Poulet",
+      "Un peu d'oignon",
+      "Ail",
+      "Lait de coco",
+      "Lentilles",
+      "Petits pois",
+      "Curry, paprika",
+      "Sel, poivre",
+      "Un peu de lait"
+    ],
+    "etapes": [
+      "Faire cuire le poulet avec un peu d'oignon et d'ail.",
+      "Mettre le poulet de côté.",
+      "Verser le lait de coco dans la poêle et y faire cuire les lentilles.",
+      "Ajouter le curry, le poivre, le paprika et le sel.",
+      "Ajouter les petits pois.",
+      "Remettre le poulet.",
+      "Remuer, en ajoutant un peu de lait pour que tout cuise bien."
+    ],
+    "source": "Note (capture d'écran)",
+    "notes": "La note ne donne pas les quantités : à compléter avec « Modifier ».",
+    "cree": 1797252519455,
+    "maj": 1797252535951,
+    "photo": "",
+    "galerie": [],
+    "image": "https://dadu4.github.io/Recettes-cuisine/photos/curry-poulet-lentilles.jpg"
+  },
+  {
+    "id": "pad-kra-pao",
+    "titre": "Pad kra pao (porc au basilic thaï)",
+    "portions": "",
+    "prep": "10 min",
+    "cuisson": "10 min",
+    "categories": [
+      "Plats",
+      "Rapide"
+    ],
+    "ingredients": [
+      "300 g de viande hachée (porc)",
+      "1 belle poignée de basilic sacré (krapao)",
+      "1 œuf",
+      "Riz thaï",
+      "Pâte au mortier :",
+      "4 gousses d'ail",
+      "10 piments rouges thaï",
+      "½ c. à café de poivre noir en grains",
+      "Sauce :",
+      "1 c. à soupe de sauce d'huître",
+      "1 c. à soupe de sauce soja claire",
+      "½ c. à soupe de sauce soja noire",
+      "1 c. à soupe de sauce de poisson (nam pla)",
+      "1 c. à café de sucre de canne",
+      "2 c. à soupe d'eau"
+    ],
+    "etapes": [
+      "Piler l'ail, les piments et le poivre au mortier pour obtenir une pâte.",
+      "Faire frire l'œuf dans un fond d'huile très chaude, le réserver et retirer l'huile.",
+      "Saisir la viande à feu vif jusqu'à ce qu'elle commence à griller dans sa graisse.",
+      "Ajouter la pâte ail-piment et faire sauter 1 min, puis verser la sauce (avec un peu d'eau si besoin) pour enrober la viande.",
+      "Hors du feu, ajouter le basilic pour qu'il flétrisse.",
+      "Servir tout de suite sur du riz chaud, avec l'œuf frit."
+    ],
+    "source": "https://www.instagram.com/reel/DdmE4saILJn/",
+    "notes": "10 piments, c'est très fort : en mettre moins pour les enfants.",
+    "cree": 1797252599841,
+    "maj": 1797252599841,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "udon-coco-thai-boeuf",
+    "titre": "Udon coco thaï, bœuf caramélisé et œuf mollet",
+    "portions": "2",
+    "prep": "15 min",
+    "cuisson": "20 min",
+    "categories": [
+      "Plats",
+      "Pâtes"
+    ],
+    "ingredients": [
+      "2 portions d'udon",
+      "2 œufs",
+      "250 g de bœuf haché",
+      "30 g de chapelure (+ un peu pour servir)",
+      "40 cl de lait de coco",
+      "Petits légumes au choix (carottes, chou…)",
+      "1 morceau de gingembre",
+      "1 morceau de citronnelle",
+      "2 gousses d'ail",
+      "6 c. à soupe de sauce soja sucrée",
+      "2 c. à café de concentré de tomate",
+      "1 c. à soupe de beurre de cacahuète",
+      "Huile de sésame",
+      "Huile neutre",
+      "Un peu d'eau",
+      "Jus de citron vert",
+      "Coriandre",
+      "Huile pimentée (facultatif)"
+    ],
+    "etapes": [
+      "Mélanger le bœuf, la sauce soja et la chapelure dans un saladier.",
+      "Dans une sauteuse, chauffer un peu d'huile neutre et d'huile de sésame. Ajouter une partie de l'ail, du gingembre et de la citronnelle émincés, puis saisir le bœuf et le laisser bien caraméliser. Réserver.",
+      "Dans la même sauteuse, verser un peu d'eau pour décoller les sucs, puis faire revenir quelques minutes les légumes en julienne. Réserver.",
+      "Remettre un peu des deux huiles, le reste d'ail, de gingembre et de citronnelle, le concentré de tomate et le jus de citron. Faire revenir 1 à 2 min.",
+      "Verser le lait de coco, le beurre de cacahuète et un peu d'eau, mélanger et laisser frémir. Ajouter les udon, couvrir et cuire environ 5 min.",
+      "En parallèle, cuire les œufs 6 min dans l'eau frémissante, les refroidir dans l'eau froide puis les écaler.",
+      "Servir les udon en assiette creuse avec le bœuf, les légumes et l'œuf mollet. Finir avec un peu de chapelure, de la coriandre, un filet de citron vert et quelques gouttes d'huile pimentée."
+    ],
+    "source": "https://www.instagram.com/reel/DdEbPPEMxrS/",
+    "notes": "",
+    "cree": 1797252640374,
+    "maj": 1797252640374,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "soupe-courge-mc",
+    "titre": "Soupe à la courge (Monsieur Cuisine)",
+    "portions": "",
+    "prep": "15 min",
+    "cuisson": "30 min",
+    "categories": [
+      "Entrées",
+      "Végétarien"
+    ],
+    "ingredients": [
+      "1 courge butternut",
+      "1 courge potimarron",
+      "1 litre d'eau",
+      "Un peu de bouillon",
+      "Poivre",
+      "Un peu de crème",
+      "Persil"
+    ],
+    "etapes": [
+      "Couper la butternut et le potimarron en dés.",
+      "Les mettre dans le Monsieur Cuisine. Ajouter 1 litre d'eau (le niveau juste en dessous des courges) et un peu de bouillon.",
+      "Cuisson personnalisée : 110 °C, 30 min, vitesse 1, rotation à gauche.",
+      "Mixer 1 min 30, rotation à droite.",
+      "Poivrer.",
+      "Servir avec un peu de crème sur le dessus et du persil."
+    ],
+    "source": "Note (capture d'écran)",
+    "notes": "",
+    "cree": 1797252680901,
+    "maj": 1797253152828,
+    "photo": "",
+    "galerie": [],
+    "image": "https://dadu4.github.io/Recettes-cuisine/photos/soupe-courge.jpg"
+  },
+  {
+    "id": "gateau-courge",
+    "titre": "Gâteau à la courge",
+    "portions": "",
+    "prep": "",
+    "cuisson": "env. 20 min",
+    "categories": [
+      "Desserts",
+      "Gâteaux"
+    ],
+    "ingredients": [
+      "Courge cuite et mixée, sans assaisonnement (quantité libre)",
+      "2 œufs",
+      "Un peu de crème",
+      "Un peu de cannelle",
+      "6 c. à soupe de sucre",
+      "Un peu de poudre d'amandes"
+    ],
+    "etapes": [
+      "Cuire des morceaux de courge, puis les mixer sans rien ajouter.",
+      "Ajouter les œufs, la crème, la cannelle, le sucre et la poudre d'amandes, puis bien mélanger.",
+      "Verser dans un moule beurré et cuire environ 20 min au four, th. 6-7 (env. 200 °C), comme pour la tarte à la citrouille.",
+      "Le gâteau est prêt quand il est ferme. S'il est encore liquide au centre, prolonger la cuisson."
+    ],
+    "source": "Note (capture d'écran)",
+    "notes": "La quantité de courge n'a pas d'importance. Cuisson reprise de la tarte à la citrouille.",
+    "cree": 1797252696939,
+    "maj": 1797252897985,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "udon-boeuf-ou-poulet",
+    "titre": "Udon de bœuf ou de poulet",
+    "portions": "2",
+    "prep": "10 min",
+    "cuisson": "20 min",
+    "categories": [
+      "Plats",
+      "Pâtes"
+    ],
+    "ingredients": [
+      "200 g de bœuf (ou de poulet) en lamelles",
+      "200 g de nouilles udon précuites",
+      "1 oignon en tranches",
+      "3 gousses d'ail émincées",
+      "4 feuilles de chou chinois en lamelles (blancs séparés des verts)",
+      "2 tiges d'oignon vert en tronçons de 1 cm",
+      "Sauce :",
+      "2,5 c. à soupe de sauce soja foncée (dont 1 pour la marinade)",
+      "2 c. à soupe de sauce d'huître",
+      "1 c. à soupe de mirin",
+      "2 c. à café de cassonade",
+      "½ c. à café de vinaigre de riz",
+      "Huile"
+    ],
+    "etapes": [
+      "Faire mariner la viande 10 min dans 1 c. à soupe de sauce soja foncée.",
+      "Cuire les udon 2 min dans l'eau bouillante, puis les passer à l'eau froide.",
+      "Mélanger les ingrédients de la sauce dans un bol.",
+      "Dans une poêle ou un wok à feu vif avec un fond d'huile, faire sauter la viande 5 min, puis la réserver.",
+      "Faire revenir l'ail 2 min jusqu'à ce qu'il dore.",
+      "Ajouter l'oignon et les blancs de chou, et faire sauter 5 min.",
+      "Ajouter les verts du chou et l'oignon vert, faire sauter 2 min.",
+      "Remettre la viande, ajouter les nouilles et faire sauter 3 min.",
+      "Verser la sauce et laisser réduire environ 5 min en mélangeant."
+    ],
+    "source": "https://marcwiner.com/yaki-udon-au-boeuf/",
+    "image": "https://marcwiner.com/wp-content/uploads/2021/05/udon-au-boeuf-final-scaled.jpg",
+    "notes": "Notre version au poulet :\n1. Cuire l'émincé de poulet (350 g), l'arroser d'un peu de sauce soja, puis ajouter l'ail haché et les oignons en lamelles.\n2. Légumes : carottes, poivrons jaune et rouge, cuits dans l'eau (ils doivent rester croquants).\n3. Nouilles udon : cuire dans l'eau, 2 paquets violets.\n4. Mettre les nouilles et les légumes avec la viande.\n5. Ajouter la sauce et faire réduire 5 min.\n6. Ajouter des noix de cajou.",
+    "cree": 1797252952264,
+    "maj": 1797252967857,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "baked-potatoes-saumon",
+    "titre": "Baked potatoes au saumon",
+    "portions": "",
+    "prep": "15 min",
+    "cuisson": "1 h",
+    "categories": [
+      "Plats"
+    ],
+    "ingredients": [
+      "Pommes de terre (1 par personne)",
+      "Papier d'aluminium",
+      "Huile de tournesol",
+      "Sel",
+      "Pavés de saumon",
+      "Farce :",
+      "Fromage frais aux herbes",
+      "Crème fraîche",
+      "Un peu de lait"
+    ],
+    "etapes": [
+      "Pour chaque pomme de terre, étaler un peu d'huile de tournesol et de sel sur une feuille d'aluminium. Poser la pomme de terre, remettre un peu d'huile et de sel, puis fermer le papier.",
+      "Cuire les pommes de terre 1 h au four à 200 °C.",
+      "Cuire les pavés de saumon 15 min au four.",
+      "Préparer la farce : mélanger le fromage frais, la crème fraîche et un peu de lait.",
+      "Dressage : entailler les pommes de terre sur le dessus, les ouvrir un peu, puis garnir de saumon et de farce."
+    ],
+    "source": "Note (capture d'écran)",
+    "notes": "",
+    "cree": 1797252998260,
+    "maj": 1797252998260,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "pate-pizza-maison",
+    "titre": "Pâte à pizza maison",
+    "portions": "2 grandes pizzas",
+    "prep": "20 min + 1 h 45 à 2 h 15 de repos",
+    "cuisson": "8-12 min",
+    "categories": [
+      "Plats"
+    ],
+    "ingredients": [
+      "500 g de farine (type 00 ou farine blanche)",
+      "300 ml d'eau tiède",
+      "7 g de levure boulangère sèche (ou 20 g de levure fraîche)",
+      "2 c. à soupe d'huile d'olive",
+      "1 c. à café de sel"
+    ],
+    "etapes": [
+      "Mélanger la levure avec l'eau tiède et laisser reposer 5 à 10 min.",
+      "Dans un saladier, mélanger la farine et le sel.",
+      "Ajouter l'eau avec la levure et l'huile d'olive.",
+      "Pétrir 8 à 10 min, jusqu'à obtenir une pâte souple et élastique.",
+      "Couvrir d'un linge propre et laisser lever 1 h 30 à 2 h dans un endroit tiède : la pâte doit doubler de volume.",
+      "Diviser en deux boules et laisser reposer encore 15 min avant de les étaler.",
+      "Préchauffer le four au maximum (250 °C si possible).",
+      "Étaler les pâtes et les garnir.",
+      "Enfourner 8 à 12 min, selon le four."
+    ],
+    "source": "Capture d'écran",
+    "notes": "Conseil : pour une pâte moelleuse avec des bords un peu croustillants, ne pas trop l'aplatir au rouleau, mais plutôt l'étirer avec les mains.",
+    "cree": 1797253013601,
+    "maj": 1797253049229,
+    "photo": "",
+    "galerie": [],
+    "image": "https://dadu4.github.io/Recettes-cuisine/photos/pizza-maison.jpg"
+  },
+  {
+    "id": "gateau-pommes",
+    "titre": "Gâteau aux pommes",
+    "portions": "",
+    "prep": "",
+    "cuisson": "",
+    "categories": [
+      "Desserts",
+      "Gâteaux"
+    ],
+    "ingredients": [
+      "Liaison :",
+      "1,5 dl de crème",
+      "1,5 dl de lait",
+      "1 œuf",
+      "Un peu de poudre d'amandes",
+      "1 sachet de sucre vanillé (sur le dessus)"
+    ],
+    "etapes": [
+      "Liaison : mélanger la crème, le lait, l'œuf et la poudre d'amandes. Il faut environ 4 dl de liaison au total.",
+      "Saupoudrer le sucre vanillé sur le dessus."
+    ],
+    "source": "Note (capture d'écran)",
+    "notes": "Le « 0.15 » de la note a été lu comme 0,15 litre (1,5 dl). La pâte, les pommes et la cuisson sont à compléter.",
+    "cree": 1797253116450,
+    "maj": 1797253133784,
+    "photo": "",
+    "galerie": [],
+    "image": "https://dadu4.github.io/Recettes-cuisine/photos/gateau-pommes.jpg"
+  },
+  {
+    "id": "gateau-crumble-pomme-cannelle",
+    "titre": "Gâteau crumble pomme-cannelle",
+    "portions": "",
+    "prep": "",
+    "cuisson": "45-50 min",
+    "categories": [
+      "Desserts",
+      "Gâteaux"
+    ],
+    "ingredients": [
+      "Base :",
+      "3 œufs",
+      "80 g de sucre",
+      "1 yaourt nature",
+      "100 g de beurre fondu",
+      "Un peu de vanille liquide",
+      "180 g de farine",
+      "1 sachet de levure chimique",
+      "2 pommes",
+      "Marbrage cannelle :",
+      "50 g de beurre fondu",
+      "30 g de sucre roux",
+      "2 c. à café de cannelle",
+      "Crumble :",
+      "60 g de beurre",
+      "40 g de poudre d'amandes",
+      "40 g de farine",
+      "60 g de sucre",
+      "2 c. à café de cannelle"
+    ],
+    "etapes": [
+      "Préchauffer le four à 180 °C.",
+      "Fouetter les œufs avec le sucre. Ajouter le yaourt, le beurre fondu et la vanille, puis la farine et la levure.",
+      "Incorporer les pommes coupées en dés et verser la pâte dans un moule.",
+      "Marbrage : mélanger le beurre fondu, le sucre roux et la cannelle. Verser sur la pâte et faire quelques tourbillons.",
+      "Crumble : mélanger tous les ingrédients du bout des doigts et répartir sur le dessus.",
+      "Cuire 45 à 50 min à 180 °C. Laisser tiédir un peu avant de découper."
+    ],
+    "source": "Capture d'écran",
+    "notes": "Un gâteau aux pommes ultra moelleux, marbré à la cannelle, avec un crumble.",
+    "cree": 1797253180745,
+    "maj": 1797253190749,
+    "photo": "",
+    "galerie": []
+  },
+  {
+    "id": "frites-butternut",
+    "titre": "Frites de courge butternut",
+    "portions": "",
+    "prep": "20 min",
+    "cuisson": "25-35 min",
+    "categories": [
+      "Végétarien",
+      "Apéro"
+    ],
+    "ingredients": [
+      "1 grosse courge butternut",
+      "4 c. à soupe d'huile d'olive",
+      "2 pincées de sel",
+      "1 c. à soupe de paprika fumé",
+      "1 c. à soupe d'origan",
+      "1 c. à soupe de poudre d'oignon",
+      "Parmesan râpé",
+      "Sauce :",
+      "4 c. à soupe de yaourt grec épais (ou crème épaisse)",
+      "2 c. à soupe de mayonnaise",
+      "1 c. à café de paprika fumé",
+      "1 c. à café de poudre d'oignon",
+      "Sel, poivre",
+      "Le jus d'un demi citron vert",
+      "Ciboulette fraîche"
+    ],
+    "etapes": [
+      "Couper la butternut en deux, retirer les graines puis l'éplucher.",
+      "La couper en frites assez épaisses (comme des potatoes).",
+      "Dans un grand bol, mélanger l'huile d'olive, le sel, le paprika fumé, l'origan et la poudre d'oignon. Ajouter les frites et bien les enrober.",
+      "Mettre le parmesan dans un autre bol et y tremper chaque frite pour bien couvrir les deux faces.",
+      "Disposer sur une plaque avec du papier cuisson et cuire 20 à 30 min à 200 °C. Après 20 min, retourner les frites, ajouter un peu de fromage si on veut et remettre 3-4 min au four pour dorer.",
+      "Sauce : mélanger le yaourt grec, la mayonnaise, le paprika fumé, la poudre d'oignon, le sel, le jus de citron vert et la ciboulette. Goûter et ajuster.",
+      "Servir bien chaud et croustillant."
+    ],
+    "source": "Capture d'écran",
+    "notes": "",
+    "cree": 1797253229052,
+    "maj": 1797253252528,
+    "photo": "",
+    "galerie": [],
+    "image": "https://dadu4.github.io/Recettes-cuisine/photos/frites-butternut.jpg"
+  },
+  {
+    "id": "pate-tarte-flambee",
+    "titre": "Pâte à tarte flambée",
+    "portions": "1 tarte",
+    "prep": "10 min + 20-30 min de repos",
+    "cuisson": "8-12 min",
+    "categories": [
+      "Plats"
+    ],
+    "ingredients": [
+      "200 g de farine",
+      "1 dl d'eau tiède (à ajuster)",
+      "1 c. à soupe d'huile",
+      "½ c. à café de sel"
+    ],
+    "etapes": [
+      "Mélanger la farine et le sel.",
+      "Ajouter l'eau et l'huile petit à petit.",
+      "Pétrir environ 5 min, jusqu'à obtenir une pâte souple et lisse.",
+      "Laisser reposer 20 à 30 min sous un linge (facultatif mais conseillé).",
+      "Étaler très finement, garnir, puis enfourner à 250 °C environ 8 à 12 min."
+    ],
+    "source": "Capture d'écran",
+    "notes": "Donne une base fine et croustillante pour la tarte flambée.",
+    "photo": "",
+    "galerie": [],
+    "cree": "2026-12-14T13:02:21.282001+00:00",
+    "maj": "2026-12-14T13:02:21.282001+00:00"
+  }
 ]
