@@ -1710,5 +1710,47 @@
   "photo": "",
   "galerie": [],
   "image": "https://dadu4.github.io/Recettes-cuisine/photos/curry-poulet-lentilles.jpg"
+ },
+ {
+  "id": "pad-kra-pao",
+  "titre": "Pad kra pao (porc au basilic thaï)",
+  "portions": "",
+  "prep": "10 min",
+  "cuisson": "10 min",
+  "categories": [
+   "Plats",
+   "Rapide"
+  ],
+  "ingredients": [
+   "300 g de viande hachée (porc)",
+   "1 belle poignée de basilic sacré (krapao)",
+   "1 œuf",
+   "Riz thaï",
+   "Pâte au mortier :",
+   "4 gousses d'ail",
+   "10 piments rouges thaï",
+   "½ c. à café de poivre noir en grains",
+   "Sauce :",
+   "1 c. à soupe de sauce d'huître",
+   "1 c. à soupe de sauce soja claire",
+   "½ c. à soupe de sauce soja noire",
+   "1 c. à soupe de sauce de poisson (nam pla)",
+   "1 c. à café de sucre de canne",
+   "2 c. à soupe d'eau"
+  ],
+  "etapes": [
+   "Piler l'ail, les piments et le poivre au mortier pour obtenir une pâte.",
+   "Faire frire l'œuf dans un fond d'huile très chaude, le réserver et retirer l'huile.",
+   "Saisir la viande à feu vif jusqu'à ce qu'elle commence à griller dans sa graisse.",
+   "Ajouter la pâte ail-piment et faire sauter 1 min, puis verser la sauce (avec un peu d'eau si besoin) pour enrober la viande.",
+   "Hors du feu, ajouter le basilic pour qu'il flétrisse.",
+   "Servir tout de suite sur du riz chaud, avec l'œuf frit."
+  ],
+  "source": "https://www.instagram.com/reel/DdmE4saILJn/",
+  "notes": "10 piments, c'est très fort : en mettre moins pour les enfants.",
+  "cree": 1797252599841,
+  "maj": 1797252599841,
+  "photo": "",
+  "galerie": []
  }
 ]
