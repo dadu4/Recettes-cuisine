@@ -288,23 +288,25 @@ function setSteps(list){
 }
 /* ---------- mode cuisine ---------- */
 function renderCook(r){
-  const st=r.etapes||[];cookIdx=Math.max(0,Math.min(cookIdx,st.length-1));
+  const st=r.etapes||[],N=st.length;cookIdx=Math.max(0,Math.min(cookIdx,N-1));
+  const notes=r.etapesNotes||[],du=durations(st[cookIdx]);
+  // Toutes les étapes : celle en cours en grand, les autres en gris (on peut les toucher pour y aller).
+  const flow=st.map((t,i)=>i===cookIdx?`<div class="cur" id="cur"><div class="num">Étape ${i+1} <span>sur ${N}</span></div>
+    <p class="big">${esc(t)}</p>${notes[i]?`<p class="cnote">${ICON.pen} ${esc(notes[i])}</p>`:''}
+    ${du.length?`<div class="tm">${du.map(m=>`<button type="button" data-m="${m}">⏱ Minuteur ${fmtMin(m)}</button>`).join('')}</div>`:''}</div>`
+    :`<button type="button" class="ghost" data-i="${i}"><b>Étape ${i+1}</b> ${esc(t)}</button>`).join('');
   app.innerHTML=`<div class="cook"><div class="top"><h2>${esc(r.titre)}</h2><button type="button" id="close">Fermer</button></div>
   <div class="body"><div class="side"><h3>Ingrédients</h3><ul class="ing">${ingList(r,'c')}</ul></div>
-  <div class="main"><div class="num">Étape ${cookIdx+1} sur ${st.length}</div>${cookIdx>0?`<button type="button" class="ghost" id="gp"><b>Étape ${cookIdx}</b> ${esc(st[cookIdx-1])}</button>`:''}
-  <p class="big">${esc(st[cookIdx]||'Aucune étape.')}</p>${(r.etapesNotes||[])[cookIdx]?`<p class="cnote">${ICON.pen} ${esc(r.etapesNotes[cookIdx])}</p>`:''}
-  <div class="tm">${durations(st[cookIdx]).map(m=>`<button type="button" data-m="${m}">⏱ Minuteur ${fmtMin(m)}</button>`).join('')}<button type="button" id="tmo">⏱ ${durations(st[cookIdx]).length?'Autre durée':'Minuteur'}</button>
-  <span id="tmf" hidden><input id="tmn" type="number" inputmode="numeric" min="1" max="600" value="10" aria-label="Minutes"> min <button type="button" class="pri" id="tmg">Lancer</button></span></div>
-  ${cookIdx<st.length-1?`<button type="button" class="ghost" id="gn"><b>Étape ${cookIdx+2}</b> ${esc(st[cookIdx+1])}</button>`:''}
-  <div class="nav"><button type="button" id="prev" ${cookIdx?'':'disabled'}>← Précédente</button><button type="button" class="pri" id="next">${cookIdx<st.length-1?'Suivante →':'Terminé'}</button></div></div></div></div>`;
+  <div class="main"><div class="flow" id="flow">${N?flow:'<p class="big">Aucune étape.</p>'}</div>
+  <div class="foot"><div class="prog" role="progressbar" aria-valuemin="1" aria-valuemax="${N}" aria-valuenow="${cookIdx+1}">${st.map((_,i)=>`<button type="button" data-i="${i}" class="${i<cookIdx?'done':i===cookIdx?'now':''}" aria-label="Aller à l’étape ${i+1}"></button>`).join('')}</div>
+  <div class="nav"><button type="button" id="prev" ${cookIdx?'':'disabled'}>← Précédente</button><button type="button" class="pri" id="next">${cookIdx<N-1?'Suivante →':'Terminé'}</button></div></div></div></div></div>`;
+  const go=i=>{cookIdx=i;renderCook(r)};
   $('#close').onclick=()=>location.hash='r-'+r.id;
-  $('#prev').onclick=()=>{cookIdx--;renderCook(r)};
-  if($('#gp'))$('#gp').onclick=()=>$('#prev').click();
-  if($('#gn'))$('#gn').onclick=()=>$('#next').click();
-  $('#next').onclick=()=>{if(cookIdx<st.length-1){cookIdx++;renderCook(r)}else location.hash='r-'+r.id};
+  $('#prev').onclick=()=>go(cookIdx-1);
+  $('#next').onclick=()=>{if(cookIdx<N-1)go(cookIdx+1);else location.hash='r-'+r.id};
+  app.querySelectorAll('.flow .ghost,.prog button').forEach(b=>b.onclick=()=>go(+b.dataset.i));
   app.querySelectorAll('.tm [data-m]').forEach(b=>b.onclick=()=>startTimer(+b.dataset.m,r.titre));
-  $('#tmo').onclick=()=>{$('#tmf').hidden=false;$('#tmo').hidden=true;$('#tmn').focus();$('#tmn').select()};
-  $('#tmg').onclick=()=>{const m=parseFloat($('#tmn').value);if(m>0)startTimer(m,r.titre)};
+  const f=$('#flow'),c=$('#cur');if(f&&c)f.scrollTop=Math.max(0,c.offsetTop-f.offsetTop-f.clientHeight*.22);
   keepAwake();
 }
 /* ---------- minuteur ---------- */
