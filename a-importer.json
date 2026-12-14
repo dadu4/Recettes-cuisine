@@ -1638,5 +1638,40 @@
   "maj": 1797252296828,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "baghrir-crepes-mille-trous",
+  "titre": "Crêpes mille trous (baghrir)",
+  "portions": "",
+  "prep": "10 min + 20-30 min de repos",
+  "cuisson": "",
+  "categories": [
+   "Desserts"
+  ],
+  "ingredients": [
+   "2 verres de semoule fine",
+   "1 verre de farine",
+   "1 c. à café de levure boulangère instantanée",
+   "1 c. à café de levure chimique",
+   "1 c. à soupe de sucre",
+   "½ c. à café de sel",
+   "4 verres d'eau tiède",
+   "Pour servir : miel, beurre fondu, confiture…"
+  ],
+  "etapes": [
+   "Mélanger dans un saladier la semoule, la farine, les deux levures, le sucre et le sel (toujours avec le même verre pour mesurer).",
+   "Ajouter l'eau tiède en plusieurs fois en mixant au mixeur plongeant, jusqu'à obtenir une pâte lisse.",
+   "Cuire tout de suite, ou mieux, laisser reposer 20 à 30 min.",
+   "Graisser légèrement une poêle antiadhésive avec du papier absorbant et la faire chauffer.",
+   "Verser une petite louche de pâte et cuire sans jamais retourner, jusqu'à ce que le dessus ne soit plus cru et que les trous soient bien formés.",
+   "Ne pas empiler les crêpes tant qu'elles sont brûlantes. Servir tiède avec du miel et du beurre fondu."
+  ],
+  "source": "https://www.topsante.com/petit-dejeuner/crepe-mille-trous-baghrir-la-recette-facile-et-moelleuse-pour-le-petit-dejeuner-ou-le-gouter-990599",
+  "image": "https://sf1.topsante.com/wp-content/uploads/topsante/2026/09/crepe-mille-trous-baghrir-la-recette-facile-et-moelleuse-pour-le-petit-dejeuner-ou-le-gouter.jpeg",
+  "notes": "Pas de trous ? La pâte est trop épaisse ou n'a pas assez reposé : ajouter un peu d'eau tiède et attendre. Ça colle ? La poêle n'est pas assez chaude ou pas assez graissée. Se gardent 4 jours au frigo, 3 mois au congélateur.",
+  "cree": 1797252457977,
+  "maj": 1797252457977,
+  "photo": "",
+  "galerie": []
  }
 ]
