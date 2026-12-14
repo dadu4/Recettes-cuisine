@@ -311,6 +311,7 @@ function renderCook(r){
   $('#next').onclick=()=>{if(cookIdx<N-1)go(cookIdx+1);else location.hash='r-'+r.id};
   app.querySelectorAll('.flow .ghost,.prog button').forEach(b=>b.onclick=()=>go(+b.dataset.i));
   app.querySelectorAll('.tm [data-m]').forEach(b=>b.onclick=()=>startTimer(+b.dataset.m,r.titre));
+  if(tEnd)drawTimer();
   const f=$('#flow'),c=$('#cur');if(f&&c)f.scrollTop=Math.max(0,c.offsetTop-f.offsetTop-f.clientHeight*.22);
   keepAwake();
 }
@@ -332,9 +333,12 @@ function stopTimer(){clearInterval(tTick);clearInterval(tBeep);tTick=tBeep=null;
 function beep(){try{const o=tAudio.createOscillator(),g=tAudio.createGain();o.frequency.value=880;o.connect(g);g.connect(tAudio.destination);g.gain.setValueAtTime(.4,tAudio.currentTime);g.gain.exponentialRampToValueAtTime(.001,tAudio.currentTime+.6);o.start();o.stop(tAudio.currentTime+.6)}catch(e){}try{navigator.vibrate&&navigator.vibrate(400)}catch(e){}}
 function drawTimer(){
   let b=$('#timer');
-  if(!b){b=document.createElement('div');b.id='timer';b.innerHTML='<span class="tl"></span><span class="tv"></span><button type="button">Arrêter</button>';document.body.appendChild(b);b.querySelector('button').onclick=stopTimer}
+  if(!b){b=document.createElement('div');b.id='timer';b.innerHTML='<span class="tl"></span><span class="tv"></span><button type="button">Arrêter</button>';b.querySelector('button').onclick=stopTimer}
+  // En mode cuisine : au-dessus de la barre de progression, sur toute la largeur. Ailleurs : petit encadré flottant.
+  const foot=document.querySelector('.cook .foot');
+  if(foot){if(b.parentNode!==foot)foot.prepend(b);b.classList.add('inline')}else{if(b.parentNode!==document.body)document.body.appendChild(b);b.classList.remove('inline')}
   const left=Math.max(0,Math.ceil((tEnd-Date.now())/1000));
-  b.querySelector('.tl').textContent='⏱ '+tLabel;
+  b.querySelector('.tl').textContent='⏱ '+(foot?'Minuteur':tLabel);
   b.querySelector('.tv').textContent=left?(left>=3600?Math.floor(left/3600)+':':'')+String(Math.floor(left%3600/60)).padStart(left>=3600?2:1,'0')+':'+String(left%60).padStart(2,'0'):'C’est prêt !';
   if(!left&&!tBeep){b.classList.add('ring');beep();tBeep=setInterval(beep,1200)}
 }

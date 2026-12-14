@@ -137,7 +137,9 @@ header button{background:var(--sun);color:#1f1a16;border-color:var(--sun)}
 .cook .tm button{min-height:44px;font-size:17px}
 .cook .tm input{width:80px;font-size:18px;padding:8px}
 #timer{position:fixed;right:16px;bottom:96px;z-index:30;display:flex;align-items:center;gap:12px;background:var(--ink);color:var(--bg);padding:10px 12px 10px 16px;border-radius:16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font-size:17px}
-#timer .tv{font:700 26px Fraunces,serif;font-variant-numeric:tabular-nums}
+#timer .tv{font-weight:700;font-size:26px;font-variant-numeric:tabular-nums;min-width:5.2ch;text-align:center}
+#timer.inline{position:static;width:100%;margin:0 0 16px;box-shadow:none;justify-content:space-between}
+#timer.inline .tl{flex:1;max-width:none}
 #timer .tl{max-width:30vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;opacity:.8}
 #timer button{min-height:44px;background:var(--bg);color:var(--ink)}
 #timer.ring{background:var(--red);animation:pulse 1s infinite}
