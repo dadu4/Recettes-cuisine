@@ -116,8 +116,8 @@ header button{background:var(--sun);color:#1f1a16;border-color:var(--sun)}
 .cook .flow>*{flex:none}
 .cook .flow .ghost{height:auto;width:100%}
 .cook .cur{padding:10px 0 6px}
-.cook .foot{padding:10px 32px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
-.cook .prog{display:flex;gap:4px;margin-bottom:12px}
+.cook .foot{padding:20px 32px calc(18px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.cook .prog{display:flex;gap:5px;margin:0 4px 20px}
 .cook .prog button{flex:1;height:10px;min-height:0;padding:0;border:0;border-radius:99px;background:var(--line)}
 .cook .prog .done{background:#e7a99b}
 .cook .prog .now{background:var(--red)}
@@ -146,7 +146,8 @@ header button{background:var(--sun);color:#1f1a16;border-color:var(--sun)}
 .rc{position:relative}
 .ck{position:absolute;top:8px;right:8px;z-index:1;width:26px;height:26px;border-radius:99px;background:rgba(255,255,255,.92);color:#9a948e;display:grid;place-items:center;box-shadow:0 1px 4px rgba(0,0,0,.2)}
 .ck.on{background:#2e7d32;color:#fff}
-.ck svg{width:16px;height:16px}.chk svg{width:24px;height:24px}.chk.inl svg{width:20px;height:20px}
+.ck svg{width:16px;height:16px;display:block}.chk svg{width:24px;height:24px;display:block;margin:0}
+.chk,.ck{display:inline-flex;align-items:center;justify-content:center;line-height:0}.ck{display:flex}.chk.inl svg{width:20px;height:20px}
 .himg{position:relative}
 .himg .cover{cursor:pointer}
 .himg .broken{display:none}
@@ -174,8 +175,6 @@ header button{background:var(--sun);color:#1f1a16;border-color:var(--sun)}
 .esteps .sc{flex:1;display:flex;flex-direction:column;gap:6px}
 .esteps .sc textarea{flex:none}
 .esteps .snx{min-height:38px;font-size:15px;color:var(--mute);background:transparent}
-.chk{min-height:32px;padding:0 12px;border-radius:99px;font-size:14px;font-weight:500;background:var(--card);color:var(--muted,#777);margin:8px 0 4px}
-.chk[aria-pressed=true]{background:#2e7d32;border-color:#2e7d32;color:#fff}
 .esteps{list-style:none;padding:0;margin:0 0 10px;display:flex;flex-direction:column;gap:10px}
 .esteps li{display:flex;gap:10px;align-items:flex-start}
 .esteps .n{flex:none;width:34px;height:34px;margin-top:6px;border-radius:99px;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:700}
