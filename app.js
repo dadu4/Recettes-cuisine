@@ -331,15 +331,22 @@ function renderSettings(){
 }
 async function importList(list){
   if(!Array.isArray(list))throw new Error('fichier inattendu');
-  let n=0;
+  let n=0,u=0;
   for(const r of list){
-    if(!r||!r.titre||(r.id&&byId(r.id)))continue;
+    if(!r||!r.titre)continue;
+    const cur=r.id&&byId(r.id);
+    if(cur){
+      // Recette corrigée par Claude après coup : on la met à jour, sauf si la famille l’a modifiée depuis.
+      if((r.maj||0)>(cur.maj||0)){say(`Mise à jour de « ${r.titre} »…`);await patch(r.id,d=>({...r,photo:d.photo||'',galerie:d.galerie||[],id:undefined}));u++}
+      continue;
+    }
     const id=r.id||newId(r.titre);
     // Les photos de la première version ne sont pas reprises (il n’y en avait pas).
     const d={...r,photo:/\.jpg$/.test(r.photo||'')?r.photo:'',galerie:(r.galerie||[]).filter(p=>/\.jpg$/.test(p.id||''))};
     say(`Ajout de « ${r.titre} »…`);await putDoc(id,d);n++;
   }
-  say(n?`${n} recette${n>1?'s':''} ajoutée${n>1?'s':''}.`:'Rien à ajouter : ces recettes sont déjà là.');
+  const t=[n&&`${n} recette${n>1?'s':''} ajoutée${n>1?'s':''}`,u&&`${u} mise${u>1?'s':''} à jour`].filter(Boolean).join(', ');
+  say(t?t+'.':'Rien à ajouter : ces recettes sont déjà là.');
 }
 
 /* ---------- démarrage ---------- */

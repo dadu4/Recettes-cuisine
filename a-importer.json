@@ -1152,7 +1152,7 @@
    "Apéro"
   ],
   "ingredients": [
-   "1 brocoli (frais ou surgelé)",
+   "1 brocoli (frais ou surgelé), cru",
    "2 œufs",
    "160 g de farine",
    "½ feta",
@@ -1161,20 +1161,59 @@
    "Sel, poivre, ail en poudre",
    "Huile d'olive",
    "Comté râpé",
-   "1 sachet de levure chimique"
+   "1 sachet entier de poudre à lever",
+   "Un peu de fromage frais (si envie)"
   ],
   "etapes": [
-   "Préchauffer le four à 180 °C.",
-   "Cuire le brocoli (eau bouillante ou vapeur), l'égoutter et le hacher grossièrement.",
-   "Mélanger les œufs, le lait, la farine, la levure, un filet d'huile d'olive, le sel, le poivre et l'ail en poudre.",
-   "Ajouter le brocoli, la feta émiettée et les lardons ou le jambon.",
+   "Préchauffer le four à 190 °C.",
+   "Hacher le brocoli cru (pas besoin de le cuire avant).",
+   "Mélanger les œufs, le lait, la farine, le sachet entier de poudre à lever, un filet d'huile d'olive, le sel, le poivre et l'ail en poudre.",
+   "Ajouter le brocoli, la feta émiettée, les lardons ou le jambon, et un peu de fromage frais si envie.",
    "Verser dans un moule huilé, parsemer de comté râpé.",
-   "Cuire 30 min à 180 °C."
+   "Cuire 30 min à 190 °C, en haut du four."
   ],
   "source": "https://www.instagram.com/reel/DQMj7DFiK0O/",
-  "notes": "La vidéo ne donne que les ingrédients et la cuisson (30 min à 180 °C) : les étapes sont la façon habituelle de faire, à ajuster.",
+  "notes": "Nos ajustements : ne pas cuire le brocoli avant, 1 sachet entier de poudre à lever, un peu de fromage frais si envie, cuire 30 min à 190 °C en haut du four.",
   "cree": 1797251646918,
-  "maj": 1797251646918,
+  "maj": 1797251683192,
+  "photo": "",
+  "galerie": []
+ },
+ {
+  "id": "petites-buches-salees",
+  "titre": "Petites bûches salées apéritives",
+  "portions": "",
+  "prep": "20 min + 30 min de repos",
+  "cuisson": "",
+  "categories": [
+   "Apéro",
+   "Noël"
+  ],
+  "ingredients": [
+   "Pâte à gaufres :",
+   "1 œuf",
+   "125 g de farine",
+   "3 g de levure sèche de boulanger",
+   "120 ml de lait tiède",
+   "120 ml d'eau tiède",
+   "50 g de beurre (fondu en beurre noisette)",
+   "1 pincée de sel",
+   "Un peu d'aneth émincé (facultatif)",
+   "Garniture :",
+   "Au choix (fromage frais, saumon fumé, jambon…)"
+  ],
+  "etapes": [
+   "Mélanger la levure avec le lait tiède.",
+   "Fouetter l'œuf avec l'eau tiède et une pincée de sel.",
+   "Ajouter la farine, puis le mélange lait-levure, et mélanger jusqu'à obtenir une pâte bien lisse.",
+   "Ajouter le beurre noisette, bien mélanger, puis l'aneth.",
+   "Laisser reposer 30 min à température ambiante.",
+   "Cuire de fines gaufres, les garnir selon vos envies puis les rouler en petites bûches."
+  ],
+  "source": "https://www.instagram.com/reel/DRZC0fICnD7/",
+  "notes": "La vidéo ne détaille que la pâte : la cuisson et le roulage (dernière étape) sont à ajuster, et la garniture est au choix.",
+  "cree": 1797251700819,
+  "maj": 1797251700819,
   "photo": "",
   "galerie": []
  }
