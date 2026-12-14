@@ -127,7 +127,7 @@ function renderList(){
   <div class="wrap"><div class="chips">${['',...cats].map(c=>`<button type="button" class="chip" data-c="${esc(c)}" aria-pressed="${c===cat}">${c?esc(c):'Toutes'}</button>`).join('')}</div>
   ${errMsg?`<div class="msg">${esc(errMsg)}</div>`:''}
   ${!loaded?'<p class="empty">Chargement des recettes…</p>':list.length?`<div class="grid cols" style="--cols:${cols}">${list.map(card).join('')}</div>`:`<p class="empty">${recipes.length?'Aucune recette ne correspond.':'Aucune recette pour l’instant. Touchez « Ajouter une recette » pour commencer, ou allez dans « Réglages » pour reprendre les recettes de l’ancienne version.'}</p>`}</div>`;
-  const qi=$('#q');qi.oninput=()=>{filter=qi.value;const p=qi.selectionStart;renderList();showPhotos();const n=$('#q');n.focus();n.setSelectionRange(p,p)};
+  const qi=$('#q');qi.oninput=()=>{filter=qi.value;if(scrollY>0)scrollTo(0,0);const p=qi.selectionStart;renderList();showPhotos();const n=$('#q');n.focus();n.setSelectionRange(p,p)};
   $('#qx').onclick=()=>{filter='';renderList();showPhotos()};
   app.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{cat=b.dataset.c;renderList();showPhotos()});
   app.querySelectorAll('.rc').forEach(b=>b.onclick=()=>location.hash='r-'+b.dataset.id);
@@ -523,7 +523,9 @@ $('#setBtn').onclick=()=>location.hash='reglages';
 window.addEventListener('hashchange',route);
 // Le bandeau rouge se cache quand on descend et revient dès qu'on remonte un peu.
 let lastY=scrollY;window.addEventListener('scroll',()=>{const y=scrollY,h=document.querySelector('header');if(!h)return;
-  if(y<80||y<lastY-4)h.classList.remove('hid');else if(y>lastY+4)h.classList.add('hid');if(Math.abs(y-lastY)>4)lastY=y},{passive:true});
+  document.documentElement.style.setProperty('--hh',h.offsetHeight+'px');
+  // Sur la liste, le champ de recherche revient avec le bandeau.
+  if(y<80||y<lastY-4){h.classList.remove('hid');document.body.classList.remove('hdr-hid')}else if(y>lastY+4){h.classList.add('hid');document.body.classList.add('hdr-hid')}if(Math.abs(y-lastY)>4)lastY=y},{passive:true});
 // Quand on tourne l'appareil, la liste se refait avec le bon nombre de tuiles.
 let lastLand=isLand();window.addEventListener('resize',()=>{if(isLand()!==lastLand){lastLand=isLand();const g=document.querySelector('.grid.cols');if(g)g.style.setProperty('--cols',nCols())}});
 // Nouvelle version de l'application : elle s'installe toute seule, puis la page se recharge (sauf pendant une saisie).
