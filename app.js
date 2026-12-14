@@ -16,6 +16,9 @@ const timeTxt=r=>[r.prep&&('Prépa '+r.prep),r.cuisson&&('Cuisson '+r.cuisson),r
 const errTxt=e=>!navigator.onLine?'pas de connexion internet':(e&&e.message)||'erreur';
 const newId=t=>(norm(t).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)||'recette')+'-'+Date.now().toString(36);
 const img=(path,cls,extra='')=>`<img class="${cls}" alt="" ${extra} data-ph="${esc(path)}">`;
+const okUrl=u=>/^https:\/\//.test(u||'');
+// Photo principale : la nôtre si on en a mis une, sinon l'image du site d'origine.
+const cover=(r,cls,extra='')=>r.photo?img(r.photo,cls,extra):okUrl(r.image)?`<img class="${cls}" alt="" ${extra} referrerpolicy="no-referrer" src="${esc(r.image)}" onerror="this.remove()">`:'';
 
 /* ---------- données partagées (Supabase) ---------- */
 const CACHE='recettes-cache';
@@ -116,7 +119,7 @@ function renderList(){
   app.querySelectorAll('.rc').forEach(b=>b.onclick=()=>location.hash='r-'+b.dataset.id);
 }
 function card(r){
-  return `<button type="button" class="rc" data-id="${esc(r.id)}">${r.photo?img(r.photo,'ph'):`<div class="noph">${esc(String(r.titre||'?').charAt(0).toUpperCase())}</div>`}
+  return `<button type="button" class="rc" data-id="${esc(r.id)}">${(r.photo||okUrl(r.image))?cover(r,'ph'):`<div class="noph">${esc(String(r.titre||'?').charAt(0).toUpperCase())}</div>`}
   <div class="tx"><h3>${esc(r.titre)}</h3><div class="meta">${esc(timeTxt(r))}</div>
   <div class="tags">${(r.categories||[]).map(c=>`<span class="tag">${esc(c)}</span>`).join('')}</div></div></button>`;
 }
@@ -129,7 +132,7 @@ function renderDetail(r){
   app.innerHTML=`<div class="wrap det">
   <div class="bar"><button type="button" class="ghost" id="back">← Toutes les recettes</button><span class="sp"></span>
   <button type="button" id="edit">Modifier</button><button type="button" class="pri" id="cook">Mode cuisine</button></div>
-  ${r.photo?img(r.photo,'cover'):''}
+  ${cover(r,'cover')}
   <h2>${esc(r.titre)}</h2><div class="meta">${esc(timeTxt(r))}</div>
   <div class="tags">${(r.categories||[]).map(c=>`<span class="tag">${esc(c)}</span>`).join('')}</div>
   ${/^https:\/\//.test(r.source||'')?`<p class="small">Source : <a href="${esc(r.source)}" target="_blank" rel="noopener">${esc(new URL(r.source).hostname.replace(/^www\./,''))}</a></p>`:r.source?`<p class="small">Source : ${esc(r.source)}</p>`:''}
@@ -229,7 +232,8 @@ function renderForm(r){
   <label for="f_ing">Ingrédients <span class="small">(un par ligne ; une ligne finissant par « : » fait un sous-titre)</span></label><textarea id="f_ing" rows="8">${esc((e.ingredients||[]).join('\n'))}</textarea>
   <label for="f_et">Étapes <span class="small">(une par ligne)</span></label><textarea id="f_et" rows="10">${esc((e.etapes||[]).join('\n'))}</textarea>
   <label for="f_src">Source <span class="small">(lien du site, livre, « Mamie »…)</span></label><input id="f_src" value="${esc(e.source||'')}">
-  <label for="f_photo">Photo du plat</label>${e.photo?img(e.photo,'cover','style="max-height:200px;margin-bottom:8px"'):''}<input type="file" id="f_photo" accept="image/*">
+  <label for="f_photo">Photo du plat</label>${cover(e,'cover','style="max-height:200px;margin-bottom:8px"')}<input type="file" id="f_photo" accept="image/*">
+  <label for="f_img">Ou lien d’une image <span class="small">(clic droit / appui long sur l’image du site › « Copier l’adresse de l’image »)</span></label><input id="f_img" value="${esc(e.image||'')}" placeholder="https://…">
   <label for="f_notes">Nos notes</label><textarea id="f_notes">${esc(e.notes||'')}</textarea>
   <div class="bar"><button type="button" class="pri" id="save">Enregistrer</button><span class="sp"></span>${r?'<button type="button" id="del" class="danger">Supprimer la recette</button>':''}</div></div>`;
   $('#cancel').onclick=()=>history.back();
@@ -280,7 +284,7 @@ async function save(){
   const e=editing,b=$('#save');
   const d={titre:$('#f_titre').value.trim(),portions:$('#f_portions').value.trim(),prep:$('#f_prep').value.trim(),cuisson:$('#f_cuisson').value.trim(),
     categories:[...new Set($('#f_cats').value.split(',').map(s=>s.trim()).filter(Boolean))],ingredients:lines($('#f_ing').value),etapes:lines($('#f_et').value),
-    source:$('#f_src').value.trim(),notes:$('#f_notes').value,photo:e.photo||'',maj:Date.now()};
+    source:$('#f_src').value.trim(),notes:$('#f_notes').value,photo:e.photo||'',image:okUrl($('#f_img').value.trim())?$('#f_img').value.trim():'',maj:Date.now()};
   if(!d.titre){say('Donnez un titre à la recette.');return}
   b.disabled=true;
   try{
@@ -312,7 +316,13 @@ function renderSettings(){
   <div class="bar"><button type="button" class="danger" id="out">Se déconnecter</button></div></section>`}</div>`;
   $('#back').onclick=()=>location.hash='accueil';
   if($('#inst'))$('#inst').onclick=async()=>{installEvt.prompt();await installEvt.userChoice;installEvt=null;renderSettings()};
-  $('#claude').onclick=async()=>{try{const list=await (await fetch('a-importer.json?'+Date.now(),{cache:'no-store'})).json();await importList(list)}catch(e){say('Impossible : '+errTxt(e))}};
+  $('#claude').onclick=async()=>{try{
+    const get=f=>fetch(f+'?'+Date.now(),{cache:'no-store'}).then(r=>r.json());
+    const [list,imgs]=await Promise.all([get('a-importer.json'),get('images.json').catch(()=>({}))]);
+    await importList(list);const added=$('#msg').textContent;
+    let n=0;for(const [id,u] of Object.entries(imgs)){const r=byId(id);if(r&&!r.image&&!r.photo&&okUrl(u)){await patch(id,()=>({image:u}));n++}}
+    say(added+(n?` ${n} image${n>1?'s':''} ajoutée${n>1?'s':''}.`:''));
+  }catch(e){say('Impossible : '+errTxt(e))}};
   $('#old').onclick=async()=>{try{const list=await (await fetch('recettes-existantes.json')).json();await importList(list)}catch(e){say('Impossible : '+errTxt(e))}};
   $('#exp').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(recipes,null,1)],{type:'application/json'}));a.download='recettes-'+new Date().toISOString().slice(0,10)+'.json';a.click()};
   $('#imp').onclick=()=>$('#impFile').click();
