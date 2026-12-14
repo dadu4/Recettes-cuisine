@@ -1673,5 +1673,41 @@
   "maj": 1797252457977,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "curry-poulet-lentilles-petits-pois",
+  "titre": "Curry de poulet, lentilles et petits pois",
+  "portions": "",
+  "prep": "",
+  "cuisson": "",
+  "categories": [
+   "Plats"
+  ],
+  "ingredients": [
+   "Poulet",
+   "Un peu d'oignon",
+   "Ail",
+   "Lait de coco",
+   "Lentilles",
+   "Petits pois",
+   "Curry, paprika",
+   "Sel, poivre",
+   "Un peu de lait"
+  ],
+  "etapes": [
+   "Faire cuire le poulet avec un peu d'oignon et d'ail.",
+   "Mettre le poulet de côté.",
+   "Verser le lait de coco dans la poêle et y faire cuire les lentilles.",
+   "Ajouter le curry, le poivre, le paprika et le sel.",
+   "Ajouter les petits pois.",
+   "Remettre le poulet.",
+   "Remuer, en ajoutant un peu de lait pour que tout cuise bien."
+  ],
+  "source": "Note (capture d'écran)",
+  "notes": "La note ne donne pas les quantités : à compléter avec « Modifier ».",
+  "cree": 1797252519455,
+  "maj": 1797252519455,
+  "photo": "",
+  "galerie": []
  }
 ]
