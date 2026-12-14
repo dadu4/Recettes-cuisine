@@ -306,15 +306,15 @@ function renderSettings(){
   <div class="bar"><button type="button" id="old">Reprendre les anciennes recettes</button></div></section>
   <section><h3>Copie de sécurité</h3><p>Télécharge toutes les recettes et les notes dans un fichier à garder (les photos restent en ligne). Le même bouton « Importer » permet de les remettre.</p>
   <div class="bar"><button type="button" id="exp">Télécharger une copie</button><button type="button" id="imp">Importer un fichier</button><input type="file" id="impFile" accept=".json,application/json" hidden></div></section>
-  <section><h3>Cet appareil</h3><p>Pour retirer l’accès à cet appareil (par exemple un appareil prêté).</p>
-  <div class="bar"><button type="button" class="danger" id="out">Se déconnecter</button></div></section></div>`;
+  ${C.motDePasse===false?'':`<section><h3>Cet appareil</h3><p>Pour retirer l’accès à cet appareil (par exemple un appareil prêté).</p>
+  <div class="bar"><button type="button" class="danger" id="out">Se déconnecter</button></div></section>`}</div>`;
   $('#back').onclick=()=>location.hash='accueil';
   if($('#inst'))$('#inst').onclick=async()=>{installEvt.prompt();await installEvt.userChoice;installEvt=null;renderSettings()};
   $('#old').onclick=async()=>{try{const list=await (await fetch('recettes-existantes.json')).json();await importList(list)}catch(e){say('Impossible : '+errTxt(e))}};
   $('#exp').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(recipes,null,1)],{type:'application/json'}));a.download='recettes-'+new Date().toISOString().slice(0,10)+'.json';a.click()};
   $('#imp').onclick=()=>$('#impFile').click();
   $('#impFile').onchange=async ev=>{const f=ev.target.files[0];ev.target.value='';if(!f)return;try{await importList(JSON.parse(await f.text()))}catch(e){say('Ce fichier n’a pas pu être lu : '+errTxt(e))}};
-  $('#out').onclick=async()=>{await sb.auth.signOut().catch(()=>{});localStorage.removeItem(CACHE);location.hash='';location.reload()};
+  if($('#out'))$('#out').onclick=async()=>{await sb.auth.signOut().catch(()=>{});localStorage.removeItem(CACHE);location.hash='';location.reload()};
 }
 async function importList(list){
   if(!Array.isArray(list))throw new Error('fichier inattendu');
@@ -362,6 +362,6 @@ if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(
   if(!sb)return renderNotReady();
   const {data:{session}}=await sb.auth.getSession();
   sb.auth.onAuthStateChange(ev=>{if(ev==='SIGNED_OUT'&&started)renderLogin('Reconnectez-vous avec le mot de passe familial.')});
-  session?start():renderLogin();
+  (session||C.motDePasse===false)?start():renderLogin();
 })();
 }
