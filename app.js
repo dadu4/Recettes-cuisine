@@ -9,6 +9,8 @@ const sb=configured?supabase.createClient(C.supabaseUrl,C.supabaseKey):null;
 let gone=new Set(),recipes=[],loaded=false,started=false,filter='',cat='',editing=null,cookIdx=0,wake=null,errMsg='',refPhoto=null,installEvt=null;
 
 /* ---------- petites aides ---------- */
+// Tuiles par ligne : choix de cet appareil, sinon 1 sur téléphone, 3 sur tablette, 4 sur grand écran.
+const nCols=()=>Math.min(4,+localStorage.getItem('recettes-colonnes')||0)||(innerWidth<600?1:innerWidth<1100?3:4);
 const byId=id=>recipes.find(r=>r.id===id);
 const allCats=()=>{const s=new Set();recipes.forEach(r=>(r.categories||[]).forEach(c=>s.add(c)));return [...s].sort((a,b)=>a.localeCompare(b,'fr'))};
 const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
@@ -112,12 +114,12 @@ function renderList(){
     .sort((a,b)=>String(a.titre).localeCompare(String(b.titre),'fr'));
   // Pendant une recherche, on ne garde que les catégories des recettes trouvées.
   const cats=q?allCats().filter(c=>c===cat||recipes.some(r=>(r.categories||[]).includes(c)&&norm([r.titre,(r.categories||[]).join(' '),(r.ingredients||[]).join(' ')].join(' ')).includes(q))):allCats();
-  const cols=+localStorage.getItem('recettes-colonnes')||0;
+  const cols=nCols();
   app.innerHTML=`<section class="hero"><div class="wrap"><p>${recipes.length} recette${recipes.length>1?'s':''} de la famille</p>
   <div class="sbox"><input class="search" id="q" type="search" placeholder="Chercher une recette ou un ingrédient…" value="${esc(filter)}" aria-label="Chercher"><button type="button" id="qx" class="qx" aria-label="Effacer la recherche" ${filter?'':'hidden'}>×</button></div></div></section>
   <div class="wrap"><div class="chips">${['',...cats].map(c=>`<button type="button" class="chip" data-c="${esc(c)}" aria-pressed="${c===cat}">${c?esc(c):'Toutes'}</button>`).join('')}</div>
   ${errMsg?`<div class="msg">${esc(errMsg)}</div>`:''}
-  ${!loaded?'<p class="empty">Chargement des recettes…</p>':list.length?`<div class="grid${cols?' cols':''}" ${cols?`style="--cols:${cols}"`:''}>${list.map(card).join('')}</div>`:`<p class="empty">${recipes.length?'Aucune recette ne correspond.':'Aucune recette pour l’instant. Touchez « Ajouter une recette » pour commencer, ou allez dans « Réglages » pour reprendre les recettes de l’ancienne version.'}</p>`}</div>`;
+  ${!loaded?'<p class="empty">Chargement des recettes…</p>':list.length?`<div class="grid cols" style="--cols:${cols}">${list.map(card).join('')}</div>`:`<p class="empty">${recipes.length?'Aucune recette ne correspond.':'Aucune recette pour l’instant. Touchez « Ajouter une recette » pour commencer, ou allez dans « Réglages » pour reprendre les recettes de l’ancienne version.'}</p>`}</div>`;
   const qi=$('#q');qi.oninput=()=>{filter=qi.value;const p=qi.selectionStart;renderList();showPhotos();const n=$('#q');n.focus();n.setSelectionRange(p,p)};
   $('#qx').onclick=()=>{filter='';renderList();showPhotos()};
   app.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{cat=b.dataset.c;renderList();showPhotos()});
@@ -126,7 +128,7 @@ function renderList(){
 function card(r){
   return `<button type="button" class="rc" data-id="${esc(r.id)}">${(r.photo||okUrl(r.image))?cover(r,'ph'):`<div class="noph">${esc(String(r.titre||'?').charAt(0).toUpperCase())}</div>`}
   <div class="tx"><h3>${esc(r.titre)}</h3><div class="meta">${esc(timeTxt(r))}</div>
-  <div class="tags">${(r.categories||[]).map(c=>`<span class="tag">${esc(c)}</span>`).join('')}</div></div></button>`;
+</div></button>`;
 }
 function ingList(r,prefix){
   return (r.ingredients||[]).map((t,i)=>/:\s*$/.test(t)?`<li class="grp">${esc(t.replace(/:\s*$/,''))}</li>`:`<li><label><input type="checkbox" id="${prefix}${i}"><span>${esc(t)}</span></label></li>`).join('');
@@ -361,7 +363,7 @@ function renderSettings(){
   <div class="bar"><button type="button" class="ghost" id="back">← Toutes les recettes</button></div>
   <h2>Réglages</h2><div id="msg"></div>
   <section><h3>Tuiles par ligne sur cet appareil</h3><p>Choisissez combien de recettes s’affichent côte à côte. Chaque appareil garde son propre choix.</p>
-  <div class="chips" id="cols">${[0,1,2,3,4,5].map(n=>`<button type="button" class="chip" data-n="${n}" aria-pressed="${n===(+localStorage.getItem('recettes-colonnes')||0)}">${n||'Automatique'}</button>`).join('')}</div></section>
+  <div class="chips" id="cols">${[1,2,3,4].map(n=>`<button type="button" class="chip" data-n="${n}" aria-pressed="${n===nCols()}">${n}</button>`).join('')}</div></section>
   <section><h3>Installer sur cet appareil</h3>
   ${installed?'<p>L’application est déjà installée ici.</p>':installEvt?'<p>Ajoute l’icône « Recettes » sur cet appareil.</p><div class="bar"><button type="button" class="pri" id="inst">Installer l’application</button></div>':ios?'<p>Sur iPad ou iPhone, dans Safari : touchez le bouton <b>Partager</b> (le carré avec une flèche), puis <b>Sur l’écran d’accueil</b>.</p>':'<p>Sur Android, dans Chrome : menu <b>⋮</b>, puis <b>Installer l’application</b> ou <b>Ajouter à l’écran d’accueil</b>.<br>Sur ordinateur, dans Chrome ou Edge : l’icône d’installation à droite de la barre d’adresse.</p>'}</section>
   <section><h3>Recettes préparées par Claude</h3><p>Ajoute les recettes que vous avez envoyées à Claude (photos, liens). Celles déjà présentes ne sont pas dupliquées.</p>
