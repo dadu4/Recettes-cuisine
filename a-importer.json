@@ -1216,5 +1216,48 @@
   "maj": 1797251700819,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "poulet-creme-poivron-riz",
+  "titre": "Poulet à la crème de poivron sur lit de riz (Monsieur Cuisine)",
+  "portions": "4",
+  "prep": "15 min",
+  "cuisson": "env. 20 min",
+  "categories": [
+   "Plats"
+  ],
+  "ingredients": [
+   "15 brins de persil",
+   "80 g d'oignon",
+   "10 g de beurre",
+   "450 g de poivrons rouges",
+   "1 kg de blancs de poulet",
+   "3 c. à café de paprika doux",
+   "½ c. à café de sel",
+   "¼ c. à café de poivre",
+   "300 g de riz long grain (cuisson 15 min)",
+   "1 litre de bouillon de légumes très chaud",
+   "20 g de fécule (Maïzena)",
+   "200 g de crème liquide",
+   "50 g d'ajvar",
+   "20 g de concentré de tomates"
+  ],
+  "etapes": [
+   "Hacher le persil 8 s / vitesse 6, le réserver et rincer le bol.",
+   "Mettre l'oignon coupé en deux, hacher Turbo 1 s, racler. Ajouter le beurre et faire revenir sans gobelet : Saisir / 2 min / 110 °C.",
+   "Couper les poivrons en fines lanières (0,5 cm) et le poulet en lamelles de 1,5 cm.",
+   "Mélanger le poulet avec 2 c. à café de paprika, le sel et le poivre, puis le répartir avec les poivrons dans les deux paniers vapeur.",
+   "Mettre le panier de cuisson avec le riz dans le bol, verser le bouillon très chaud. Poser les paniers vapeur, couvrir et cuire : Cuisson vapeur / 10 min.",
+   "Mettre de côté les paniers vapeur fermés et le panier de cuisson.",
+   "Délayer la fécule dans 2 c. à soupe d'eau froide, la mettre dans le bol avec la crème, l'ajvar, le concentré de tomates et 1 c. à café de paprika. Cuire sans gobelet 5 min / vitesse 3 / 130 °C. Saler, poivrer, puis mélanger 10 s / vitesse 3.",
+   "Servir le riz, le poulet et les poivrons avec la crème de poivron, parsemé de persil."
+  ],
+  "source": "https://www.monsieur-cuisine.com/fr/recipe/poulet-a-la-creme-de-poivron-sur-lit-de-riz-2",
+  "image": "https://mc-web-content-cdn.tecpal.com/wp-content/uploads/2021/11/16161135/25991rezeptfoto.jpg",
+  "notes": "Recette pour le robot Monsieur Cuisine. D'après les avis : choisir « préchauffer » au moment de la cuisson vapeur, sinon riz et poulet peuvent manquer de cuisson. Certains trouvent la sauce un peu liquide.",
+  "cree": 1797251745342,
+  "maj": 1797251745342,
+  "photo": "",
+  "galerie": []
  }
 ]
