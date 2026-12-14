@@ -1370,5 +1370,52 @@
   "maj": 1797251914125,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "niku-udon",
+  "titre": "Niku udon (soupe de nouilles au bœuf)",
+  "portions": "2",
+  "prep": "10 min",
+  "cuisson": "15 min",
+  "categories": [
+   "Plats",
+   "Pâtes",
+   "Rapide"
+  ],
+  "ingredients": [
+   "2 portions de nouilles udon précuites",
+   "Bœuf et marinade :",
+   "200 g de bœuf en fines tranches",
+   "3 gousses d'ail en tranches",
+   "4 c. à soupe de sauce soja light",
+   "2 c. à soupe de mirin",
+   "2 c. à soupe de sucre",
+   "1 c. à café de maïzena",
+   "Bouillon :",
+   "500 ml d'eau",
+   "1 c. à café de dashi en poudre",
+   "1 c. à soupe de sauce soja light",
+   "1 c. à soupe de mirin",
+   "1 c. à café d'huile de sésame",
+   "Pour servir :",
+   "Jeunes oignons en tranches",
+   "Narutomaki en tranches"
+  ],
+  "etapes": [
+   "Faire mariner le bœuf 10 min avec la sauce soja, le mirin, le sucre et la maïzena.",
+   "Dans un wok chaud à feu moyen-vif avec un fond d'huile, faire sauter l'ail 1 min.",
+   "Ajouter le bœuf et le faire sauter jusqu'à ce qu'il soit cuit. Réserver.",
+   "Dans une casserole, mettre l'eau et les ingrédients du bouillon, puis porter à ébullition à feu moyen.",
+   "Ajouter les udon et les cuire selon le paquet, puis retirer du feu.",
+   "Répartir les nouilles et le bouillon dans des bols et poser le bœuf dessus.",
+   "Parsemer de jeunes oignons et de quelques tranches de narutomaki."
+  ],
+  "source": "https://marcwiner.com/niku-udon/",
+  "image": "https://marcwiner.com/wp-content/uploads/2024/07/Niku-udon-en-tete.jpg",
+  "notes": "",
+  "cree": 1797251949619,
+  "maj": 1797251949619,
+  "photo": "",
+  "galerie": []
  }
 ]
