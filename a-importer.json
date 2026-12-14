@@ -1102,5 +1102,43 @@
   "maj": 1797251612248,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "papet-vaudois",
+  "titre": "Papet vaudois",
+  "portions": "4",
+  "prep": "35 min",
+  "cuisson": "35 min",
+  "categories": [
+   "Plats"
+  ],
+  "ingredients": [
+   "2 saucisses aux choux",
+   "1 saucisson vaudois (facultatif)",
+   "2 oignons finement hachés",
+   "Beurre",
+   "1 kg de poireau en morceaux de 3 cm",
+   "2,5 dl de vin blanc",
+   "2,5 dl de bouillon",
+   "500 g de pommes de terre en gros dés",
+   "1 dl de crème",
+   "1 c. à soupe de vinaigre blanc",
+   "Sel, poivre, noix de muscade"
+  ],
+  "etapes": [
+   "Cuire le saucisson et les saucisses aux choux 30 à 40 min dans l'eau frémissante (on peut les piquer d'un ou deux cure-dents), puis réserver.",
+   "Faire revenir les oignons dans le beurre, ajouter le poireau et le faire revenir aussi.",
+   "Mouiller avec le vin et le bouillon, et cuire environ 15 min.",
+   "Ajouter les pommes de terre et laisser mijoter environ 20 min.",
+   "Incorporer la crème et le vinaigre, puis rectifier l'assaisonnement.",
+   "Servir sur des assiettes chaudes, garni des saucisses et du saucisson coupés en tranches."
+  ],
+  "source": "https://www.swissmilk.ch/fr/recettes-idees/recettes/LM199905_29_MEN905B028A/papet-vaudois/",
+  "image": "https://res.cloudinary.com/swissmilk/image/fetch/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/https://api.swissmilk.ch/wp-content/uploads/2021/09/LM199905_29_MEN905B028A_Papet-vaudois-scaled.jpg",
+  "notes": "",
+  "cree": 1797251632546,
+  "maj": 1797251632546,
+  "photo": "",
+  "galerie": []
  }
 ]
