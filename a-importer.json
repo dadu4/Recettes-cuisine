@@ -1844,7 +1844,7 @@
    "Gâteaux"
   ],
   "ingredients": [
-   "La « farce neutre » de courge",
+   "Courge cuite et mixée, sans assaisonnement (quantité libre)",
    "2 œufs",
    "Un peu de crème",
    "Un peu de cannelle",
@@ -1852,12 +1852,13 @@
    "Un peu de poudre d'amandes"
   ],
   "etapes": [
-   "À partir de la farce neutre, ajouter les œufs, la crème, la cannelle, le sucre et la poudre d'amandes, puis bien mélanger."
+   "Cuire des morceaux de courge, puis les mixer sans rien ajouter.",
+   "Ajouter les œufs, la crème, la cannelle, le sucre et la poudre d'amandes, puis bien mélanger."
   ],
   "source": "Note (capture d'écran)",
-  "notes": "À compléter : ce qu'est la « farce neutre » (quantité de courge, préparation), et la cuisson (moule, température, durée).",
+  "notes": "La quantité de courge n'a pas d'importance. À compléter : la cuisson (moule, température, durée).",
   "cree": 1797252696939,
-  "maj": 1797252696939,
+  "maj": 1797252770876,
   "photo": "",
   "galerie": []
  }
