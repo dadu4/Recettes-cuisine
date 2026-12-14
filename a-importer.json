@@ -1572,5 +1572,40 @@
   "maj": 1797252173149,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "salade-pates-crispy",
+  "titre": "Salade de pâtes ultra crispy",
+  "portions": "4",
+  "prep": "15 min",
+  "cuisson": "15 min",
+  "categories": [
+   "Plats",
+   "Pâtes"
+  ],
+  "ingredients": [
+   "300 g de pâtes cuites",
+   "1 filet d'huile d'olive",
+   "100 g de parmesan râpé",
+   "200 g de tomates",
+   "½ concombre",
+   "1 avocat",
+   "2 bonnes c. à soupe de mélange de graines et de noix",
+   "4 tranches de jambon blanc"
+  ],
+  "etapes": [
+   "Préchauffer le four à 180 °C.",
+   "Mettre les pâtes déjà cuites dans un plat, ajouter un filet d'huile d'olive et le parmesan, et bien mélanger pour les enrober.",
+   "Enfourner 15 min, jusqu'à ce qu'elles soient bien dorées et croustillantes.",
+   "Pendant ce temps, couper les tomates, éplucher le concombre et le couper en fines lamelles, couper l'avocat en petits dés. Tout mettre dans un grand saladier.",
+   "Ajouter le mélange de graines et de noix, puis le jambon coupé en petits morceaux.",
+   "Ajouter les pâtes croustillantes encore tièdes par-dessus, mélanger et servir."
+  ],
+  "source": "Instagram (capture d'écran)",
+  "notes": "",
+  "cree": 1797252197784,
+  "maj": 1797252197784,
+  "photo": "",
+  "galerie": []
  }
 ]
