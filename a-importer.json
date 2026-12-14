@@ -1314,5 +1314,31 @@
   "maj": 1797251769649,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "samoussas",
+  "titre": "Samoussas",
+  "portions": "",
+  "prep": "",
+  "cuisson": "",
+  "categories": [
+   "Apéro",
+   "Entrées"
+  ],
+  "ingredients": [
+   "Viande hachée",
+   "Carottes râpées",
+   "Maïs",
+   "Petits pois",
+   "Sel, poivre, curry",
+   "Feuilles de brick (pour plier les samoussas)"
+  ],
+  "etapes": [],
+  "source": "Note (capture d'écran)",
+  "notes": "La note ne donne que la farce. Les feuilles de brick sont un ajout de Claude, et les étapes sont à compléter avec « Modifier ».",
+  "cree": 1797251791419,
+  "maj": 1797251791419,
+  "photo": "",
+  "galerie": []
  }
 ]
