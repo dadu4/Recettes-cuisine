@@ -2058,8 +2058,8 @@
   "id": "frites-butternut",
   "titre": "Frites de courge butternut",
   "portions": "",
-  "prep": "",
-  "cuisson": "",
+  "prep": "20 min",
+  "cuisson": "25-35 min",
   "categories": [
    "Végétarien",
    "Apéro"
@@ -2081,11 +2081,19 @@
    "Le jus d'un demi citron vert",
    "Ciboulette fraîche"
   ],
-  "etapes": [],
+  "etapes": [
+   "Couper la butternut en deux, retirer les graines puis l'éplucher.",
+   "La couper en frites assez épaisses (comme des potatoes).",
+   "Dans un grand bol, mélanger l'huile d'olive, le sel, le paprika fumé, l'origan et la poudre d'oignon. Ajouter les frites et bien les enrober.",
+   "Mettre le parmesan dans un autre bol et y tremper chaque frite pour bien couvrir les deux faces.",
+   "Disposer sur une plaque avec du papier cuisson et cuire 20 à 30 min à 200 °C. Après 20 min, retourner les frites, ajouter un peu de fromage si on veut et remettre 3-4 min au four pour dorer.",
+   "Sauce : mélanger le yaourt grec, la mayonnaise, le paprika fumé, la poudre d'oignon, le sel, le jus de citron vert et la ciboulette. Goûter et ajuster.",
+   "Servir bien chaud et croustillant."
+  ],
   "source": "Capture d'écran",
-  "notes": "Étapes à compléter.",
+  "notes": "",
   "cree": 1797253229052,
-  "maj": 1797253229052,
+  "maj": 1797253240822,
   "photo": "",
   "galerie": []
  }
