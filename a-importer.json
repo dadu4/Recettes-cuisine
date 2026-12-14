@@ -526,5 +526,37 @@
   "maj": 1797250330287,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "saucisse-sauce-brune-oignons",
+  "titre": "Saucisse à rôtir, sauce brune aux oignons",
+  "portions": "",
+  "prep": "",
+  "cuisson": "",
+  "categories": [
+   "Plats",
+   "Sauces"
+  ],
+  "ingredients": [
+   "Saucisses à rôtir / de veau",
+   "2 oignons coupés en lamelles",
+   "Un peu de vin blanc",
+   "Un peu d'eau et de bouillon de bœuf",
+   "2 c. à café de farine mélangées à un peu d'eau froide"
+  ],
+  "etapes": [
+   "Cuire et griller les saucisses.",
+   "Ajouter les oignons en lamelles et les faire caraméliser.",
+   "Dès que la saucisse est cuite, la couper en petits morceaux.",
+   "Déglacer avec un peu de vin blanc et laisser s'évaporer.",
+   "Verser un peu d'eau et de bouillon de bœuf.",
+   "Ajouter le mélange farine et eau froide pour épaissir la sauce."
+  ],
+  "source": "Note (capture d'écran)",
+  "notes": "",
+  "cree": 1797250567392,
+  "maj": 1797250567392,
+  "photo": "",
+  "galerie": []
  }
 ]
