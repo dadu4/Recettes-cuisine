@@ -195,6 +195,21 @@ async function saveNotes(id,v){
   catch(e){if(s)s.textContent='Pas enregistré : '+errTxt(e)}
 }
 
+/* ---------- étapes dans le formulaire : une case numérotée par étape ---------- */
+function getSteps(keepEmpty){return [...document.querySelectorAll('#f_et textarea')].map(t=>t.value.trim()).filter(v=>keepEmpty||v)}
+function setSteps(list){
+  const ol=$('#f_et');if(!list.length)list=[''];
+  ol.innerHTML=list.map((t,i)=>`<li><span class="n">${i+1}</span><textarea rows="2" aria-label="Étape ${i+1}">${esc(t)}</textarea>
+  <span class="sb"><button type="button" data-a="up" aria-label="Monter" ${i?'':'disabled'}>↑</button><button type="button" data-a="down" aria-label="Descendre" ${i<list.length-1?'':'disabled'}>↓</button><button type="button" data-a="del" aria-label="Supprimer l’étape">✕</button></span></li>`).join('');
+  const grow=t=>{t.style.height='auto';t.style.height=t.scrollHeight+2+'px'};
+  ol.querySelectorAll('textarea').forEach(t=>{grow(t);t.oninput=()=>grow(t)});
+  ol.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+    const all=getSteps(true),i=[...ol.children].indexOf(b.closest('li'));
+    if(b.dataset.a==='del')all.splice(i,1);
+    else{const j=b.dataset.a==='up'?i-1:i+1;[all[i],all[j]]=[all[j],all[i]]}
+    setSteps(all);
+  });
+}
 /* ---------- mode cuisine ---------- */
 function renderCook(r){
   const st=r.etapes||[];cookIdx=Math.max(0,Math.min(cookIdx,st.length-1));
@@ -202,6 +217,8 @@ function renderCook(r){
   <div class="body"><div class="side"><h3>Ingrédients</h3><ul class="ing">${ingList(r,'c')}</ul></div>
   <div class="main"><div class="num">Étape ${cookIdx+1} sur ${st.length}</div>${cookIdx>0?`<button type="button" class="ghost" id="gp"><b>Étape ${cookIdx}</b> ${esc(st[cookIdx-1])}</button>`:''}
   <p class="big">${esc(st[cookIdx]||'Aucune étape.')}</p>
+  <div class="tm">${durations(st[cookIdx]).map(m=>`<button type="button" data-m="${m}">⏱ Minuteur ${fmtMin(m)}</button>`).join('')}<button type="button" id="tmo">⏱ ${durations(st[cookIdx]).length?'Autre durée':'Minuteur'}</button>
+  <span id="tmf" hidden><input id="tmn" type="number" inputmode="numeric" min="1" max="600" value="10" aria-label="Minutes"> min <button type="button" class="pri" id="tmg">Lancer</button></span></div>
   ${cookIdx<st.length-1?`<button type="button" class="ghost" id="gn"><b>Étape ${cookIdx+2}</b> ${esc(st[cookIdx+1])}</button>`:''}
   <div class="nav"><button type="button" id="prev" ${cookIdx?'':'disabled'}>← Précédente</button><button type="button" class="pri" id="next">${cookIdx<st.length-1?'Suivante →':'Terminé'}</button></div></div></div></div>`;
   $('#close').onclick=()=>location.hash='r-'+r.id;
@@ -209,7 +226,34 @@ function renderCook(r){
   if($('#gp'))$('#gp').onclick=()=>$('#prev').click();
   if($('#gn'))$('#gn').onclick=()=>$('#next').click();
   $('#next').onclick=()=>{if(cookIdx<st.length-1){cookIdx++;renderCook(r)}else location.hash='r-'+r.id};
+  app.querySelectorAll('.tm [data-m]').forEach(b=>b.onclick=()=>startTimer(+b.dataset.m,r.titre));
+  $('#tmo').onclick=()=>{$('#tmf').hidden=false;$('#tmo').hidden=true;$('#tmn').focus();$('#tmn').select()};
+  $('#tmg').onclick=()=>{const m=parseFloat($('#tmn').value);if(m>0)startTimer(m,r.titre)};
   keepAwake();
+}
+/* ---------- minuteur ---------- */
+// Trouve les durées écrites dans une étape : « 20 min », « 8-12 min », « 20 à 30 minutes », « 1 h 30 », « 2 heures ».
+function durations(t){
+  const out=[];t=String(t||'');let m;
+  const re=/(\d+(?:[.,]\d+)?)\s*(?:(?:à|-|–|ou)\s*\d+(?:[.,]\d+)?\s*)?(min(?:ute)?s?|h(?:eures?)?)\b\s*(\d{1,2})?/gi;
+  while((m=re.exec(t))){let v=parseFloat(m[1].replace(',','.'));if(/^h/i.test(m[2]))v=v*60+(m[3]?+m[3]:0);if(v>0&&v<=600&&!out.includes(v))out.push(v)}
+  return out.slice(0,3);
+}
+const fmtMin=m=>m>=60?Math.floor(m/60)+' h'+(m%60?' '+String(Math.round(m%60)).padStart(2,'0'):''):m+' min';
+let tEnd=0,tLabel='',tTick=null,tAudio=null,tBeep=null;
+function startTimer(min,label){
+  try{tAudio=tAudio||new (window.AudioContext||window.webkitAudioContext)();tAudio.resume()}catch(e){}
+  stopTimer();tEnd=Date.now()+min*60000;tLabel=label||'';tTick=setInterval(drawTimer,500);drawTimer();
+}
+function stopTimer(){clearInterval(tTick);clearInterval(tBeep);tTick=tBeep=null;tEnd=0;const b=$('#timer');if(b)b.remove()}
+function beep(){try{const o=tAudio.createOscillator(),g=tAudio.createGain();o.frequency.value=880;o.connect(g);g.connect(tAudio.destination);g.gain.setValueAtTime(.4,tAudio.currentTime);g.gain.exponentialRampToValueAtTime(.001,tAudio.currentTime+.6);o.start();o.stop(tAudio.currentTime+.6)}catch(e){}try{navigator.vibrate&&navigator.vibrate(400)}catch(e){}}
+function drawTimer(){
+  let b=$('#timer');
+  if(!b){b=document.createElement('div');b.id='timer';b.innerHTML='<span class="tl"></span><span class="tv"></span><button type="button">Arrêter</button>';document.body.appendChild(b);b.querySelector('button').onclick=stopTimer}
+  const left=Math.max(0,Math.ceil((tEnd-Date.now())/1000));
+  b.querySelector('.tl').textContent='⏱ '+tLabel;
+  b.querySelector('.tv').textContent=left?(left>=3600?Math.floor(left/3600)+':':'')+String(Math.floor(left%3600/60)).padStart(left>=3600?2:1,'0')+':'+String(left%60).padStart(2,'0'):'C’est prêt !';
+  if(!left&&!tBeep){b.classList.add('ring');beep();tBeep=setInterval(beep,1200)}
 }
 async function keepAwake(){try{if(!wake&&navigator.wakeLock)wake=await navigator.wakeLock.request('screen')}catch(e){}}
 function stopWake(){try{wake&&wake.release()}catch(e){}wake=null}
@@ -237,13 +281,16 @@ function renderForm(r){
   <label for="f_cats">Catégories <span class="small">(séparées par des virgules)</span></label><input id="f_cats" value="${esc((e.categories||[]).join(', '))}">
   <div class="chips" id="presets">${[...new Set([...PRESETS,...allCats()])].map(c=>`<button type="button" class="chip" data-c="${esc(c)}">${esc(c)}</button>`).join('')}</div>
   <label for="f_ing">Ingrédients <span class="small">(un par ligne ; une ligne finissant par « : » fait un sous-titre)</span></label><textarea id="f_ing" rows="8">${esc((e.ingredients||[]).join('\n'))}</textarea>
-  <label for="f_et">Étapes <span class="small">(une par ligne)</span></label><textarea id="f_et" rows="10">${esc((e.etapes||[]).join('\n'))}</textarea>
+  <label>Étapes</label><ol class="esteps" id="f_et"></ol>
+  <button type="button" id="addStep">+ Ajouter une étape</button>
   <label for="f_src">Source <span class="small">(lien du site, livre, « Mamie »…)</span></label><input id="f_src" value="${esc(e.source||'')}">
   <label for="f_photo">Photo du plat</label>${cover(e,'cover','style="max-height:200px;margin-bottom:8px"')}<input type="file" id="f_photo" accept="image/*">
   <label for="f_img">Ou lien d’une image <span class="small">(clic droit / appui long sur l’image du site › « Copier l’adresse de l’image »)</span></label><input id="f_img" value="${esc(e.image||'')}" placeholder="https://…">
   <label for="f_notes">Nos notes</label><textarea id="f_notes">${esc(e.notes||'')}</textarea>
   <div class="bar"><button type="button" class="pri" id="save">Enregistrer</button><span class="sp"></span>${r?'<button type="button" id="del" class="danger">Supprimer la recette</button>':''}</div></div>`;
   $('#cancel').onclick=()=>history.back();
+  setSteps(e.etapes||[]);
+  $('#addStep').onclick=()=>{setSteps([...getSteps(true),'']);const t=[...document.querySelectorAll('#f_et textarea')].pop();t.focus()};
   const cats=$('#f_cats');
   $('#presets').onclick=ev=>{const c=ev.target.closest('.chip')?.dataset.c;if(!c)return;const l=cats.value.split(',').map(s=>s.trim()).filter(Boolean);if(!l.includes(c))l.push(c);cats.value=l.join(', ')};
   $('#save').onclick=save;
@@ -271,7 +318,7 @@ function fillFromText(t){
     if(/^(preparation|etapes?|instructions?|deroulement|realisation|recette)\b/.test(n)&&n.length<40){mode='st';continue}
     if(mode==='head')head.push(l);else if(mode==='ing')ing.push(/:\s*$/.test(l)?l:clean(l));else st.push(clean(l));
   }
-  if(!ing.length&&!st.length){say('Je n’ai pas trouvé les mots « Ingrédients » et « Préparation » dans le texte. Le texte a été mis dans les étapes : déplacez les lignes si besoin.');$('#f_et').value=lines.join('\n');return}
+  if(!ing.length&&!st.length){say('Je n’ai pas trouvé les mots « Ingrédients » et « Préparation » dans le texte. Le texte a été mis dans les étapes, à corriger si besoin.');setSteps(lines);return}
   const set=(id,v)=>{if(v&&!$(id).value)$(id).value=v};
   set('#f_titre',head[0]);
   const all=lines.join(' ');
@@ -280,7 +327,7 @@ function fillFromText(t){
   set('#f_prep',pick(/pr[ée]paration\s*:?\s*(\d+\s*(?:min|h)[^\s,]*)/i));
   set('#f_cuisson',pick(/cuisson\s*:?\s*(\d+\s*(?:min|h)[^\s,]*)/i));
   if(ing.length)$('#f_ing').value=ing.filter(Boolean).join('\n');
-  if(st.length)$('#f_et').value=st.filter(Boolean).join('\n');
+  if(st.length)setSteps(st.filter(Boolean));
   say('C’est rangé. Relisez, corrigez si besoin, puis touchez « Enregistrer ».');
 }
 function say(t){const m=$('#msg');if(m)m.innerHTML=t?`<div class="msg">${esc(t)}</div>`:''}
@@ -290,7 +337,7 @@ async function save(){
   const lines=v=>v.split('\n').map(s=>s.trim()).filter(Boolean);
   const e=editing,b=$('#save');
   const d={titre:$('#f_titre').value.trim(),portions:$('#f_portions').value.trim(),prep:$('#f_prep').value.trim(),cuisson:$('#f_cuisson').value.trim(),
-    categories:[...new Set($('#f_cats').value.split(',').map(s=>s.trim()).filter(Boolean))],ingredients:lines($('#f_ing').value),etapes:lines($('#f_et').value),
+    categories:[...new Set($('#f_cats').value.split(',').map(s=>s.trim()).filter(Boolean))],ingredients:lines($('#f_ing').value),etapes:getSteps(),
     source:$('#f_src').value.trim(),notes:$('#f_notes').value,photo:e.photo||'',image:okUrl($('#f_img').value.trim())?$('#f_img').value.trim():'',maj:Date.now()};
   if(!d.titre){say('Donnez un titre à la recette.');return}
   b.disabled=true;
@@ -315,8 +362,6 @@ function renderSettings(){
   ${installed?'<p>L’application est déjà installée ici.</p>':installEvt?'<p>Ajoute l’icône « Recettes » sur cet appareil.</p><div class="bar"><button type="button" class="pri" id="inst">Installer l’application</button></div>':ios?'<p>Sur iPad ou iPhone, dans Safari : touchez le bouton <b>Partager</b> (le carré avec une flèche), puis <b>Sur l’écran d’accueil</b>.</p>':'<p>Sur Android, dans Chrome : menu <b>⋮</b>, puis <b>Installer l’application</b> ou <b>Ajouter à l’écran d’accueil</b>.<br>Sur ordinateur, dans Chrome ou Edge : l’icône d’installation à droite de la barre d’adresse.</p>'}</section>
   <section><h3>Recettes préparées par Claude</h3><p>Ajoute les recettes que vous avez envoyées à Claude (photos, liens). Celles déjà présentes ne sont pas dupliquées.</p>
   <div class="bar"><button type="button" class="pri" id="claude">Recevoir les nouvelles recettes</button></div></section>
-  <section><h3>Recettes de l’ancienne version</h3><p>Ajoute les 5 recettes créées dans la première version. Celles déjà présentes ne sont pas dupliquées.</p>
-  <div class="bar"><button type="button" id="old">Reprendre les anciennes recettes</button></div></section>
   <section><h3>Copie de sécurité</h3><p>Télécharge toutes les recettes et les notes dans un fichier à garder (les photos restent en ligne). Le même bouton « Importer » permet de les remettre.</p>
   <div class="bar"><button type="button" id="exp">Télécharger une copie</button><button type="button" id="imp">Importer un fichier</button><input type="file" id="impFile" accept=".json,application/json" hidden></div></section>
   ${C.motDePasse===false?'':`<section><h3>Cet appareil</h3><p>Pour retirer l’accès à cet appareil (par exemple un appareil prêté).</p>
@@ -330,7 +375,6 @@ function renderSettings(){
     let n=0;for(const [id,u] of Object.entries(imgs)){const r=byId(id);if(r&&!r.image&&!r.photo&&okUrl(u)){await patch(id,()=>({image:u}));n++}}
     say(added+(n?` ${n} image${n>1?'s':''} ajoutée${n>1?'s':''}.`:''));
   }catch(e){say('Impossible : '+errTxt(e))}};
-  $('#old').onclick=async()=>{try{const list=await (await fetch('recettes-existantes.json')).json();await importList(list)}catch(e){say('Impossible : '+errTxt(e))}};
   $('#exp').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(recipes,null,1)],{type:'application/json'}));a.download='recettes-'+new Date().toISOString().slice(0,10)+'.json';a.click()};
   $('#imp').onclick=()=>$('#impFile').click();
   $('#impFile').onchange=async ev=>{const f=ev.target.files[0];ev.target.value='';if(!f)return;try{await importList(JSON.parse(await f.text()))}catch(e){say('Ce fichier n’a pas pu être lu : '+errTxt(e))}};
@@ -378,6 +422,7 @@ async function start(){
 function refresh(){
   const h=location.hash;
   if(h===''||h==='#accueil'){if(document.activeElement?.id!=='q'){renderList();showPhotos()}}
+  else if(h.startsWith('#cuisine-')&&!document.querySelector('.cook'))route();
   else if(h.startsWith('#r-')){const r=byId(h.slice(3));if(!r)return route();const ta=$('#notes');if(ta&&document.activeElement!==ta&&ta.value!==(r.notes||''))ta.value=r.notes||'';if(!document.querySelector('.lb'))renderGal(r)}
 }
 window.addEventListener('online',async()=>{if(started){try{await loadAll();$('#offline').hidden=true;refresh()}catch(e){}}});
@@ -386,7 +431,19 @@ window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=
 $('#addBtn').onclick=()=>location.hash='ajouter';
 $('#setBtn').onclick=()=>location.hash='reglages';
 window.addEventListener('hashchange',route);
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+// Nouvelle version de l'application : elle s'installe toute seule, puis la page se recharge (sauf pendant une saisie).
+if('serviceWorker' in navigator){
+  const busy=()=>/^#(ajouter|modifier|cuisine)/.test(location.hash)||tEnd>0||/^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName||'');
+  let pending=false;
+  navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(reg=>{
+    const check=()=>reg.update().catch(()=>{});
+    document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')check()});
+    setInterval(check,30*60000);
+  }).catch(()=>{});
+  const had=!!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!had)return;if(busy())pending=true;else location.reload()});
+  window.addEventListener('hashchange',()=>{if(pending&&!busy())location.reload()});
+}
 
 (async()=>{
   if(!sb)return renderNotReady();
