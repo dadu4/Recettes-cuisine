@@ -448,7 +448,9 @@ function renderSettings(){
   $('#back').onclick=()=>location.hash='accueil';
   app.querySelectorAll('.cols .chip').forEach(b=>b.onclick=()=>{const g=b.parentNode;localStorage.setItem(g.dataset.o==='h'?'recettes-colonnes-h':'recettes-colonnes',b.dataset.n);g.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b))});
   if($('#inst'))$('#inst').onclick=async()=>{installEvt.prompt();await installEvt.userChoice;installEvt=null;renderSettings()};
-  $('#claude').onclick=async()=>{try{
+  // Le bandeau de résultat s'affiche juste sous le bouton qu'on vient de toucher.
+  const msgUnder=b=>{const m=$('#msg');b.closest('.bar').after(m);m.innerHTML=''};
+  $('#claude').onclick=async()=>{msgUnder($('#claude'));try{
     const get=f=>fetch(f+'?'+Date.now(),{cache:'no-store'}).then(r=>r.json());
     const [list,imgs]=await Promise.all([get('a-importer.json'),get('images.json').catch(()=>({}))]);
     await importList(list);const added=$('#msg').textContent;
@@ -457,7 +459,7 @@ function renderSettings(){
   }catch(e){say('Impossible : '+errTxt(e))}};
   $('#exp').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(recipes,null,1)],{type:'application/json'}));a.download='recettes-'+new Date().toISOString().slice(0,10)+'.json';a.click()};
   $('#imp').onclick=()=>$('#impFile').click();
-  $('#impFile').onchange=async ev=>{const f=ev.target.files[0];ev.target.value='';if(!f)return;try{await importList(JSON.parse(await f.text()))}catch(e){say('Ce fichier n’a pas pu être lu : '+errTxt(e))}};
+  $('#impFile').onchange=async ev=>{const f=ev.target.files[0];ev.target.value='';if(!f)return;msgUnder($('#imp'));try{await importList(JSON.parse(await f.text()))}catch(e){say('Ce fichier n’a pas pu être lu : '+errTxt(e))}};
   if($('#out'))$('#out').onclick=async()=>{await sb.auth.signOut().catch(()=>{});localStorage.removeItem(CACHE);location.hash='';location.reload()};
 }
 async function importList(list){
