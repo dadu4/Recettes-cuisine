@@ -1863,5 +1863,49 @@
   "maj": 1797252897985,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "udon-boeuf-ou-poulet",
+  "titre": "Udon de bœuf ou de poulet",
+  "portions": "2",
+  "prep": "10 min",
+  "cuisson": "20 min",
+  "categories": [
+   "Plats",
+   "Pâtes"
+  ],
+  "ingredients": [
+   "200 g de bœuf (ou de poulet) en lamelles",
+   "200 g de nouilles udon précuites",
+   "1 oignon en tranches",
+   "3 gousses d'ail émincées",
+   "4 feuilles de chou chinois en lamelles (blancs séparés des verts)",
+   "2 tiges d'oignon vert en tronçons de 1 cm",
+   "Sauce :",
+   "2,5 c. à soupe de sauce soja foncée (dont 1 pour la marinade)",
+   "2 c. à soupe de sauce d'huître",
+   "1 c. à soupe de mirin",
+   "2 c. à café de cassonade",
+   "½ c. à café de vinaigre de riz",
+   "Huile"
+  ],
+  "etapes": [
+   "Faire mariner la viande 10 min dans 1 c. à soupe de sauce soja foncée.",
+   "Cuire les udon 2 min dans l'eau bouillante, puis les passer à l'eau froide.",
+   "Mélanger les ingrédients de la sauce dans un bol.",
+   "Dans une poêle ou un wok à feu vif avec un fond d'huile, faire sauter la viande 5 min, puis la réserver.",
+   "Faire revenir l'ail 2 min jusqu'à ce qu'il dore.",
+   "Ajouter l'oignon et les blancs de chou, et faire sauter 5 min.",
+   "Ajouter les verts du chou et l'oignon vert, faire sauter 2 min.",
+   "Remettre la viande, ajouter les nouilles et faire sauter 3 min.",
+   "Verser la sauce et laisser réduire environ 5 min en mélangeant."
+  ],
+  "source": "https://marcwiner.com/yaki-udon-au-boeuf/",
+  "image": "https://marcwiner.com/wp-content/uploads/2021/05/udon-au-boeuf-final-scaled.jpg",
+  "notes": "Marche aussi bien avec du poulet qu'avec du bœuf.",
+  "cree": 1797252952264,
+  "maj": 1797252952264,
+  "photo": "",
+  "galerie": []
  }
 ]
