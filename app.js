@@ -110,12 +110,14 @@ function renderList(){
   const q=norm(filter);
   const list=recipes.filter(r=>(!cat||(r.categories||[]).includes(cat))&&(!q||norm([r.titre,(r.categories||[]).join(' '),(r.ingredients||[]).join(' ')].join(' ')).includes(q)))
     .sort((a,b)=>String(a.titre).localeCompare(String(b.titre),'fr'));
-  const cats=allCats();
+  // Pendant une recherche, on ne garde que les catégories des recettes trouvées.
+  const cats=q?allCats().filter(c=>c===cat||recipes.some(r=>(r.categories||[]).includes(c)&&norm([r.titre,(r.categories||[]).join(' '),(r.ingredients||[]).join(' ')].join(' ')).includes(q))):allCats();
+  const cols=+localStorage.getItem('recettes-colonnes')||0;
   app.innerHTML=`<section class="hero"><div class="wrap"><p>${recipes.length} recette${recipes.length>1?'s':''} de la famille</p>
   <div class="sbox"><input class="search" id="q" type="search" placeholder="Chercher une recette ou un ingrédient…" value="${esc(filter)}" aria-label="Chercher"><button type="button" id="qx" class="qx" aria-label="Effacer la recherche" ${filter?'':'hidden'}>×</button></div></div></section>
   <div class="wrap"><div class="chips">${['',...cats].map(c=>`<button type="button" class="chip" data-c="${esc(c)}" aria-pressed="${c===cat}">${c?esc(c):'Toutes'}</button>`).join('')}</div>
   ${errMsg?`<div class="msg">${esc(errMsg)}</div>`:''}
-  ${!loaded?'<p class="empty">Chargement des recettes…</p>':list.length?`<div class="grid">${list.map(card).join('')}</div>`:`<p class="empty">${recipes.length?'Aucune recette ne correspond.':'Aucune recette pour l’instant. Touchez « Ajouter une recette » pour commencer, ou allez dans « Réglages » pour reprendre les recettes de l’ancienne version.'}</p>`}</div>`;
+  ${!loaded?'<p class="empty">Chargement des recettes…</p>':list.length?`<div class="grid${cols?' cols':''}" ${cols?`style="--cols:${cols}"`:''}>${list.map(card).join('')}</div>`:`<p class="empty">${recipes.length?'Aucune recette ne correspond.':'Aucune recette pour l’instant. Touchez « Ajouter une recette » pour commencer, ou allez dans « Réglages » pour reprendre les recettes de l’ancienne version.'}</p>`}</div>`;
   const qi=$('#q');qi.oninput=()=>{filter=qi.value;const p=qi.selectionStart;renderList();showPhotos();const n=$('#q');n.focus();n.setSelectionRange(p,p)};
   $('#qx').onclick=()=>{filter='';renderList();showPhotos()};
   app.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{cat=b.dataset.c;renderList();showPhotos()});
@@ -358,6 +360,8 @@ function renderSettings(){
   app.innerHTML=`<div class="wrap form set">
   <div class="bar"><button type="button" class="ghost" id="back">← Toutes les recettes</button></div>
   <h2>Réglages</h2><div id="msg"></div>
+  <section><h3>Tuiles par ligne sur cet appareil</h3><p>Choisissez combien de recettes s’affichent côte à côte. Chaque appareil garde son propre choix.</p>
+  <div class="chips" id="cols">${[0,1,2,3,4,5].map(n=>`<button type="button" class="chip" data-n="${n}" aria-pressed="${n===(+localStorage.getItem('recettes-colonnes')||0)}">${n||'Automatique'}</button>`).join('')}</div></section>
   <section><h3>Installer sur cet appareil</h3>
   ${installed?'<p>L’application est déjà installée ici.</p>':installEvt?'<p>Ajoute l’icône « Recettes » sur cet appareil.</p><div class="bar"><button type="button" class="pri" id="inst">Installer l’application</button></div>':ios?'<p>Sur iPad ou iPhone, dans Safari : touchez le bouton <b>Partager</b> (le carré avec une flèche), puis <b>Sur l’écran d’accueil</b>.</p>':'<p>Sur Android, dans Chrome : menu <b>⋮</b>, puis <b>Installer l’application</b> ou <b>Ajouter à l’écran d’accueil</b>.<br>Sur ordinateur, dans Chrome ou Edge : l’icône d’installation à droite de la barre d’adresse.</p>'}</section>
   <section><h3>Recettes préparées par Claude</h3><p>Ajoute les recettes que vous avez envoyées à Claude (photos, liens). Celles déjà présentes ne sont pas dupliquées.</p>
@@ -367,6 +371,7 @@ function renderSettings(){
   ${C.motDePasse===false?'':`<section><h3>Cet appareil</h3><p>Pour retirer l’accès à cet appareil (par exemple un appareil prêté).</p>
   <div class="bar"><button type="button" class="danger" id="out">Se déconnecter</button></div></section>`}</div>`;
   $('#back').onclick=()=>location.hash='accueil';
+  app.querySelectorAll('#cols .chip').forEach(b=>b.onclick=()=>{localStorage.setItem('recettes-colonnes',b.dataset.n);app.querySelectorAll('#cols .chip').forEach(x=>x.setAttribute('aria-pressed',x===b))});
   if($('#inst'))$('#inst').onclick=async()=>{installEvt.prompt();await installEvt.userChoice;installEvt=null;renderSettings()};
   $('#claude').onclick=async()=>{try{
     const get=f=>fetch(f+'?'+Date.now(),{cache:'no-store'}).then(r=>r.json());

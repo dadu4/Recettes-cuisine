@@ -40,7 +40,7 @@ header h1 a{color:inherit;text-decoration:none}
 header button{background:var(--sun);color:#1f1a16;border-color:var(--sun)}
 .hero{background:var(--red);color:var(--redink);padding:6px 0 26px}
 .hero p{margin:0 0 14px;opacity:.92}
-.search{background:#fff;color:#1f1a16;border:0;font-size:18px;padding:14px 16px}
+.search{background:#fff;color:#1f1a16;border:0;font-size:17px;padding:10px 14px}
 .sbox{position:relative}.sbox .search{padding-right:56px}
 .search::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
 .qx{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:44px;height:44px;min-height:0;padding:0;border:0;border-radius:99px;background:#eee6dc;color:#1f1a16;font-size:26px;line-height:1}
@@ -145,11 +145,29 @@ header button{background:var(--sun);color:#1f1a16;border-color:var(--sun)}
 .set p{margin:6px 0}
 .off{background:var(--ink);color:var(--bg);text-align:center;font-size:14px;padding:4px}
 header .gear{background:transparent;color:inherit;border-color:rgba(255,255,255,.5)}
+header .gear .ico{display:none}
+@media(max-width:700px){
+ header .wrap{padding-block:8px;flex-wrap:nowrap;gap:8px}
+ header h1{font-size:21px}
+ header .lbl{display:none}
+ header button{width:44px;height:44px;min-height:44px;padding:0;border-radius:99px;display:grid;place-items:center}
+ header .big{font-size:28px;line-height:1;font-weight:500}
+ header .gear .ico{display:block;font-size:24px;line-height:1}
+ .hero{padding:2px 0 14px}.hero p{margin-bottom:8px;font-size:14px}
+ .chips{margin:12px 0}
+}
+.grid.cols{grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:12px}
+.rc{container-type:inline-size}
+@container (max-width:230px){
+ .rc .tx{padding:8px 10px 10px}.rc h3{font-size:16px;margin-bottom:4px}
+ .rc .meta{font-size:12px}.rc .tag{font-size:11px;padding:1px 7px}.rc .noph{font-size:30px}
+}
+@container (max-width:150px){.rc .tags,.rc .meta{display:none}.rc h3{font-size:14px}}
 </style>
 </head>
 <body>
 <div id="offline" class="off" hidden>Hors connexion : vous voyez les recettes enregistrées sur cet appareil.</div>
-<header><div class="wrap"><h1><a href="#accueil">Nos recettes</a></h1><button id="addBtn" type="button">+ Ajouter une recette</button><button id="setBtn" type="button" class="gear" aria-label="Réglages">Réglages</button></div></header>
+<header><div class="wrap"><h1><a href="#accueil">Nos recettes</a></h1><button id="addBtn" type="button" aria-label="Ajouter une recette"><span class="big">+</span><span class="lbl"> Ajouter une recette</span></button><button id="setBtn" type="button" class="gear" aria-label="Réglages"><span class="ico">⚙</span><span class="lbl">Réglages</span></button></div></header>
 <main id="app"><div class="wrap empty">Chargement des recettes…</div></main>
 <script src="config.js"></script>
 <script src="supabase.js"></script>
