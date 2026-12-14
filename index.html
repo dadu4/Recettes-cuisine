@@ -71,6 +71,11 @@ header button{background:var(--sun);color:#1f1a16;border-color:var(--sun)}
 .ing input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--red)}
 .ing input:checked+span{text-decoration:line-through;color:var(--mute)}
 .ing .grp{font-weight:700;padding:14px 0 4px;border:0}
+.cook .side h3{margin-bottom:14px}
+.cook .ing .hot span{color:var(--red);font-weight:700}
+.cook .cing{list-style:none;padding:0;margin:0 0 12px;display:none;flex-wrap:wrap;gap:6px}
+.cook .cing li{color:var(--red);font-weight:600;font-size:15px;border:1px solid currentColor;border-radius:99px;padding:3px 10px}
+@media(max-width:760px){.cook .cing{display:flex}.cook .top h2{font-size:18px}}
 .steps{padding:0;margin:0;list-style:none;counter-reset:s}
 .steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:10px 0}
 .steps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--sun);color:#1f1a16;display:grid;place-items:center;font-weight:700}

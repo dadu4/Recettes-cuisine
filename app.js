@@ -145,8 +145,13 @@ const chkLbl=r=>r.verifiee?'Recette contrôlée (toucher pour enlever)':'Recette
 const backBtn=(id,t)=>`<button type="button" class="ghost back" id="${id}">${ICON.back}<span>${esc(t)}</span></button>`;
 // Notes de fin : une liste (les anciennes notes en un seul texte sont découpées ligne par ligne).
 const noteList=r=>Array.isArray(r.notes)?r.notes.filter(Boolean):String(r.notes||'').split(/\n+/).map(x=>x.trim()).filter(Boolean);
-function ingList(r,prefix){
-  return (r.ingredients||[]).map((t,i)=>/:\s*$/.test(t)?`<li class="grp">${esc(t.replace(/:\s*$/,''))}</li>`:`<li><label><input type="checkbox" id="${prefix}${i}"><span>${esc(t)}</span></label></li>`).join('');
+// Ingrédients dont parle une étape (pour les mettre en rouge en mode cuisine).
+const STOP=new Set('les des une pour avec sans dans sur par puis ajouter mettre bien tout toute tous petit petite petits petites grand grande grandes gros environ paquet paquets tasse tasses cuillere cuilleres soupe cafe pincee poignee boite boites conserve morceau morceaux verre peine moitie reste restant gramme grammes litre fois plus moins tres giclee cube cubes tranche tranches feuille feuilles brin brins gousse gousses filet filets ramolli fondu fondue rape rapee moulu moulues moulus entier entiere frais fraiche selon gout facultatif'.split(' '));
+const words=t=>norm(t).replace(/[’']/g,' ').split(/[^a-z]+/).filter(w=>w.length>=3&&!STOP.has(w)).map(w=>w.replace(/(?<=..)(s|x)$/,''));
+const ingKeys=t=>words(String(t).replace(/^[\d\s.,/½¼¾⅓–-]+(?:k?g|m?l|[cdm]?l|dl|cl|c\.|cs|cc)?\.?\s+(?:de |d['’])?/i,''));
+function stepIngs(r,step){const sw=new Set(words(step));return (r.ingredients||[]).map((t,i)=>!/:\s*$/.test(t)&&ingKeys(t).some(k=>sw.has(k))?i:-1).filter(i=>i>=0)}
+function ingList(r,prefix,hot){
+  return (r.ingredients||[]).map((t,i)=>/:\s*$/.test(t)?`<li class="grp">${esc(t.replace(/:\s*$/,''))}</li>`:`<li${hot&&hot.includes(i)?' class="hot"':''}><label><input type="checkbox" id="${prefix}${i}"><span>${esc(t)}</span></label></li>`).join('');
 }
 
 /* ---------- fiche recette ---------- */
@@ -289,14 +294,14 @@ function setSteps(list){
 /* ---------- mode cuisine ---------- */
 function renderCook(r){
   const st=r.etapes||[],N=st.length;cookIdx=Math.max(0,Math.min(cookIdx,N-1));
-  const notes=r.etapesNotes||[],du=durations(st[cookIdx]);
+  const notes=r.etapesNotes||[],du=durations(st[cookIdx]),hot=N?stepIngs(r,st[cookIdx]):[];
   // Toutes les étapes : celle en cours en grand, les autres en gris (on peut les toucher pour y aller).
   const flow=st.map((t,i)=>i===cookIdx?`<div class="cur" id="cur"><div class="num">Étape ${i+1} <span>sur ${N}</span></div>
-    <p class="big">${esc(t)}</p>${notes[i]?`<p class="cnote">${ICON.pen} ${esc(notes[i])}</p>`:''}
+    <p class="big">${esc(t)}</p>${hot.length?`<ul class="cing">${hot.map(k=>`<li>${esc(r.ingredients[k])}</li>`).join('')}</ul>`:''}${notes[i]?`<p class="cnote">${ICON.pen} ${esc(notes[i])}</p>`:''}
     ${du.length?`<div class="tm">${du.map(m=>`<button type="button" data-m="${m}">⏱ Minuteur ${fmtMin(m)}</button>`).join('')}</div>`:''}</div>`
     :`<button type="button" class="ghost" data-i="${i}"><b>Étape ${i+1}</b> ${esc(t)}</button>`).join('');
   app.innerHTML=`<div class="cook"><div class="top"><h2>${esc(r.titre)}</h2><button type="button" id="close">Fermer</button></div>
-  <div class="body"><div class="side"><h3>Ingrédients</h3><ul class="ing">${ingList(r,'c')}</ul></div>
+  <div class="body"><div class="side"><h3>Ingrédients</h3><ul class="ing">${ingList(r,'c',hot)}</ul></div>
   <div class="main"><div class="flow" id="flow">${N?flow:'<p class="big">Aucune étape.</p>'}</div>
   <div class="foot"><div class="prog" role="progressbar" aria-valuemin="1" aria-valuemax="${N}" aria-valuenow="${cookIdx+1}">${st.map((_,i)=>`<button type="button" data-i="${i}" class="${i<cookIdx?'done':i===cookIdx?'now':''}" aria-label="Aller à l’étape ${i+1}"></button>`).join('')}</div>
   <div class="nav"><button type="button" id="prev" ${cookIdx?'':'disabled'}>← Précédente</button><button type="button" class="pri" id="next">${cookIdx<N-1?'Suivante →':'Terminé'}</button></div></div></div></div></div>`;
