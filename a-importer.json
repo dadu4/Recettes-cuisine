@@ -1607,5 +1607,36 @@
   "maj": 1797252197784,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "pate-crepes-fine",
+  "titre": "Pâte à crêpes fine",
+  "portions": "",
+  "prep": "10 min + repos",
+  "cuisson": "",
+  "categories": [
+   "Desserts"
+  ],
+  "ingredients": [
+   "120 g de farine",
+   "4 œufs",
+   "4 dl de lait",
+   "40 g de beurre",
+   "1 c. à café d'huile (pour la poêle)"
+  ],
+  "etapes": [
+   "Mettre la farine dans un saladier et faire un puits.",
+   "Délayer les œufs et le lait, puis les mélanger à la farine en remuant jusqu'à ce que la pâte fasse des bulles.",
+   "Faire fondre le beurre et l'ajouter.",
+   "Laisser reposer à couvert quelques heures à température ambiante.",
+   "Chauffer l'huile dans une poêle, verser une louche de pâte et incliner la poêle dans tous les sens pour former une crêpe aussi fine que possible.",
+   "Cuire à feu moyen, retourner et dorer l'autre côté. Recommencer jusqu'à épuisement de la pâte."
+  ],
+  "source": "Livre de cuisine (photo), p. 257",
+  "notes": "Le temps de repos était illisible sur la page (probablement « quelques heures »). La colonne de gauche du livre donne aussi une petite quantité : 30 g de farine, 1 œuf, 1 dl de lait, 10 g de beurre.",
+  "cree": 1797252231024,
+  "maj": 1797252231024,
+  "photo": "",
+  "galerie": []
  }
 ]
