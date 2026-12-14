@@ -1288,5 +1288,31 @@
   "maj": 1797251753953,
   "photo": "",
   "galerie": []
+ },
+ {
+  "id": "filets-poisson-panes",
+  "titre": "Filets de poisson panés au four",
+  "portions": "",
+  "prep": "10 min",
+  "cuisson": "20 min",
+  "categories": [
+   "Plats",
+   "Rapide"
+  ],
+  "ingredients": [
+   "Filets de carrelet",
+   "Panure (œuf, chapelure…)"
+  ],
+  "etapes": [
+   "Paner les filets de carrelet.",
+   "Les disposer sur une plaque couverte de papier cuisson.",
+   "Cuire au four à 180 °C environ 20 min."
+  ],
+  "source": "Note (capture d'écran)",
+  "notes": "",
+  "cree": 1797251769649,
+  "maj": 1797251769649,
+  "photo": "",
+  "galerie": []
  }
 ]
