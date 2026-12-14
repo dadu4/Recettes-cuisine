@@ -302,6 +302,8 @@ function renderSettings(){
   <h2>Réglages</h2><div id="msg"></div>
   <section><h3>Installer sur cet appareil</h3>
   ${installed?'<p>L’application est déjà installée ici.</p>':installEvt?'<p>Ajoute l’icône « Recettes » sur cet appareil.</p><div class="bar"><button type="button" class="pri" id="inst">Installer l’application</button></div>':ios?'<p>Sur iPad ou iPhone, dans Safari : touchez le bouton <b>Partager</b> (le carré avec une flèche), puis <b>Sur l’écran d’accueil</b>.</p>':'<p>Sur Android, dans Chrome : menu <b>⋮</b>, puis <b>Installer l’application</b> ou <b>Ajouter à l’écran d’accueil</b>.<br>Sur ordinateur, dans Chrome ou Edge : l’icône d’installation à droite de la barre d’adresse.</p>'}</section>
+  <section><h3>Recettes préparées par Claude</h3><p>Ajoute les recettes que vous avez envoyées à Claude (photos, liens). Celles déjà présentes ne sont pas dupliquées.</p>
+  <div class="bar"><button type="button" class="pri" id="claude">Recevoir les nouvelles recettes</button></div></section>
   <section><h3>Recettes de l’ancienne version</h3><p>Ajoute les 5 recettes créées dans la première version. Celles déjà présentes ne sont pas dupliquées.</p>
   <div class="bar"><button type="button" id="old">Reprendre les anciennes recettes</button></div></section>
   <section><h3>Copie de sécurité</h3><p>Télécharge toutes les recettes et les notes dans un fichier à garder (les photos restent en ligne). Le même bouton « Importer » permet de les remettre.</p>
@@ -310,6 +312,7 @@ function renderSettings(){
   <div class="bar"><button type="button" class="danger" id="out">Se déconnecter</button></div></section>`}</div>`;
   $('#back').onclick=()=>location.hash='accueil';
   if($('#inst'))$('#inst').onclick=async()=>{installEvt.prompt();await installEvt.userChoice;installEvt=null;renderSettings()};
+  $('#claude').onclick=async()=>{try{const list=await (await fetch('a-importer.json?'+Date.now(),{cache:'no-store'})).json();await importList(list)}catch(e){say('Impossible : '+errTxt(e))}};
   $('#old').onclick=async()=>{try{const list=await (await fetch('recettes-existantes.json')).json();await importList(list)}catch(e){say('Impossible : '+errTxt(e))}};
   $('#exp').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(recipes,null,1)],{type:'application/json'}));a.download='recettes-'+new Date().toISOString().slice(0,10)+'.json';a.click()};
   $('#imp').onclick=()=>$('#impFile').click();

@@ -1,5 +1,5 @@
 // Permet d'ouvrir l'application même sans connexion.
-const VERSION = 'recettes-v4';
+const VERSION = 'recettes-v5';
 const SHELL = ['./', 'index.html', 'app.js', 'config.js', 'supabase.js', 'manifest.webmanifest',
   'recettes-existantes.json', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 self.addEventListener('install', e => {
