@@ -2007,5 +2007,44 @@
   "photo": "",
   "galerie": [],
   "image": "https://dadu4.github.io/Recettes-cuisine/photos/gateau-pommes.jpg"
+ },
+ {
+  "id": "gateau-crumble-pomme-cannelle",
+  "titre": "Gâteau crumble pomme-cannelle",
+  "portions": "",
+  "prep": "",
+  "cuisson": "",
+  "categories": [
+   "Desserts",
+   "Gâteaux"
+  ],
+  "ingredients": [
+   "Base :",
+   "3 œufs",
+   "80 g de sucre",
+   "1 yaourt nature",
+   "100 g de beurre fondu",
+   "Un peu de vanille liquide",
+   "180 g de farine",
+   "1 sachet de levure chimique",
+   "2 pommes",
+   "Marbrage cannelle :",
+   "50 g de beurre fondu",
+   "30 g de sucre roux",
+   "2 c. à café de cannelle",
+   "Crumble :",
+   "60 g de beurre",
+   "40 g de poudre d'amandes",
+   "40 g de farine",
+   "60 g de sucre",
+   "2 c. à café de cannelle"
+  ],
+  "etapes": [],
+  "source": "Capture d'écran",
+  "notes": "Un gâteau aux pommes ultra moelleux, marbré à la cannelle, avec un crumble. Étapes à compléter.",
+  "cree": 1797253180745,
+  "maj": 1797253180745,
+  "photo": "",
+  "galerie": []
  }
 ]
