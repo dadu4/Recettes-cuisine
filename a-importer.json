@@ -1946,7 +1946,7 @@
   "id": "pate-pizza-maison",
   "titre": "Pâte à pizza maison",
   "portions": "2 grandes pizzas",
-  "prep": "",
+  "prep": "20 min + 1 h 45 à 2 h 15 de repos",
   "cuisson": "",
   "categories": [
    "Plats"
@@ -1958,11 +1958,18 @@
    "2 c. à soupe d'huile d'olive",
    "1 c. à café de sel"
   ],
-  "etapes": [],
+  "etapes": [
+   "Mélanger la levure avec l'eau tiède et laisser reposer 5 à 10 min.",
+   "Dans un saladier, mélanger la farine et le sel.",
+   "Ajouter l'eau avec la levure et l'huile d'olive.",
+   "Pétrir 8 à 10 min, jusqu'à obtenir une pâte souple et élastique.",
+   "Couvrir d'un linge propre et laisser lever 1 h 30 à 2 h dans un endroit tiède : la pâte doit doubler de volume.",
+   "Diviser en deux boules et laisser reposer encore 15 min avant de les étaler."
+  ],
   "source": "Capture d'écran",
-  "notes": "Étapes à compléter.",
+  "notes": "",
   "cree": 1797253013601,
-  "maj": 1797253013601,
+  "maj": 1797253023746,
   "photo": "",
   "galerie": []
  }
