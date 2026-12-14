@@ -127,6 +127,8 @@ header button{background:var(--sun);color:#1f1a16;border-color:var(--sun)}
 #timer button{min-height:44px;background:var(--bg);color:var(--ink)}
 #timer.ring{background:var(--red);animation:pulse 1s infinite}
 @keyframes pulse{50%{opacity:.75}}
+.chk{min-height:32px;padding:0 12px;border-radius:99px;font-size:14px;font-weight:500;background:var(--card);color:var(--muted,#777);margin:8px 0 4px}
+.chk[aria-pressed=true]{background:#2e7d32;border-color:#2e7d32;color:#fff}
 .esteps{list-style:none;padding:0;margin:0 0 10px;display:flex;flex-direction:column;gap:10px}
 .esteps li{display:flex;gap:10px;align-items:flex-start}
 .esteps .n{flex:none;width:34px;height:34px;margin-top:6px;border-radius:99px;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:700}

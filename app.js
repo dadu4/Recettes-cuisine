@@ -133,6 +133,7 @@ function card(r){
   <div class="tx"><h3>${esc(r.titre)}</h3><div class="meta">${esc(timeTxt(r))}</div>
 </div></button>`;
 }
+const chkTxt=r=>r.verifiee?'✓ Recette contrôlée':'○ Pas encore contrôlée';
 function ingList(r,prefix){
   return (r.ingredients||[]).map((t,i)=>/:\s*$/.test(t)?`<li class="grp">${esc(t.replace(/:\s*$/,''))}</li>`:`<li><label><input type="checkbox" id="${prefix}${i}"><span>${esc(t)}</span></label></li>`).join('');
 }
@@ -144,6 +145,7 @@ function renderDetail(r){
   <button type="button" id="edit">Modifier</button><button type="button" class="pri" id="cook">Mode cuisine</button></div>
   ${cover(r,'cover')}
   <h2>${esc(r.titre)}</h2><div class="meta">${esc(timeTxt(r))}</div>
+  <button type="button" class="chk" id="chk" aria-pressed="${!!r.verifiee}">${chkTxt(r)}</button>
   <div class="tags">${(r.categories||[]).map(c=>`<span class="tag">${esc(c)}</span>`).join('')}</div>
   ${/^https:\/\//.test(r.source||'')?`<p class="small">Source : <a href="${esc(r.source)}" target="_blank" rel="noopener">${esc(new URL(r.source).hostname.replace(/^www\./,''))}</a></p>`:r.source?`<p class="small">Source : ${esc(r.source)}</p>`:''}
   <div class="cols"><div><h3>Ingrédients</h3><ul class="ing">${ingList(r,'i')}</ul></div>
@@ -156,6 +158,9 @@ function renderDetail(r){
   $('#back').onclick=()=>location.hash='accueil';
   $('#edit').onclick=()=>location.hash='modifier-'+r.id;
   $('#cook').onclick=()=>{cookIdx=0;location.hash='cuisine-'+r.id};
+  // Petit « vu » : on a contrôlé la recette par rapport à l'originale (partagé avec toute la famille).
+  $('#chk').onclick=async()=>{const b=$('#chk'),v=b.getAttribute('aria-pressed')!=='true';b.disabled=true;
+    try{const n=await patch(r.id,()=>({verifiee:v}));b.setAttribute('aria-pressed',v);b.textContent=chkTxt(n)}catch(e){b.textContent='Pas enregistré : '+errTxt(e)}b.disabled=false};
   const ta=$('#notes');let t=null;
   ta.oninput=()=>{$('#saved').textContent='…';clearTimeout(t);t=setTimeout(()=>saveNotes(r.id,ta.value),800)};
   ta.onblur=()=>{clearTimeout(t);if(ta.value!==(byId(r.id)?.notes||''))saveNotes(r.id,ta.value)};
@@ -433,7 +438,7 @@ function refresh(){
   const h=location.hash;
   if(h===''||h==='#accueil'){if(document.activeElement?.id!=='q'){renderList();showPhotos()}}
   else if(h.startsWith('#cuisine-')&&!document.querySelector('.cook'))route();
-  else if(h.startsWith('#r-')){const r=byId(h.slice(3));if(!r)return route();const ta=$('#notes');if(ta&&document.activeElement!==ta&&ta.value!==(r.notes||''))ta.value=r.notes||'';if(!document.querySelector('.lb'))renderGal(r)}
+  else if(h.startsWith('#r-')){const r=byId(h.slice(3));if(!r)return route();const ck=$('#chk');if(ck&&!ck.disabled){ck.setAttribute('aria-pressed',!!r.verifiee);ck.textContent=chkTxt(r)}const ta=$('#notes');if(ta&&document.activeElement!==ta&&ta.value!==(r.notes||''))ta.value=r.notes||'';if(!document.querySelector('.lb'))renderGal(r)}
 }
 window.addEventListener('online',async()=>{if(started){try{await loadAll();$('#offline').hidden=true;refresh()}catch(e){}}});
 window.addEventListener('offline',()=>{if(started)$('#offline').hidden=false});
