@@ -150,6 +150,8 @@ const STOP=new Set('les des une pour avec sans dans sur par puis ajouter mettre 
 const words=t=>norm(t).replace(/[’']/g,' ').split(/[^a-z]+/).filter(w=>w.length>=3&&!STOP.has(w)).map(w=>w.replace(/(?<=..)(s|x)$/,''));
 const ingKeys=t=>words(String(t).replace(/^[\d\s.,/½¼¾⅓–-]+(?:k?g|m?l|[cdm]?l|dl|cl|c\.|cs|cc)?\.?\s+(?:de |d['’])?/i,''));
 function stepIngs(r,step){const sw=new Set(words(step));return (r.ingredients||[]).map((t,i)=>!/:\s*$/.test(t)&&ingKeys(t).some(k=>sw.has(k))?i:-1).filter(i=>i>=0)}
+// Texte d'une étape avec les mots des ingrédients mis en évidence (mode cuisine).
+function markIngs(r,step,hot){const keys=new Set(hot.flatMap(i=>ingKeys(r.ingredients[i])));return String(step||'').split(/(\p{L}+)/u).map((p,i)=>i%2&&keys.has(words(p)[0])?`<mark class="iw">${esc(p)}</mark>`:esc(p)).join('')}
 function ingList(r,prefix,hot){
   return (r.ingredients||[]).map((t,i)=>/:\s*$/.test(t)?`<li class="grp">${esc(t.replace(/:\s*$/,''))}</li>`:`<li${hot&&hot.includes(i)?' class="hot"':''}><label><input type="checkbox" id="${prefix}${i}"><span>${esc(t)}</span></label></li>`).join('');
 }
@@ -296,7 +298,7 @@ function renderCook(r){
   const notes=r.etapesNotes||[],du=durations(st[cookIdx]),hot=N?stepIngs(r,st[cookIdx]):[];
   // Toutes les étapes : celle en cours en grand, les autres en gris (on peut les toucher pour y aller).
   const flow=st.map((t,i)=>i===cookIdx?`<div class="cur" id="cur"><div class="num">Étape ${i+1} <span>sur ${N}</span></div>
-    <p class="big">${esc(t)}</p>${hot.length?`<ul class="cing">${hot.map(k=>`<li>${esc(r.ingredients[k])}</li>`).join('')}</ul>`:''}${notes[i]?`<p class="cnote">${ICON.pen} ${esc(notes[i])}</p>`:''}
+    <p class="big">${markIngs(r,t,hot)}</p>${hot.length?`<ul class="cing">${hot.map(k=>`<li>${esc(r.ingredients[k])}</li>`).join('')}</ul>`:''}${notes[i]?`<p class="cnote">${ICON.pen} ${esc(notes[i])}</p>`:''}
     ${du.length?`<div class="tm">${du.map(m=>`<button type="button" data-m="${m}">⏱ Minuteur ${fmtMin(m)}</button>`).join('')}</div>`:''}</div>`
     :`<button type="button" class="ghost" data-i="${i}"><b>Étape ${i+1}</b> ${esc(t)}</button>`).join('');
   app.innerHTML=`<div class="cook"><div class="top"><h2>${esc(r.titre)}</h2><button type="button" id="close">Fermer</button></div>
