@@ -2476,5 +2476,145 @@
     "galerie": [],
     "cree": 1797679702443,
     "maj": 1797679702443
+  },
+  {
+    "id": "miroirs",
+    "titre": "Miroirs",
+    "portions": "env. 50 pièces",
+    "prep": "env. 60 min (+ env. 2 h au frais)",
+    "cuisson": "env. 6 min par plaque",
+    "categories": [
+      "Desserts",
+      "Biscuits",
+      "Noël"
+    ],
+    "ingredients": [
+      "250 g de beurre, mou",
+      "125 g de sucre glace ou de sucre",
+      "2 c.c. de sucre vanillé",
+      "1 pincée de sel",
+      "1 blanc d'œuf frais",
+      "350 g de farine",
+      "Garniture :",
+      "env. 200 g de gelée (groseilles/coing) ou de confiture (abricot)",
+      "un peu de sucre glace"
+    ],
+    "etapes": [
+      "Travailler le beurre dans un grand bol. Ajouter le sucre glace, le sucre vanillé et le sel, travailler jusqu'à ce que la masse blanchisse.",
+      "Battre le blanc d'œuf, l'incorporer. Ajouter la farine, rassembler la pâte, l'aplatir un peu et la mettre env. 2 h à couvert au frais.",
+      "Préchauffer le four à 200 °C. Abaisser la pâte par portions à 2 mm d'épaisseur dans un sachet en plastique fendu. Découper des rondelles d'env. 4 cm à l'emporte-pièce (mini-miroirs : env. 2 cm). Sur la moitié des rondelles, découper le centre avec un emporte-pièce plus petit. Déposer les biscuits sur des plaques chemisées de papier cuisson et mettre env. 15 min au frais.",
+      "Cuisson : env. 6 min par plaque au milieu du four. Retirer et laisser refroidir les biscuits sur une grille.",
+      "Faire chauffer la gelée dans une petite casserole, lisser, puis la répartir sur le côté plat des fonds (rondelles pleines). Poudrer les couvercles (rondelles trouées) de sucre glace et les poser dessus."
+    ],
+    "source": "Betty Bossi (fiche imprimée)",
+    "notes": [
+      "Variante miroirs au kirsch : travailler 75 g de beurre en pommade, bien incorporer 75 g de sucre glace, 2 c.s. de purée d'amandes en bocal et 1 c.s. de kirsch, mettre un instant au frais. En fourrer les biscuits après cuisson.",
+      "Conservation : env. 2 semaines dans une boîte hermétique.",
+      "Par pièce : 85 kcal."
+    ],
+    "photo": "",
+    "galerie": [],
+    "image": "https://dadu4.github.io/Recettes-cuisine/photos/miroirs.jpg",
+    "cree": 1797776232207,
+    "maj": 1797776232207
+  },
+  {
+    "id": "petits-croissants-vanille",
+    "titre": "Petits croissants à la vanille",
+    "portions": "env. 50 pièces",
+    "prep": "env. 45 min (+ env. 45 min au frais)",
+    "cuisson": "env. 10 min par plaque",
+    "categories": [
+      "Desserts",
+      "Biscuits",
+      "Noël"
+    ],
+    "ingredients": [
+      "250 g de farine",
+      "100 g d'amandes mondées moulues",
+      "75 g de sucre glace",
+      "1 sachet de sucre vanillé",
+      "1 pincée de sel",
+      "200 g de beurre",
+      "Pour saupoudrer :",
+      "6 c.s. de sucre glace (3 c.s. selon notre note)",
+      "1,5 sachet de sucre vanillé (3/4 de sachet selon notre note)"
+    ],
+    "etapes": [
+      "Mélanger dans un grand bol la farine, les amandes, le sucre glace, le sucre vanillé et le sel.",
+      "Couper le beurre en morceaux, l'ajouter et travailler à la main jusqu'à obtenir une masse uniformément grumeleuse. Rassembler en pâte souple, aplatir et mettre env. 30 min à couvert au frais.",
+      "Préchauffer le four à 200 °C. Façonner la pâte par portions en rouleaux de l'épaisseur d'un doigt, couper en morceaux d'env. 2 cm, les rouler à l'épaisseur d'un crayon et former des croissants. Déposer sur une plaque chemisée de papier cuisson et mettre env. 15 min au frais.",
+      "Cuisson : env. 10 min au milieu du four. Retirer, laisser tiédir un peu et décoller délicatement du papier cuisson.",
+      "Mélanger le sucre glace et le sucre vanillé et en poudrer les croissants encore tièdes. Les retirer délicatement et laisser refroidir sur une grille. Procéder de même avec le reste de la pâte."
+    ],
+    "etapesNotes": [
+      "",
+      "",
+      "",
+      "",
+      "Notre note : diminuer de moitié la poudre à parsemer (sucre glace et sucre vanillé)."
+    ],
+    "source": "Betty Bossi (fiche imprimée)",
+    "notes": [
+      "Notre note : poudre à parsemer, diminuer de 2× la quantité de sucre glace et de sucre vanillé.",
+      "Toujours garder la pâte au frais, façonner et faire cuire les petits croissants par portions.",
+      "Si la pâte est trop sèche, ajouter 1 c.s. de lait ou un peu de blanc d'œuf légèrement battu, incorporer brièvement.",
+      "Par pièce : 71 kcal."
+    ],
+    "photo": "",
+    "galerie": [],
+    "image": "https://dadu4.github.io/Recettes-cuisine/photos/petits-croissants-vanille.jpg",
+    "cree": 1797776232207,
+    "maj": 1797776232207
+  },
+  {
+    "id": "milanais",
+    "titre": "Milanais",
+    "portions": "1 portion de pâte (plusieurs plaques)",
+    "prep": "env. 45 min (+ env. 2 h 30 au frais)",
+    "cuisson": "env. 10 min par plaque",
+    "categories": [
+      "Desserts",
+      "Biscuits",
+      "Noël"
+    ],
+    "ingredients": [
+      "250 g de beurre, mou",
+      "225 g de sucre",
+      "1 pincée de sel",
+      "3 œufs frais",
+      "1 citron bio (zeste)",
+      "500 g de farine",
+      "Pour dorer :",
+      "1 jaune d'œuf frais",
+      "1 c.c. de lait ou de crème"
+    ],
+    "etapes": [
+      "Remuer le beurre dans un bol. Incorporer le sucre et le sel. Ajouter les œufs un à un et travailler jusqu'à ce que l'appareil blanchisse. Râper le zeste du citron et l'incorporer.",
+      "Ajouter la farine, rassembler en pâte, aplatir légèrement et mettre au moins 2 h à couvert au frais.",
+      "Préchauffer le four à 200 °C. Sur un peu de farine ou dans un sachet en plastique fendu, abaisser la pâte par portions à env. 7 mm d'épaisseur. Découper différentes formes à l'emporte-pièce et les déposer sur des plaques chemisées de papier cuisson. Mettre env. 15 min au frais.",
+      "Mélanger le jaune d'œuf et le lait, en badigeonner les biscuits.",
+      "Cuisson : env. 10 min au milieu du four. Retirer et laisser refroidir les milanais sur une grille."
+    ],
+    "etapesNotes": [
+      "",
+      "Notre astuce : étaler la pâte et la mettre au frigo toute la nuit, c'est plus simple pour faire les formes.",
+      "",
+      "",
+      ""
+    ],
+    "source": "Betty Bossi (fiche imprimée)",
+    "notes": [
+      "Notre astuce : étaler la pâte et la mettre au frigo toute la nuit, c'est plus simple pour faire les formes.",
+      "Conservation : env. 2 semaines dans une boîte hermétique.",
+      "Milanais au sucre en grains : badigeonner avec l'œuf entier battu au lieu du jaune d'œuf, parsemer de sucre en grains. Même cuisson.",
+      "Milanais au glaçage citron : ne pas badigeonner à l'œuf. Après cuisson, remuer 150 g de sucre glace avec 2 c.s. de jus de citron et év. 1/2 c.s. d'eau pour un glaçage épais. Le répartir sur les biscuits encore chauds, décorer à volonté de billes argentées ou d'amandes effilées, laisser sécher.",
+      "100 g : 427 kcal."
+    ],
+    "photo": "",
+    "galerie": [],
+    "image": "https://dadu4.github.io/Recettes-cuisine/photos/milanais.jpg",
+    "cree": 1797776232207,
+    "maj": 1797776232207
   }
 ]
