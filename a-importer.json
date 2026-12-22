@@ -2377,63 +2377,8 @@
   {
     "id": "genoise-nature-chocolat",
     "titre": "Génoise nature ou chocolat (biscuit Forêt-Noire)",
-    "portions": "1 moule de 24 cm",
-    "prep": "25 min",
-    "cuisson": "22 à 24 min",
-    "categories": [
-      "Gâteaux",
-      "Desserts",
-      "Noël"
-    ],
-    "ingredients": [
-      "Génoise nature (moule de 24 cm) :",
-      "4 œufs",
-      "6 c.s. d'eau chaude",
-      "150 g de sucre",
-      "1 sachet et demi de sucre vanillé",
-      "100 g de farine",
-      "100 g de fécule",
-      "1 c.c. rase de poudre à lever",
-      "Version chocolat (Forêt-Noire), au lieu de la farine et de la fécule :",
-      "85 g de farine",
-      "85 g de fécule",
-      "2 à 3 c.s. de cacao noir (suivant la couleur)",
-      "Version avec 3 œufs (annotations à la main) :",
-      "3 œufs",
-      "4,5 c.s. d'eau chaude",
-      "112,5 g de sucre",
-      "1,125 sachet de sucre vanillé",
-      "75 g de farine",
-      "75 g de fécule"
-    ],
-    "etapes": [
-      "Séparer les blancs des jaunes. Préchauffer le four à 180 °C.",
-      "Battre les jaunes d'œufs en mousse avec l'eau chaude au fouet électrique.",
-      "Ajouter peu à peu les 2/3 du sucre et le sucre vanillé pour obtenir une masse crémeuse.",
-      "Battre les blancs en neige ferme et incorporer le reste du sucre au fouet électrique.",
-      "Glisser délicatement cette neige sur les jaunes d'œufs.",
-      "Tamiser la farine et la fécule (et le cacao pour la version chocolat), y mélanger la poudre à lever, puis incorporer délicatement dans la masse.",
-      "Verser dans le moule de 24 cm et cuire au four à 180 °C pendant 22 à 24 min."
-    ],
-    "etapesNotes": [
-      "",
-      "Ajouter l'eau directement. Laisser tourner environ 10 min.",
-      "",
-      "",
-      "",
-      "",
-      ""
-    ],
-    "source": "Recueil familial (photo) : « Biscuit pour la tourte Forêt-Noire »",
-    "notes": [
-      "Version chocolat : en tout, il faut 200 g de farine, fécule et cacao.",
-      "Bûche de Noël : ce biscuit sert aussi pour un biscuit roulé. Cette quantité fait 2 bûches : étaler sur 2 plaques (une sur le 1er rail, l'autre sur le 3e). Préchauffer le four à 180 °C jusqu'à ce que la température soit atteinte, puis cuire les 2 plaques 11 min 30 (env. 12 min) à 180 °C.",
-      "Garniture : crème au beurre au moka (recette « Bûche de Noël – crème au beurre au moka »). Faire 2 fois la portion pour les 2 bûches (donc 4 œufs)."
-    ],
-    "photo": "",
-    "galerie": [],
-    "cree": 1797679702443,
-    "maj": 1797680025948
+    "supprime": true,
+    "maj": 1797929730071
   },
   {
     "id": "buche-noel-creme-moka",
@@ -2447,7 +2392,7 @@
       "Noël"
     ],
     "ingredients": [
-      "1 biscuit roulé (voir « Génoise nature ou chocolat »)",
+      "1 biscuit roulé (voir « Génoise nature » ou « Génoise au chocolat »)",
       "Garniture au moka :",
       "2 œufs",
       "1,5 dl d'eau",
@@ -2456,7 +2401,7 @@
       "200 g de margarine ou de beurre"
     ],
     "etapes": [
-      "Préparer le biscuit roulé (recette « Génoise nature ou chocolat », note bûche de Noël).",
+      "Préparer le biscuit roulé (recette « Génoise nature » ou « Génoise au chocolat », note bûche de Noël).",
       "Battre les 2 œufs en omelette au fouet.",
       "Mélanger l'eau, le Nescafé et le sucre dans une casserole haute et faire réduire de moitié à chaleur moyenne (20 à 30 min environ).",
       "Verser le sirop obtenu sur les œufs en tournant sans arrêt.",
@@ -2475,7 +2420,7 @@
     "photo": "",
     "galerie": [],
     "cree": 1797679702443,
-    "maj": 1797679702443
+    "maj": 1797929730071
   },
   {
     "id": "miroirs",
