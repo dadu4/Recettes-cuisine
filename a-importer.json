@@ -2588,7 +2588,8 @@
       "112,5 g de sucre",
       "1,125 sachet de sucre vanillé",
       "75 g de farine",
-      "75 g de fécule"
+      "75 g de fécule",
+      "¾ c.c. rase de poudre à lever"
     ],
     "etapes": [
       "Séparer les blancs des jaunes. Préchauffer le four à 180 °C.",
@@ -2616,7 +2617,7 @@
     "photo": "",
     "galerie": [],
     "cree": 1797929443803,
-    "maj": 1797929443803
+    "maj": 1797929991459
   },
   {
     "id": "genoise-chocolat",
@@ -2646,7 +2647,8 @@
       "1,125 sachet de sucre vanillé",
       "65 g de farine",
       "65 g de fécule",
-      "1,5 à 2 c.s. de cacao noir"
+      "1,5 à 2 c.s. de cacao noir",
+      "¾ c.c. rase de poudre à lever"
     ],
     "etapes": [
       "Séparer les blancs des jaunes. Préchauffer le four à 180 °C.",
@@ -2675,6 +2677,6 @@
     "photo": "",
     "galerie": [],
     "cree": 1797929443803,
-    "maj": 1797929443803
+    "maj": 1797929991459
   }
 ]
