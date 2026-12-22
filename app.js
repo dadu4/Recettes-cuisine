@@ -25,6 +25,19 @@ const okUrl=u=>/^https:\/\//.test(u||'');
 // Photo principale : la nôtre si on en a mis une, sinon l'image du site d'origine.
 const cover=(r,cls,extra='')=>r.photo?img(r.photo,cls,extra):okUrl(r.image)?`<img class="${cls}" alt="" ${extra} referrerpolicy="no-referrer" src="${esc(r.image)}" onerror="this.remove()">`:'';
 
+/* ---------- droits : famille (tout) ou lecture seule ---------- */
+// Le vrai blocage est dans Supabase (acces-lecture-seule.sql) ; ici on cache seulement ce qui ne servirait à rien.
+const DROITS='recettes-droits';
+let canEdit=localStorage.getItem(DROITS)!=='lecture';
+async function loadRights(){
+  const {data,error}=await sb.rpc('peut_modifier');
+  // PGRST202 : la fonction n'existe pas encore dans Supabase, donc tout le monde peut modifier.
+  if(error&&error.code!=='PGRST202')return;   // hors connexion : on garde le dernier droit connu
+  canEdit=error?true:data===true;
+  localStorage.setItem(DROITS,canEdit?'famille':'lecture');
+}
+function needEdit(){if(!canEdit)throw new Error('cet accès permet seulement de lire les recettes')}
+
 /* ---------- données partagées (Supabase) ---------- */
 const CACHE='recettes-cache';
 function keepCopy(){try{localStorage.setItem(CACHE,JSON.stringify(recipes))}catch(e){}}
@@ -37,6 +50,7 @@ async function loadAll(){
   keepCopy();
 }
 async function putDoc(id,doc){
+  needEdit();
   const d={...doc};delete d.id;
   const {error}=await sb.from('recettes').upsert({id,data:d,maj:new Date().toISOString()});
   if(error)throw error;
@@ -50,11 +64,13 @@ async function patch(id,fn){
   return putDoc(id,{...data.data,...fn(data.data),maj:Date.now()});
 }
 async function delDoc(id){
+  needEdit();
   const {error}=await sb.from('recettes').upsert({id,data:{supprime:true},maj:new Date().toISOString()});
   if(error)throw error;
   gone.add(id);recipes=recipes.filter(r=>r.id!==id);keepCopy();
 }
 async function upload(blob){
+  needEdit();
   const path=(crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+Math.random().toString(36).slice(2))+'.jpg';
   const {error}=await sb.storage.from('photos').upload(path,blob,{contentType:'image/jpeg'});
   if(error)throw error;
@@ -81,7 +97,8 @@ function route(){
   if(onList)listY=scrollY;
   const h=location.hash.slice(1);
   stopWake();
-  if(h==='ajouter')renderForm(null);
+  if(!canEdit&&/^(ajouter$|modifier-)/.test(h))renderList();
+  else if(h==='ajouter')renderForm(null);
   else if(h==='reglages')renderSettings();
   else if(h.startsWith('modifier-')){const r=byId(h.slice(9));r?renderForm(r):renderList()}
   else if(h.startsWith('cuisine-')){const r=byId(h.slice(8));r?renderCook(r):renderList()}
@@ -99,9 +116,9 @@ function renderNotReady(){
 function renderLogin(msg){
   started=false;
   $('#addBtn').hidden=$('#setBtn').hidden=true;
-  app.innerHTML=`<form class="login" id="lf"><h2>Bienvenue</h2><p>Entrez l’adresse e-mail et le mot de passe de la famille. Vous ne les taperez qu’une fois sur cet appareil.</p>
-  <label for="em" style="text-align:start">Adresse e-mail de la famille</label><input id="em" type="email" autocomplete="username" required value="${esc(localStorage.getItem('recettes-email')||C.familyEmail||'')}">
-  <label for="pw" style="text-align:start">Mot de passe familial</label><input id="pw" type="password" autocomplete="current-password" required>
+  app.innerHTML=`<form class="login" id="lf"><h2>Bienvenue</h2><p>Entrez votre adresse e-mail et votre mot de passe. Vous ne les taperez qu’une fois sur cet appareil.</p>
+  <label for="em" style="text-align:start">Adresse e-mail</label><input id="em" type="email" autocomplete="username" required value="${esc(localStorage.getItem('recettes-email')||C.familyEmail||'')}">
+  <label for="pw" style="text-align:start">Mot de passe</label><input id="pw" type="password" autocomplete="current-password" required>
   <div id="msg">${msg?`<div class="msg">${esc(msg)}</div>`:''}</div>
   <div class="bar"><button class="pri" type="submit" id="go">Entrer</button></div></form>`;
   ($('#em').value?$('#pw'):$('#em')).focus();
@@ -110,6 +127,7 @@ function renderLogin(msg){
     const {error}=await sb.auth.signInWithPassword({email:$('#em').value.trim(),password:$('#pw').value});
     if(error){b.disabled=false;say(navigator.onLine?'L’adresse ou le mot de passe ne correspond pas.':'Pas de connexion internet.');return}
     localStorage.setItem('recettes-email',$('#em').value.trim());
+    await loadRights();
     start();
   };
 }
@@ -159,23 +177,23 @@ function ingList(r,prefix,hot){
 /* ---------- fiche recette ---------- */
 function renderDetail(r){
   app.innerHTML=`<div class="wrap det">
-  <div class="bar">${backBtn('back','Toutes les recettes')}<span class="acts"><button type="button" id="edit">Modifier</button><button type="button" class="pri" id="cook">Mode cuisine</button></span></div>
+  <div class="bar">${backBtn('back','Toutes les recettes')}<span class="acts">${canEdit?'<button type="button" id="edit">Modifier</button>':''}<button type="button" class="pri" id="cook">Mode cuisine</button></span></div>
   <div id="heroBox"></div>
   <h2>${esc(r.titre)}<button type="button" class="chk inl" id="chk2" hidden></button></h2><div class="meta">${esc(timeTxt(r))}</div>
   <div class="tags">${(r.categories||[]).map(c=>`<span class="tag">${esc(c)}</span>`).join('')}</div>
   ${/^https:\/\//.test(r.source||'')?`<p class="small">Source : <a href="${esc(r.source)}" target="_blank" rel="noopener">${esc(new URL(r.source).hostname.replace(/^www\./,''))}</a></p>`:r.source?`<p class="small">Source : ${esc(r.source)}</p>`:''}
   <div class="cols"><div><h3>Ingrédients</h3><ul class="ing">${ingList(r,'i')}</ul></div>
   <div><h3>Préparation</h3><ol class="steps" id="steps"></ol></div></div>
-  <section class="notes"><h3>Nos notes</h3><p class="hint">Une case par note : changements, astuces, remarques. Enregistré automatiquement pour toute la famille.</p>
-  <div id="nlist"></div><div class="bar"><button type="button" id="nadd">+ Ajouter une note</button><span class="saved" id="saved"></span></div></section>
+  <section class="notes"><h3>Nos notes</h3>${canEdit?'<p class="hint">Une case par note : changements, astuces, remarques. Enregistré automatiquement pour toute la famille.</p>':''}
+  <div id="nlist"></div>${canEdit?'<div class="bar"><button type="button" id="nadd">+ Ajouter une note</button><span class="saved" id="saved"></span></div>':''}</section>
   <section class="notes"><h3>Nos photos</h3><p class="hint">Les photos des étapes et du résultat, pour se souvenir comment c’était. Touchez une photo pour l’agrandir.</p>
   <div class="gal" id="gal"></div><input type="file" id="galFile" accept="image/*" multiple hidden><span class="saved" id="galMsg"></span></section></div>`;
   renderGal(r);
   $('#back').onclick=()=>location.hash='accueil';
-  $('#edit').onclick=()=>location.hash='modifier-'+r.id;
+  if(canEdit)$('#edit').onclick=()=>location.hash='modifier-'+r.id;
   $('#cook').onclick=()=>{cookIdx=0;location.hash='cuisine-'+r.id};
   renderHero(r);renderSteps(r);renderNotes(r);
-  $('#nadd').onclick=()=>{addNoteRow('');$('#nlist').lastElementChild.querySelector('textarea').focus()};
+  if(canEdit)$('#nadd').onclick=()=>{addNoteRow('');$('#nlist').lastElementChild.querySelector('textarea').focus()};
 }
 /* Grande photo, coche « contrôlée » et miniatures. La photo principale de la tuile ne change pas. */
 function heroItems(r){
@@ -187,9 +205,9 @@ function renderHero(r){
   const it=heroItems(r),sig=JSON.stringify(it)+!!r.verifiee;if(box.dataset.sig===sig)return;
   const sel=Math.min(+(box.dataset.sel||0),Math.max(0,it.length-1));box.dataset.sig=sig;box.dataset.sel=sel;
   const pic=(x,cls,extra)=>x.url?`<img class="${cls}" alt="" ${extra} referrerpolicy="no-referrer" src="${esc(x.url)}">`:img(x.ph,cls,extra);
-  const chk=`<button type="button" class="chk${r.verifiee?' on':''}" id="chk" aria-pressed="${!!r.verifiee}" aria-label="${chkLbl(r)}" title="${chkLbl(r)}">${ICON.check}</button>`;
+  const chk=!canEdit?(r.verifiee?`<span class="chk on" id="chk" title="Recette contrôlée">${ICON.check}</span>`:''):`<button type="button" class="chk${r.verifiee?' on':''}" id="chk" aria-pressed="${!!r.verifiee}" aria-label="${chkLbl(r)}" title="${chkLbl(r)}">${ICON.check}</button>`;
   const c2=$('#chk2');
-  if(!it.length){box.innerHTML='';c2.hidden=false;c2.outerHTML=chk.replace('class="chk','class="chk inl').replace('id="chk"','id="chk2"');wireChk(r,'#chk2');return}
+  if(!it.length){box.innerHTML='';if(!chk){c2.hidden=true;return}c2.hidden=false;c2.outerHTML=chk.replace('class="chk','class="chk inl').replace('id="chk"','id="chk2"');wireChk(r,'#chk2');return}
   if(c2)c2.hidden=true;
   box.innerHTML=`<div class="himg">${pic(it[sel],'cover','id="big"')}${chk}</div>
   ${it.length>1?`<div class="thumbs">${it.map((x,i)=>`<button type="button" data-i="${i}" aria-label="Voir la photo ${i+1}" aria-pressed="${i===sel}">${pic(x,'','loading="lazy"')}</button>`).join('')}</div>`:''}`;
@@ -200,7 +218,7 @@ function renderHero(r){
 }
 // Petit « vu » : on a contrôlé la recette par rapport à l'originale (partagé avec toute la famille).
 function wireChk(r,sel){
-  const b=$(sel);if(!b)return;
+  const b=$(sel);if(!b||!canEdit)return;
   b.onclick=async ev=>{ev.stopPropagation();const v=b.getAttribute('aria-pressed')!=='true';b.disabled=true;
     try{const n=await patch(r.id,()=>({verifiee:v}));b.setAttribute('aria-pressed',v);b.classList.toggle('on',v);b.title=b.ariaLabel=chkLbl(n)}catch(e){alertMsg('Pas enregistré : '+errTxt(e))}b.disabled=false};
 }
@@ -209,7 +227,7 @@ function alertMsg(t){const s=$('#saved');if(s)s.textContent=t}
 function renderSteps(r){
   const ol=$('#steps');if(!ol)return;const notes=r.etapesNotes||[];
   ol.innerHTML=(r.etapes||[]).map((s,i)=>`<li><div class="st"><span>${esc(s)}</span>${notes[i]?`<p class="snote">${esc(notes[i])}</p>`:''}<div class="sed"></div></div>
-  <button type="button" class="sn${notes[i]?' has':''}" data-i="${i}" aria-label="Note pour l’étape ${i+1}" title="Ajouter ou modifier une note pour cette étape">${ICON.pen}</button></li>`).join('');
+  ${canEdit?`<button type="button" class="sn${notes[i]?' has':''}" data-i="${i}" aria-label="Note pour l’étape ${i+1}" title="Ajouter ou modifier une note pour cette étape">${ICON.pen}</button>`:''}</li>`).join('');
   ol.querySelectorAll('.sn').forEach(b=>b.onclick=()=>{
     const i=+b.dataset.i,li=b.closest('li'),ed=li.querySelector('.sed');if(ed.innerHTML){ed.innerHTML='';return}
     const cur=(byId(r.id)?.etapesNotes||[])[i]||'';
@@ -224,7 +242,9 @@ function renderSteps(r){
 const grow=t=>{t.style.height='auto';t.style.height=t.scrollHeight+2+'px'};
 let noteTimer=null;
 function renderNotes(r){
-  const l=$('#nlist');if(!l)return;l.innerHTML='';const n=noteList(r);(n.length?n:['']).forEach(addNoteRow);
+  const l=$('#nlist');if(!l)return;l.innerHTML='';const n=noteList(r);
+  if(!canEdit){l.closest('section').hidden=!n.length;l.innerHTML=n.map(t=>`<p class="nread">${esc(t)}</p>`).join('');return}
+  (n.length?n:['']).forEach(addNoteRow);
 }
 function addNoteRow(v){
   const l=$('#nlist'),id=location.hash.slice(3);
@@ -238,8 +258,10 @@ function collectNotes(){return [...document.querySelectorAll('#nlist textarea')]
 function renderGal(r){
   const g=$('#gal');if(!g)return;
   const list=r.galerie||[];
-  g.innerHTML=list.map((p,i)=>`<figure><button type="button" data-i="${i}" aria-label="Agrandir la photo ${i+1}">${img(p.id,'','loading="lazy"')}</button>${p.legende?`<figcaption>${esc(p.legende)}</figcaption>`:''}</figure>`).join('')+`<button type="button" class="addph" id="galAdd">+ Ajouter des photos</button>`;
+  g.closest('section').hidden=!canEdit&&!list.length;
+  g.innerHTML=list.map((p,i)=>`<figure><button type="button" data-i="${i}" aria-label="Agrandir la photo ${i+1}">${img(p.id,'','loading="lazy"')}</button>${p.legende?`<figcaption>${esc(p.legende)}</figcaption>`:''}</figure>`).join('')+(canEdit?`<button type="button" class="addph" id="galAdd">+ Ajouter des photos</button>`:'');
   g.querySelectorAll('figure button').forEach(b=>b.onclick=()=>lightbox(r.id,+b.dataset.i));
+  if(!canEdit)return showPhotos();
   $('#galAdd').onclick=()=>$('#galFile').click();
   $('#galFile').onchange=async ev=>{
     const files=[...ev.target.files];ev.target.value='';if(!files.length)return;
@@ -258,11 +280,11 @@ function lightbox(id,i){
   document.querySelector('.lb')?.remove();
   const r=byId(id),list=r?.galerie||[];if(!list[i])return;const p=list[i];
   const d=document.createElement('div');d.className='lb';d.setAttribute('role','dialog');
-  d.innerHTML=`<div class="lbt"><span>Photo ${i+1} sur ${list.length}</span><button type="button" data-a="prev" ${i?'':'disabled'}>←</button><button type="button" data-a="next" ${i<list.length-1?'':'disabled'}>→</button><button type="button" data-a="del">Supprimer</button><button type="button" data-a="close">Fermer</button></div>
-  <div class="lbt"><input id="lbLeg" placeholder="Légende (ex. : la pâte après repos)" value="${esc(p.legende||'')}"></div>
+  d.innerHTML=`<div class="lbt"><span>Photo ${i+1} sur ${list.length}</span><button type="button" data-a="prev" ${i?'':'disabled'}>←</button><button type="button" data-a="next" ${i<list.length-1?'':'disabled'}>→</button>${canEdit?'<button type="button" data-a="del">Supprimer</button>':''}<button type="button" data-a="close">Fermer</button></div>
+  ${canEdit?`<div class="lbt"><input id="lbLeg" placeholder="Légende (ex. : la pâte après repos)" value="${esc(p.legende||'')}"></div>`:p.legende?`<div class="lbt"><span>${esc(p.legende)}</span></div>`:''}
   <div class="lbi">${img(p.id,'')}</div>`;
   document.body.appendChild(d);showPhotos();
-  const close=()=>{const v=$('#lbLeg').value.trim();d.remove();document.removeEventListener('keydown',key);if(v!==(p.legende||''))saveGal(id,g=>g.map(x=>x.id===p.id?{...x,legende:v}:x),$('#galMsg'))};
+  const close=()=>{const v=canEdit?$('#lbLeg').value.trim():p.legende||'';d.remove();document.removeEventListener('keydown',key);if(v!==(p.legende||''))saveGal(id,g=>g.map(x=>x.id===p.id?{...x,legende:v}:x),$('#galMsg'))};
   const go=j=>{close();lightbox(id,j)};
   const key=e=>{if(e.target.id==='lbLeg'&&e.key!=='Escape')return;if(e.key==='Escape')close();if(e.key==='ArrowLeft'&&i>0)go(i-1);if(e.key==='ArrowRight'&&i<list.length-1)go(i+1)};
   document.addEventListener('keydown',key);
@@ -449,10 +471,10 @@ function renderSettings(){
   <div class="colset">${[['v','À la verticale'],['h','À l’horizontale']].map(([o,t])=>`<div><p class="small"><b>${t}</b></p><div class="chips cols" data-o="${o}">${[1,2,3,4].map(n=>`<button type="button" class="chip" data-n="${n}" aria-pressed="${n===nCols(o)}">${n}</button>`).join('')}</div></div>`).join('')}</div></section>
   <section><h3>Installer sur cet appareil</h3>
   ${installed?'<p>L’application est déjà installée ici.</p>':installEvt?'<p>Ajoute l’icône « Recettes » sur cet appareil.</p><div class="bar"><button type="button" class="pri" id="inst">Installer l’application</button></div>':ios?'<p>Sur iPad ou iPhone, dans Safari : touchez le bouton <b>Partager</b> (le carré avec une flèche), puis <b>Sur l’écran d’accueil</b>.</p>':'<p>Sur Android, dans Chrome : menu <b>⋮</b>, puis <b>Installer l’application</b> ou <b>Ajouter à l’écran d’accueil</b>.<br>Sur ordinateur, dans Chrome ou Edge : l’icône d’installation à droite de la barre d’adresse.</p>'}</section>
-  <section><h3>Recettes préparées par Claude</h3><p>Ajoute les recettes que vous avez envoyées à Claude (photos, liens). Celles déjà présentes ne sont pas dupliquées.</p>
-  <div class="bar"><button type="button" class="pri" id="claude">Recevoir les nouvelles recettes</button></div></section>
-  <section><h3>Copie de sécurité</h3><p>Télécharge toutes les recettes et les notes dans un fichier à garder (les photos restent en ligne). Le même bouton « Importer » permet de les remettre.</p>
-  <div class="bar"><button type="button" id="exp">Télécharger une copie</button><button type="button" id="imp">Importer un fichier</button><input type="file" id="impFile" accept=".json,application/json" hidden></div></section>
+  ${canEdit?`<section><h3>Recettes préparées par Claude</h3><p>Ajoute les recettes que vous avez envoyées à Claude (photos, liens). Celles déjà présentes ne sont pas dupliquées.</p>
+  <div class="bar"><button type="button" class="pri" id="claude">Recevoir les nouvelles recettes</button></div></section>`:''}
+  <section><h3>Copie de sécurité</h3><p>Télécharge toutes les recettes et les notes dans un fichier à garder (les photos restent en ligne).${canEdit?' Le bouton « Importer » permet de les remettre.':''}</p>
+  <div class="bar"><button type="button" id="exp">Télécharger une copie</button>${canEdit?'<button type="button" id="imp">Importer un fichier</button><input type="file" id="impFile" accept=".json,application/json" hidden>':''}</div></section>
   ${C.motDePasse===false?'':`<section><h3>Cet appareil</h3><p>Pour retirer l’accès à cet appareil (par exemple un appareil prêté).</p>
   <div class="bar"><button type="button" class="danger" id="out">Se déconnecter</button></div></section>`}</div>`;
   $('#back').onclick=()=>location.hash='accueil';
@@ -460,7 +482,7 @@ function renderSettings(){
   if($('#inst'))$('#inst').onclick=async()=>{installEvt.prompt();await installEvt.userChoice;installEvt=null;renderSettings()};
   // Le bandeau de résultat s'affiche juste sous le bouton qu'on vient de toucher.
   const msgUnder=b=>{const m=$('#msg');b.closest('.bar').after(m);m.innerHTML=''};
-  $('#claude').onclick=async()=>{msgUnder($('#claude'));try{
+  if(canEdit)$('#claude').onclick=async()=>{msgUnder($('#claude'));try{
     const get=f=>fetch(f+'?'+Date.now(),{cache:'no-store'}).then(r=>r.json());
     const [list,imgs]=await Promise.all([get('a-importer.json'),get('images.json').catch(()=>({}))]);
     await importList(list);const added=$('#msg').textContent;
@@ -468,9 +490,13 @@ function renderSettings(){
     say(added+(n?` ${n} image${n>1?'s':''} ajoutée${n>1?'s':''}.`:''));
   }catch(e){say('Impossible : '+errTxt(e))}};
   $('#exp').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(recipes,null,1)],{type:'application/json'}));a.download='recettes-'+new Date().toISOString().slice(0,10)+'.json';a.click()};
+  if(!canEdit){wireOut();return}
   $('#imp').onclick=()=>$('#impFile').click();
   $('#impFile').onchange=async ev=>{const f=ev.target.files[0];ev.target.value='';if(!f)return;msgUnder($('#imp'));try{await importList(JSON.parse(await f.text()))}catch(e){say('Ce fichier n’a pas pu être lu : '+errTxt(e))}};
-  if($('#out'))$('#out').onclick=async()=>{await sb.auth.signOut().catch(()=>{});localStorage.removeItem(CACHE);location.hash='';location.reload()};
+  wireOut();
+}
+function wireOut(){
+  if($('#out'))$('#out').onclick=async()=>{await sb.auth.signOut().catch(()=>{});localStorage.removeItem(CACHE);localStorage.removeItem(DROITS);location.hash='';location.reload()};
 }
 async function importList(list){
   if(!Array.isArray(list))throw new Error('fichier inattendu');
@@ -497,9 +523,11 @@ async function importList(list){
 /* ---------- démarrage ---------- */
 async function start(){
   started=true;
-  $('#addBtn').hidden=$('#setBtn').hidden=false;
+  $('#setBtn').hidden=false;$('#addBtn').hidden=!canEdit;
   try{recipes=JSON.parse(localStorage.getItem(CACHE)||'[]')}catch(e){recipes=[]}
   loaded=recipes.length>0;route();
+  const before=canEdit;await loadRights().catch(()=>{});
+  if(canEdit!==before){$('#addBtn').hidden=!canEdit;route()}
   try{await loadAll();errMsg='';$('#offline').hidden=true}
   catch(e){$('#offline').hidden=false;if(!recipes.length)errMsg='Impossible de charger les recettes : '+errTxt(e)}
   loaded=true;refresh();
@@ -517,7 +545,7 @@ function refresh(){
   else if(h.startsWith('#cuisine-')&&!document.querySelector('.cook'))route();
   else if(h.startsWith('#r-')){const r=byId(h.slice(3));if(!r)return route();renderHero(r);if(!document.querySelector('#steps .sed textarea'))renderSteps(r);const nl=$('#nlist');if(nl&&!nl.contains(document.activeElement)&&JSON.stringify(collectNotes())!==JSON.stringify(noteList(r)))renderNotes(r);if(!document.querySelector('.lb'))renderGal(r)}
 }
-window.addEventListener('online',async()=>{if(started){try{await loadAll();$('#offline').hidden=true;refresh()}catch(e){}}});
+window.addEventListener('online',async()=>{if(started){try{await loadRights();await loadAll();$('#addBtn').hidden=!canEdit;$('#offline').hidden=true;refresh()}catch(e){}}});
 window.addEventListener('offline',()=>{if(started)$('#offline').hidden=false});
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=e;if(location.hash==='#reglages')renderSettings()});
 $('#addBtn').onclick=()=>location.hash='ajouter';
@@ -547,7 +575,7 @@ if('serviceWorker' in navigator){
 (async()=>{
   if(!sb)return renderNotReady();
   const {data:{session}}=await sb.auth.getSession();
-  sb.auth.onAuthStateChange(ev=>{if(ev==='SIGNED_OUT'&&started)renderLogin('Reconnectez-vous avec le mot de passe familial.')});
+  sb.auth.onAuthStateChange(ev=>{if(ev==='SIGNED_OUT'&&started)renderLogin('Reconnectez-vous avec votre mot de passe.')});
   (session||C.motDePasse===false)?start():renderLogin();
 })();
 }

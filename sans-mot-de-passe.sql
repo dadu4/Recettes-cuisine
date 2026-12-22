@@ -1,5 +1,6 @@
 -- Ouvre les recettes et les photos sans mot de passe (choix de David, 14.12.2026).
--- Pour revenir en arrière : remplacer « anon, authenticated » par « authenticated ».
+-- Attention : tout le monde peut alors aussi modifier, même un compte en lecture seule.
+-- Pour revenir en arrière : exécuter acces-lecture-seule.sql.
 drop policy if exists "famille" on public.recettes;
 create policy "famille" on public.recettes for all to anon, authenticated using (true) with check (true);
 drop policy if exists "famille photos" on storage.objects;

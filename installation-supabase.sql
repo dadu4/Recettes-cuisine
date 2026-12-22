@@ -1,5 +1,6 @@
 -- À coller une seule fois dans Supabase : menu « SQL Editor » > « New query » > coller > « Run ».
 -- Crée le classeur des recettes et le dossier des photos, réservés à la famille connectée.
+-- Exécuter ensuite acces-lecture-seule.sql pour séparer famille et lecture seule.
 
 create table if not exists public.recettes (
   id   text primary key,
