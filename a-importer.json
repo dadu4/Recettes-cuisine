@@ -2775,6 +2775,92 @@
     "maj": 1798624749915
   },
   {
+    "id": "creme-menagere",
+    "titre": "Crème ménagère",
+    "portions": "",
+    "prep": "",
+    "cuisson": "",
+    "categories": [
+      "Desserts"
+    ],
+    "ingredients": [
+      "Appareil :",
+      "1 à 1 1/2 c.s. de maïzena",
+      "100-120 g de sucre (6 à 8 c.s.)",
+      "2 à 3 œufs",
+      "Lait parfumé :",
+      "6 à 8 dl de lait",
+      "Parfum à volonté (poudre de chocolat ou vanille)"
+    ],
+    "etapes": [
+      "Fouetter la maïzena, le sucre et les œufs dans un plat.",
+      "Porter à ébullition le lait avec le parfum choisi (poudre de chocolat ou vanille) dans une casserole.",
+      "Verser le lait sur l'appareil tout en remuant.",
+      "Remettre le tout dans la casserole (nettoyée entretemps) et remuer sur le feu jusqu'au 1er signe d'ébullition.",
+      "Verser dans un plat et laisser refroidir."
+    ],
+    "etapesNotes": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "source": "Recueil familial (photo)",
+    "notes": [],
+    "photo": "",
+    "galerie": [],
+    "cree": 1798624785604,
+    "maj": 1798624785604
+  },
+  {
+    "id": "tourte-aux-fraises",
+    "titre": "Tourte aux fraises",
+    "portions": "1 tourte d'env. 15 cm",
+    "prep": "",
+    "cuisson": "20 min",
+    "categories": [
+      "Gâteaux",
+      "Desserts"
+    ],
+    "ingredients": [
+      "Génoise :",
+      "2 œufs",
+      "60 g de sucre",
+      "1 pincée de sel",
+      "30 g de farine",
+      "30 g de fécule",
+      "Crème pâtissière :",
+      "2 c.s. de fécule",
+      "2 c.s. de sucre",
+      "1 œuf",
+      "2 dl de lait",
+      "½ sachet de sucre vanilliné",
+      "Montage :",
+      "4 c.s. de gelée de fraise",
+      "quelques fraises"
+    ],
+    "etapes": [
+      "Génoise : préchauffer le four à 180 °C. Déposer les œufs, le sucre et le sel dans une terrine. Fouetter au bain-marie jusqu'au ruban, puis fouetter encore 5 min.",
+      "Mélanger la farine et la fécule, les incorporer délicatement.",
+      "Verser dans un moule préparé (env. 15 cm) et cuire 20 min à 180 °C.",
+      "Crème pâtissière : mélanger la fécule et le sucre dans une casserole. Ajouter l'œuf et battre en mousse. Ajouter le lait et le sucre vanilliné, mélanger.",
+      "Chauffer jusqu'au premier signe d'ébullition en remuant constamment, puis cuire 2 à 3 min.",
+      "Verser la crème dans une terrine et laisser refroidir en remuant de temps en temps.",
+      "Montage : chauffer doucement la gelée de fraise pour la rendre liquide.",
+      "Couper la génoise en 2. Badigeonner les côtés coupés avec 2 c.s. de gelée.",
+      "Étaler les ¾ de la crème pâtissière sur le fond de la tourte. Remettre le dessus et le tour de la génoise, puis mettre une légère couche de crème sur le couvercle.",
+      "Laver les fraises et les couper en lamelles. En décorer la tourte, puis les badigeonner avec le reste de la gelée à l'aide d'un pinceau."
+    ],
+    "source": "Fiche imprimée (photo)",
+    "notes": [],
+    "photo": "",
+    "galerie": [],
+    "image": "https://dadu4.github.io/Recettes-cuisine/photos/tourte-aux-fraises.jpg",
+    "cree": 1798624843495,
+    "maj": 1798624843495
+  },
+  {
     "id": "cake-tyrolien",
     "titre": "Cake tyrolien",
     "portions": "1 grand moule à cake ou 2 petits",
@@ -2831,7 +2917,7 @@
     ],
     "photo": "",
     "galerie": [],
-    "cree": 1798624785015,
-    "maj": 1798624785015
+    "cree": 1798624854616,
+    "maj": 1798624854616
   }
 ]
