@@ -2959,6 +2959,49 @@
     "maj": 1798639697797
   },
   {
+    "id": "tarte-aux-noisettes",
+    "titre": "Tarte aux noisettes",
+    "portions": "",
+    "prep": "",
+    "cuisson": "20-30 min (20 cm), 30-40 min (26 cm)",
+    "categories": [
+      "Desserts",
+      "Gâteaux"
+    ],
+    "ingredients": [
+      "Pour une plaque de 20 cm :",
+      "125 g de pâte brisée",
+      "2 dl (1 tasse) de noisettes",
+      "1 dl (1/2 tasse) de sucre",
+      "1 pincée de sel",
+      "1 dl (1/2 tasse) de crème",
+      "1 œuf",
+      "Un peu de cannelle en poudre (facultatif)",
+      "Pour une plaque de 26 cm :",
+      "250 g de pâte brisée",
+      "4 dl (2 tasses) de noisettes",
+      "2 dl (1 tasse) de sucre",
+      "3 pincées de sel",
+      "2 dl (1 tasse) de crème",
+      "1 œuf",
+      "Un peu de cannelle en poudre (facultatif)"
+    ],
+    "etapes": [
+      "Préchauffer le four à 220 °C. Graisser la plaque.",
+      "Abaisser la pâte brisée et en foncer la plaque.",
+      "Mélanger les noisettes, le sucre et le sel, puis faire la fontaine.",
+      "Mélanger la crème et l'œuf, puis verser dans la fontaine.",
+      "Ajouter éventuellement un peu de cannelle en poudre. Mélanger le tout et verser sur la pâte.",
+      "Cuire au four à 220 °C : environ 20-30 min pour la plaque de 20 cm, environ 30-40 min pour celle de 26 cm."
+    ],
+    "source": "Fiche imprimée 2007-2008 (photo)",
+    "notes": [],
+    "photo": "",
+    "galerie": [],
+    "cree": 1798639718047,
+    "maj": 1798639718047
+  },
+  {
     "id": "bruns-de-bale",
     "titre": "Bruns de Bâle",
     "portions": "8 personnes",
@@ -3004,7 +3047,7 @@
     "photo": "",
     "galerie": [],
     "image": "https://dadu4.github.io/Recettes-cuisine/photos/bruns-de-bale.jpg",
-    "cree": 1798639733512,
-    "maj": 1798639733512
+    "cree": 1798639763811,
+    "maj": 1798639763811
   }
 ]
