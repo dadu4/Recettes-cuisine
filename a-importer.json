@@ -2957,5 +2957,54 @@
     "image": "https://dadu4.github.io/Recettes-cuisine/photos/tartelettes-au-citron.jpg",
     "cree": 1798639697797,
     "maj": 1798639697797
+  },
+  {
+    "id": "bruns-de-bale",
+    "titre": "Bruns de Bâle",
+    "portions": "8 personnes",
+    "prep": "env. 20 min (+ env. 6 h de séchage)",
+    "cuisson": "env. 4 min par plaque",
+    "categories": [
+      "Desserts",
+      "Biscuits",
+      "Noël",
+      "Végétarien"
+    ],
+    "ingredients": [
+      "200 g de sucre",
+      "250 g d'amandes moulues",
+      "2 c.s. de farine",
+      "1 pointe de couteau de cannelle",
+      "2 blancs d'œufs frais",
+      "1 pincée de sel",
+      "100 g de chocolat noir (85 % de cacao)",
+      "Eau bouillante",
+      "Un peu de sucre pour abaisser et découper la pâte"
+    ],
+    "etapes": [
+      "Dans un grand bol, mélanger le sucre, les amandes, la farine et la cannelle. Monter les blancs d'œufs en neige ferme avec le sel, puis les incorporer.",
+      "Casser le chocolat en morceaux dans un bol, le couvrir d'eau bouillante et laisser reposer env. 3 minutes. Jeter délicatement l'eau en en gardant env. 1 c.s., lisser le chocolat et l'incorporer à la masse.",
+      "Abaisser la pâte par portions à env. 1 cm d'épaisseur, dans un sachet en plastique fendu ou sur un peu de sucre. La décoller du plan de travail avec une spatule. Découper différentes formes en trempant régulièrement l'emporte-pièce dans du sucre et les répartir sur deux feuilles de papier cuisson.",
+      "Laisser sécher env. 6 h ou toute la nuit à température ambiante.",
+      "Préchauffer le four à 240 °C. Cuisson : env. 4 min par plaque au milieu du four. Retirer, laisser tiédir un peu, puis laisser refroidir les bruns de Bâle sur une grille."
+    ],
+    "etapesNotes": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "source": "Betty Bossi (fiche imprimée)",
+    "notes": [
+      "Suggestion : cuire tous les bruns de Bâle en même temps sur deux plaques à 220 °C (chaleur tournante).",
+      "Conservation : env. 2 semaines dans une boîte hermétique.",
+      "100 g : 454 kcal, lipides 28 g, glucides 39 g, protéines 10 g."
+    ],
+    "photo": "",
+    "galerie": [],
+    "image": "https://dadu4.github.io/Recettes-cuisine/photos/bruns-de-bale.jpg",
+    "cree": 1798639733512,
+    "maj": 1798639733512
   }
 ]
