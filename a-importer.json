@@ -2959,6 +2959,140 @@
     "maj": 1798639697797
   },
   {
+    "id": "tarte-aux-noisettes",
+    "titre": "Tarte aux noisettes",
+    "portions": "",
+    "prep": "",
+    "cuisson": "20-30 min (20 cm), 30-40 min (26 cm)",
+    "categories": [
+      "Desserts",
+      "Gâteaux"
+    ],
+    "ingredients": [
+      "Pour une plaque de 20 cm :",
+      "125 g de pâte brisée",
+      "2 dl (1 tasse) de noisettes",
+      "1 dl (1/2 tasse) de sucre",
+      "1 pincée de sel",
+      "1 dl (1/2 tasse) de crème",
+      "1 œuf",
+      "Un peu de cannelle en poudre (facultatif)",
+      "Pour une plaque de 26 cm :",
+      "250 g de pâte brisée",
+      "4 dl (2 tasses) de noisettes",
+      "2 dl (1 tasse) de sucre",
+      "3 pincées de sel",
+      "2 dl (1 tasse) de crème",
+      "1 œuf",
+      "Un peu de cannelle en poudre (facultatif)"
+    ],
+    "etapes": [
+      "Préchauffer le four à 220 °C. Graisser la plaque.",
+      "Abaisser la pâte brisée et en foncer la plaque.",
+      "Mélanger les noisettes, le sucre et le sel, puis faire la fontaine.",
+      "Mélanger la crème et l'œuf, puis verser dans la fontaine.",
+      "Ajouter éventuellement un peu de cannelle en poudre. Mélanger le tout et verser sur la pâte.",
+      "Cuire au four à 220 °C : environ 20-30 min pour la plaque de 20 cm, environ 30-40 min pour celle de 26 cm."
+    ],
+    "source": "Fiche imprimée 2007-2008 (photo)",
+    "notes": [],
+    "photo": "",
+    "galerie": [],
+    "cree": 1798639718047,
+    "maj": 1798639718047
+  },
+  {
+    "id": "boules-choco-caramel",
+    "titre": "Boules choco-caramel",
+    "portions": "24 pièces",
+    "prep": "env. 30 min (+ env. 2 h au frais)",
+    "cuisson": "env. 8 min",
+    "categories": [
+      "Desserts",
+      "Biscuits",
+      "Noël"
+    ],
+    "ingredients": [
+      "1 gousse de vanille",
+      "50 g de beurre, mou",
+      "125 g de sucre",
+      "1 pincée de sel",
+      "2 œufs frais",
+      "100 g de caramels mous (p. ex. All Butter Fudges de Fine Food)",
+      "160 g de farine",
+      "50 g d'amandes moulues",
+      "50 g de cacao en poudre",
+      "1 c.c. de poudre à lever",
+      "Pour enrober :",
+      "40 g de sucre glace"
+    ],
+    "etapes": [
+      "Fendre la gousse de vanille dans la longueur, gratter les graines et les mettre dans un bol avec le beurre. Incorporer le sucre et le sel. Ajouter les œufs et travailler jusqu'à ce que la masse blanchisse.",
+      "Hacher grossièrement les caramels. Les mélanger avec la farine, les amandes, le cacao et la poudre à lever, puis incorporer le tout à la masse. Mettre env. 2 h à couvert au frais.",
+      "Préchauffer le four à 160 °C (chaleur tournante). Mettre le sucre glace dans une assiette creuse. Diviser la pâte en 24 portions de la grosseur d'une noix, façonner des boules avec les mains farinées et bien les passer dans le sucre glace. Les déposer, suffisamment espacées, sur deux plaques chemisées de papier cuisson.",
+      "Cuisson : env. 8 min au four. Retirer et laisser refroidir sur une grille."
+    ],
+    "source": "Betty Bossi (fiche imprimée)",
+    "notes": [
+      "Conservation : env. 2 semaines dans une boîte hermétique.",
+      "Par pièce : 113 kcal, lipides 5 g, glucides 15 g, protéines 2 g."
+    ],
+    "photo": "",
+    "galerie": [],
+    "image": "https://dadu4.github.io/Recettes-cuisine/photos/boules-choco-caramel.jpg",
+    "cree": 1798639755898,
+    "maj": 1798639755898
+  },
+  {
+    "id": "bruns-de-bale",
+    "titre": "Bruns de Bâle",
+    "portions": "8 personnes",
+    "prep": "env. 20 min (+ env. 6 h de séchage)",
+    "cuisson": "env. 4 min par plaque",
+    "categories": [
+      "Desserts",
+      "Biscuits",
+      "Noël",
+      "Végétarien"
+    ],
+    "ingredients": [
+      "200 g de sucre",
+      "250 g d'amandes moulues",
+      "2 c.s. de farine",
+      "1 pointe de couteau de cannelle",
+      "2 blancs d'œufs frais",
+      "1 pincée de sel",
+      "100 g de chocolat noir (85 % de cacao)",
+      "Eau bouillante",
+      "Un peu de sucre pour abaisser et découper la pâte"
+    ],
+    "etapes": [
+      "Dans un grand bol, mélanger le sucre, les amandes, la farine et la cannelle. Monter les blancs d'œufs en neige ferme avec le sel, puis les incorporer.",
+      "Casser le chocolat en morceaux dans un bol, le couvrir d'eau bouillante et laisser reposer env. 3 minutes. Jeter délicatement l'eau en en gardant env. 1 c.s., lisser le chocolat et l'incorporer à la masse.",
+      "Abaisser la pâte par portions à env. 1 cm d'épaisseur, dans un sachet en plastique fendu ou sur un peu de sucre. La décoller du plan de travail avec une spatule. Découper différentes formes en trempant régulièrement l'emporte-pièce dans du sucre et les répartir sur deux feuilles de papier cuisson.",
+      "Laisser sécher env. 6 h ou toute la nuit à température ambiante.",
+      "Préchauffer le four à 240 °C. Cuisson : env. 4 min par plaque au milieu du four. Retirer, laisser tiédir un peu, puis laisser refroidir les bruns de Bâle sur une grille."
+    ],
+    "etapesNotes": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "source": "Betty Bossi (fiche imprimée)",
+    "notes": [
+      "Suggestion : cuire tous les bruns de Bâle en même temps sur deux plaques à 220 °C (chaleur tournante).",
+      "Conservation : env. 2 semaines dans une boîte hermétique.",
+      "100 g : 454 kcal, lipides 28 g, glucides 39 g, protéines 10 g."
+    ],
+    "photo": "",
+    "galerie": [],
+    "image": "https://dadu4.github.io/Recettes-cuisine/photos/bruns-de-bale.jpg",
+    "cree": 1798639771979,
+    "maj": 1798639771979
+  },
+  {
     "id": "etoiles-cannelle",
     "titre": "Étoiles à la cannelle",
     "portions": "8 personnes",
@@ -2995,7 +3129,7 @@
     "photo": "",
     "galerie": [],
     "image": "https://dadu4.github.io/Recettes-cuisine/photos/etoiles-cannelle.jpg",
-    "cree": 1798639713035,
-    "maj": 1798639713035
+    "cree": 1798639795140,
+    "maj": 1798639795140
   }
 ]
