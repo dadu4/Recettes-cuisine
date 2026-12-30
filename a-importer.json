@@ -2773,5 +2773,44 @@
     "galerie": [],
     "cree": 1798624749915,
     "maj": 1798624749915
+  },
+  {
+    "id": "creme-menagere",
+    "titre": "Crème ménagère",
+    "portions": "",
+    "prep": "",
+    "cuisson": "",
+    "categories": [
+      "Desserts"
+    ],
+    "ingredients": [
+      "Appareil :",
+      "1 à 1 1/2 c.s. de maïzena",
+      "100-120 g de sucre (6 à 8 c.s.)",
+      "2 à 3 œufs",
+      "Lait parfumé :",
+      "6 à 8 dl de lait",
+      "Parfum à volonté (poudre de chocolat ou vanille)"
+    ],
+    "etapes": [
+      "Fouetter la maïzena, le sucre et les œufs dans un plat.",
+      "Porter à ébullition le lait avec le parfum choisi (poudre de chocolat ou vanille) dans une casserole.",
+      "Verser le lait sur l'appareil tout en remuant.",
+      "Remettre le tout dans la casserole (nettoyée entretemps) et remuer sur le feu jusqu'au 1er signe d'ébullition.",
+      "Verser dans un plat et laisser refroidir."
+    ],
+    "etapesNotes": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "source": "Recueil familial (photo)",
+    "notes": [],
+    "photo": "",
+    "galerie": [],
+    "cree": 1798624785604,
+    "maj": 1798624785604
   }
 ]
