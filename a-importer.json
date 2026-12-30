@@ -2957,5 +2957,45 @@
     "image": "https://dadu4.github.io/Recettes-cuisine/photos/tartelettes-au-citron.jpg",
     "cree": 1798639697797,
     "maj": 1798639697797
+  },
+  {
+    "id": "etoiles-cannelle",
+    "titre": "Étoiles à la cannelle",
+    "portions": "8 personnes",
+    "prep": "env. 90 min (+ env. 6 h de séchage)",
+    "cuisson": "3 à 5 min par plaque",
+    "categories": [
+      "Desserts",
+      "Biscuits",
+      "Noël"
+    ],
+    "ingredients": [
+      "2 blancs d'œufs frais (env. 70 g)",
+      "1 pincée de sel",
+      "200 g de sucre",
+      "350 g d'amandes moulues",
+      "1,5 c.s. de cannelle",
+      "0,5 c.s. de kirsch",
+      "Pour le glaçage :",
+      "70 g de sucre glace",
+      "1 c.s. de jus de citron"
+    ],
+    "etapes": [
+      "Monter les blancs d'œufs en neige ferme avec le sel. Incorporer le sucre. Mélanger les amandes et la cannelle, les ajouter aux blancs en neige avec le kirsch et rassembler en pâte.",
+      "Abaisser la pâte par portions à env. 1 cm d'épaisseur, sur un peu de sucre ou dans un sachet en plastique fendu, puis la décoller du plan de travail à l'aide d'une spatule. Découper des étoiles en trempant régulièrement l'emporte-pièce dans du sucre. Les déposer sur des plaques chemisées de papier cuisson.",
+      "Laisser sécher env. 6 h ou toute la nuit à température ambiante.",
+      "Préchauffer le four à 240 °C. Cuisson : env. 3 à 5 min par plaque au milieu du four. Retirer et laisser refroidir les étoiles sur une grille.",
+      "Mélanger le sucre glace et le jus de citron pour obtenir un glaçage épais. En répartir un peu sur les étoiles avec une cuillère à café, laisser sécher."
+    ],
+    "source": "Betty Bossi (fiche imprimée)",
+    "notes": [
+      "Conservation : env. 3 semaines dans une boîte hermétique.",
+      "100 g : 440 kcal, lipides 27 g, glucides 38 g, protéines 11 g."
+    ],
+    "photo": "",
+    "galerie": [],
+    "image": "https://dadu4.github.io/Recettes-cuisine/photos/etoiles-cannelle.jpg",
+    "cree": 1798639713035,
+    "maj": 1798639713035
   }
 ]
