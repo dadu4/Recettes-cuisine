@@ -2736,6 +2736,45 @@
     "maj": 1798624728491
   },
   {
+    "id": "soupe-poisson-fee-verte",
+    "titre": "Soupe de poisson « Fée verte »",
+    "portions": "",
+    "prep": "",
+    "cuisson": "env. 20 min",
+    "categories": [
+      "Plats",
+      "Entrées"
+    ],
+    "ingredients": [
+      "3 dl de demi-crème",
+      "6 dl de bouillon de légumes",
+      "Quelques grains de poivre",
+      "300 g de pommes de terre",
+      "600 g de filets de truite saumonée (ou de saumon)",
+      "½ dl d'absinthe ou de vermouth blanc sec",
+      "1 c. à c. de sel",
+      "2 sucrines (ou du chou frisé cuit et mis de côté)"
+    ],
+    "etapes": [
+      "Porter la crème et le bouillon à ébullition avec les grains de poivre.",
+      "Baisser le feu, ajouter les pommes de terre râpées (comme pour des röstis) et laisser cuire pendant env. 20 min.",
+      "Couper le poisson en morceaux, l'ajouter à la soupe avec l'absinthe, chauffer et saler.",
+      "Tailler les sucrines en lanières et les éparpiller sur la soupe servie."
+    ],
+    "etapesNotes": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "source": "Recueil familial (photo)",
+    "notes": [],
+    "photo": "",
+    "galerie": [],
+    "cree": 1798624749915,
+    "maj": 1798624749915
+  },
+  {
     "id": "creme-menagere",
     "titre": "Crème ménagère",
     "portions": "",
@@ -2771,7 +2810,7 @@
     "notes": [],
     "photo": "",
     "galerie": [],
-    "cree": 1798624751806,
-    "maj": 1798624751806
+    "cree": 1798624785604,
+    "maj": 1798624785604
   }
 ]
