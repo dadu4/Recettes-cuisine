@@ -2678,5 +2678,61 @@
     "galerie": [],
     "cree": 1797929443803,
     "maj": 1797929991459
+  },
+  {
+    "id": "gateau-du-vully",
+    "titre": "Gâteau du Vully",
+    "portions": "1 gâteau de 22 cm de diamètre",
+    "prep": "15 à 30 min de levée",
+    "cuisson": "15-20 min",
+    "categories": [
+      "Desserts",
+      "Gâteaux"
+    ],
+    "ingredients": [
+      "Pâte levée :",
+      "0,75 dl de lait",
+      "8 g de levure",
+      "1/2 c.c. de sucre",
+      "10-15 g de beurre",
+      "1/4 c.c. de sel",
+      "120 g de farine",
+      "3 c.s. de farine (pour le premier mélange)",
+      "Garniture :",
+      "2-3 c.s. de crème double",
+      "1-2 c.s. de sucre"
+    ],
+    "etapes": [
+      "Mélanger le lait, la levure et 1/2 c.c. de sucre dans une terrine, puis ajouter 3 c.s. de farine.",
+      "Ajouter le beurre et le sel.",
+      "Ajouter les 120 g de farine, cuillère après cuillère, jusqu'à ce que la pâte se décolle de la terrine. Pétrir.",
+      "Abaisser la pâte sans la laisser lever.",
+      "Foncer une plaque préparée.",
+      "Laisser lever environ 15 à 30 min.",
+      "Éventuellement, former les bords et faire des « trous » ou « cratères » avec les doigts.",
+      "Tartiner de crème double, puis saupoudrer de sucre.",
+      "Cuire au four à 200 °C, env. 15-20 min."
+    ],
+    "etapesNotes": [
+      "",
+      "",
+      "",
+      "",
+      "Papier sulfurisé ou fariner le moule !",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "source": "Fiche imprimée (C. Kaeser)",
+    "notes": [
+      "Doubler les proportions pour 2 gâteaux de 22 cm ou 1 gâteau de 30 cm de diamètre.",
+      "Variante : ajouter 1 c.s. de sucre et 1 c.s. de crème quelques minutes avant la fin de la cuisson.",
+      "Variante salée : remplacer le sucre par des dés de lard fumé et du cumin."
+    ],
+    "photo": "",
+    "galerie": [],
+    "cree": 1798624728491,
+    "maj": 1798624728491
   }
 ]
