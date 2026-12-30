@@ -2919,5 +2919,43 @@
     "galerie": [],
     "cree": 1798624854616,
     "maj": 1798624854616
+  },
+  {
+    "id": "tartelettes-au-citron",
+    "titre": "Tartelettes au citron",
+    "portions": "6 tartelettes",
+    "prep": "",
+    "cuisson": "",
+    "categories": [
+      "Desserts"
+    ],
+    "ingredients": [
+      "6 fonds de tartelettes",
+      "1 dl de jus de citron",
+      "100 g de beurre",
+      "100 g de sucre semoule",
+      "2 gros œufs ou 3 petits œufs"
+    ],
+    "etapes": [
+      "Dans une casserole, mettre le jus de citron, le beurre coupé en morceaux et le sucre semoule.",
+      "Casser les œufs dans une bassine inox et fouetter énergiquement.",
+      "Lorsque le mélange beurre, sucre et citron entre en ébullition, verser rapidement les œufs, mélanger très énergiquement avec un fouet et faire cuire jusqu'à épaississement.",
+      "Dès les premiers bouillons, stopper la cuisson et remplir les fonds de tartelettes avec une petite louche.",
+      "Réserver au frais et déguster."
+    ],
+    "etapesNotes": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "source": "Feuille photographiée",
+    "notes": [],
+    "photo": "",
+    "galerie": [],
+    "image": "https://dadu4.github.io/Recettes-cuisine/photos/tartelettes-au-citron.jpg",
+    "cree": 1798639697797,
+    "maj": 1798639697797
   }
 ]
